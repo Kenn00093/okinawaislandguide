@@ -131,7 +131,7 @@ PAGES = [
 ],
 "body": """
 <h2 id="why-go">Why it's worth the trip</h2>
-<p>The aquarium's centrepiece is the Kuroshio Sea tank on the second floor, home to whale sharks, the world's largest fish, and manta rays. The aquarium sits on the coast inside Ocean Expo Park, so most people make a full day of it with the beach, the free dolphin and turtle areas outside, and nearby Kouri Island.</p>
+<p>The aquarium's centrepiece is the Kuroshio Sea tank on the second floor, home to whale sharks, the world's largest fish, and manta rays. The aquarium sits on the coast inside Ocean Expo Park, so most people make a full day of it with the beach, the dolphin and turtle areas outside, and nearby Kouri Island.</p>
 
 <h2 id="tickets">Ticket prices</h2>
 <div class="table-wrap"><table>
