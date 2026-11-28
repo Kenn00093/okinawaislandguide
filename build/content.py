@@ -309,7 +309,7 @@ PAGES = [
 <div class="book">
   <h3>Compare rental cars at Naha Airport</h3>
   <p>Compare prices across rental companies for your dates, then check the pick-up instructions in your booking.</p>
-  <p><!-- AFFILIATE: Discover Cars Okinawa tracking pending; Klook = oig-car-klook --><a href="https://www.discovercars.com/japan/okinawa?a_aid=panamaexpatlife" {AFF}>Compare cars on Discover Cars</a> &middot; <a href="https://klook.tpx.lu/0RicyoIW" {AFF}>Okinawa car rentals on Klook</a></p>
+  <p><!-- Discover Cars direct (data1=okinawaislandguide); QEEQ oig-car-qeeq; Klook oig-car-klook --><a href="https://www.discovercars.com/japan/naha/oka?a_aid=panamaexpatlife&amp;data1=okinawaislandguide" {AFF}>Compare Naha Airport cars on Discover Cars</a> &middot; <a href="https://qeeq.tpx.lu/ubjxveuH" {AFF}>on QEEQ</a> &middot; <a href="https://klook.tpx.lu/0RicyoIW" {AFF}>Okinawa car rentals on Klook</a></p>
 </div>
 
 <h2 id="pick-up">Picking up at Naha Airport</h2>
@@ -3244,7 +3244,7 @@ PAGES = [
 <h2 id="sample">A two-week example</h2>
 <ol>
   <li>Days 1&ndash;5: Tokyo, plus a day trip</li>
-  <li>Days 6&ndash;9: Kyoto and Osaka (a Japan Rail Pass may pay off for this part)</li>
+  <li>Days 6&ndash;9: Kyoto and Osaka (a Japan Rail Pass may pay off for the mainland part; <a href="https://klook.tpx.lu/vn2GgSCf" {AFF}>compare JR Passes on Klook</a>)</li>
   <li>Days 10&ndash;14: Okinawa. Follow our <a href="/plan/okinawa-itinerary-5-days/">5-day itinerary</a></li>
 </ol>
 
@@ -3817,7 +3817,8 @@ PAGES = [
 <p>Call the police on 110 (ambulance and fire 119) even for minor accidents, then your rental company. Insurance may not pay out without a police report.</p>
 <div class="book">
   <h3>Rent a car</h3>
-  <p><a href="https://klook.tpx.lu/0RicyoIW" {AFF}>Okinawa car rental on Klook</a></p>
+  <p><a href="https://www.discovercars.com/japan/naha/oka?a_aid=panamaexpatlife&amp;data1=okinawaislandguide" {AFF}>Compare cars on Discover Cars</a> &middot; <a href="https://qeeq.tpx.lu/ubjxveuH" {AFF}>on QEEQ</a> &middot; <a href="https://klook.tpx.lu/0RicyoIW" {AFF}>on Klook</a></p>
+  <p>Prefer two wheels? <a href="https://klook.tpx.lu/kc9gJn5C" {AFF}>Scooter rentals in Naha and Ishigaki on Klook</a> (you need a licence that covers motorcycles, plus the right international permit).</p>
 </div>
 """.replace("{AFF}", AFF),
 "faq": [
@@ -3868,6 +3869,11 @@ PAGES = [
 
 <h2 id="okica">OKICA</h2>
 <p>OKICA is Okinawa's own IC card for buses and the monorail, sold at bus terminals and monorail stations and topped up with cash. Mainland cards like Suica work at Yui Rail gates (since 2020) but not on the buses. See <a href="/plan/money-and-payments/">money and payments</a>.</p>
+<div class="book">
+  <h3>Passes you can buy before you go</h3>
+  <p>Tourist bus passes and Yui Rail passes are sold online; check which routes and days a pass covers before you buy.</p>
+  <p><!-- TP oig-buspass-klook, oig-yuirail-klook --><a href="https://klook.tpx.lu/Hzo5D61V" {AFF}>Okinawa bus passes on Klook</a> &middot; <a href="https://klook.tpx.lu/1YO7Vgyp" {AFF}>Yui Rail passes on Klook</a></p>
+</div>
 
 <h2 id="tips">Tips</h2>
 <ul>
@@ -3968,7 +3974,12 @@ PAGES = [
 </ul>
 
 <h2 id="town">In town</h2>
-<p>Yui Rail stations and some sights have coin lockers. Hotels will normally hold bags before check-in and after check-out, even if you're not staying another night. App-based storage in shops and cafés is another option in Naha.</p>
+<p>Yui Rail stations and some sights have coin lockers. Storage apps also list shops and cafés in Naha that hold bags, including near Makishi, Asahibashi and the airport, from about &yen;600 per bag per day.</p>
+<div class="book">
+  <h3>Book bag storage</h3>
+  <p><!-- TP oig-luggage-radical --><a href="https://radicalstorage.tpx.lu/z8ZM1ym9" {AFF}>Luggage storage in Naha on Radical Storage</a></p>
+</div>
+<p>Hotels will normally hold bags before check-in and after check-out, even if you're not staying another night. App-based storage in shops and cafés is another option in Naha.</p>
 
 <h2 id="tips">Tips</h2>
 <ul>
@@ -5448,7 +5459,7 @@ PAGES = [
 <p>Outer islands such as <a href="/islands/ishigaki/">Ishigaki</a> also work car-free with ferries and tours.</p>
 <div class="book">
   <h3>Book tours</h3>
-  <p><a href="https://klook.tpx.lu/F8BKF7M2" {AFF}>Day tours on Klook</a> &middot; <a href="https://kkday.tpx.lu/wySVf3US" {AFF}>Northern tours on KKday</a></p>
+  <p><a href="https://klook.tpx.lu/F8BKF7M2" {AFF}>Day tours on Klook</a> &middot; <a href="https://kkday.tpx.lu/wySVf3US" {AFF}>Northern tours on KKday</a> &middot; <a href="https://klook.tpx.lu/Hzo5D61V" {AFF}>Okinawa bus passes on Klook</a> &middot; <a href="https://klook.tpx.lu/1YO7Vgyp" {AFF}>Yui Rail passes</a></p>
 </div>
 """.replace("{AFF}", AFF),
 "faq": [
@@ -5583,6 +5594,7 @@ PAGES = [
   <li><strong>Kabira and the north:</strong> guesthouses and small hotels near <a href="/islands/kabira-bay/">Kabira Bay</a>, with dark skies for stargazing.</li>
 </ul>
 <!-- hotel links to add once traffic history is established -->
+<p>Getting around outside town: rent a car, or a scooter or e-bike if you're confident on two wheels (<a href="https://klook.tpx.lu/kc9gJn5C" rel="sponsored nofollow noopener" target="_blank">scooter rentals on Klook</a>).</p>
 <p>Staying a night on <a href="/islands/taketomi/">Taketomi</a> or <a href="/islands/iriomote/">Iriomote</a> is also worth it. See our <a href="/islands/ishigaki-itinerary-3-days/">3-day itinerary</a>.</p>
 """.replace("{AFF}", AFF),
 "faq": [
