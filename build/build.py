@@ -246,6 +246,46 @@ def simple_page(path, title, description, kicker, h1, inner):
     return layout(path=path, title=title, description=description, body=body)
 
 
+HUBS = {
+    "/plan/": ("Plan your trip", "Plan your Okinawa trip: when to go, flights, getting around, car rental, eSIMs and insurance | " + SITE_NAME,
+        "Everything to sort before you travel to Okinawa: the best time to visit, flights to Naha, getting around, car rental, mobile data and travel insurance.",
+        "<p>Start with <a href=\"/plan/best-time-to-visit/\">when to go</a>, then book <a href=\"/plan/getting-there/\">flights</a> and decide how you'll <a href=\"/plan/getting-around/\">get around</a>. These guides cover the practical side of a trip to Okinawa.</p>",
+        ("plan",)),
+    "/okinawa-main-island/": ("Okinawa main island", "Okinawa Main Island Guide: Naha, the North and the Resort Coast | " + SITE_NAME,
+        "Guides to Okinawa's main island: Shuri Castle and Naha in the south, the Onna resort coast, and Churaumi Aquarium, Junglia and the Yanbaru forest in the north.",
+        "<p>Okinawa's main island (Okinawa Honto) is where most visitors spend their trip. Naha, the capital, is in the south, with the airport, Kokusai-dori and Shuri Castle. The resort hotels line the Onna coast in the middle, and the north has Churaumi Aquarium, the Motobu Peninsula, Junglia and the Yanbaru forest.</p>",
+        ("naha", "north", "central", "south", "onna")),
+    "/islands/": ("Okinawa's outer islands", "Okinawa's Outer Islands: Kerama, Miyako and Ishigaki | " + SITE_NAME,
+        "An overview of Okinawa's outer islands: the Kerama Islands by ferry from Naha, and Miyako, Ishigaki and the Yaeyama islands by air.",
+        "<p>Beyond the main island, Okinawa has dozens of smaller islands with some of Japan's clearest water.</p>"
+        "<ul><li><strong>Kerama Islands</strong> (Tokashiki, Zamami, Aka): the closest, 40 minutes to 2 hours by boat from Tomari Port in Naha. Good for a day trip or a night or two.</li>"
+        "<li><strong>Miyako Islands:</strong> a short flight from Naha, known for long white beaches such as Yonaha Maehama.</li>"
+        "<li><strong>Yaeyama Islands</strong> (Ishigaki, Taketomi, Iriomote and others): fly to Ishigaki, then take express boats to the smaller islands, 15 minutes to Taketomi and 40 to 50 minutes to Iriomote.</li></ul>"
+        "<p>See <a href=\"/plan/getting-around/#islands\">getting around</a> for ferry times and <a href=\"/things-to-do/beaches/\">beaches</a> for the best island beaches. Full island guides are on the way.</p>",
+        ("islands",)),
+    "/things-to-do/": ("Things to do", "Things to Do in Okinawa: Beaches, Attractions and Tours | " + SITE_NAME,
+        "The best things to do in Okinawa: beaches and snorkelling, Churaumi Aquarium, Shuri Castle, Junglia and tours.",
+        "<p>From beaches and snorkelling to the aquarium, castles and theme parks, these guides cover what's worth your time in Okinawa.</p>",
+        ("things-to-do", "naha", "north")),
+}
+
+
+def hub_page(path, h1, title, description, intro, segs):
+    items = [p for p in PAGES if p["path"].strip("/").split("/")[0] in segs and p["path"] != path]
+    cards = "".join(
+        f'<li><a class="card-link" href="{p["path"]}"><span class="card-kicker">{p["kicker"]}</span>'
+        f'<span class="card-title">{p["h1"]}</span><span class="card-text">{p["description"]}</span></a></li>'
+        for p in items)
+    inner = intro + (f'<ul class="cards">{cards}</ul>' if cards else "")
+    body = f"""
+<article class="article">
+  <div class="wrap article-head"><p class="kicker">Guides</p><h1>{h1}</h1></div>
+  <div class="wrap prose" style="padding-bottom:56px">{inner}</div>
+</article>"""
+    schema = [breadcrumb([("Home", "/"), (h1, path)])]
+    return layout(path=path, title=title, description=description, body=body, schema=schema)
+
+
 ABOUT = """
 <p>Okinawa Island Guide is a practical travel guide to Okinawa's main island and outer islands, published by NGM Holdings Inc.</p>
 <h2 id="standards">How we keep it accurate</h2>
@@ -313,6 +353,8 @@ def main():
     for p in PAGES:
         write(p["path"] + "index.html", article_page(p))
         paths.append(p["path"])
+    for hp, h in HUBS.items():
+        write(hp + "index.html", hub_page(hp, *h)); paths.append(hp)
     write("about/index.html", simple_page("/about/", f"About {SITE_NAME}: Who We Are and Our Disclosure",
           "Who publishes Okinawa Island Guide, how we keep facts current, and our affiliate disclosure.",
           "About", f"About {SITE_NAME}", ABOUT)); paths.append("/about/")

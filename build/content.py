@@ -167,7 +167,7 @@ PAGES = [
 </table></div>
 <ul>
   <li><strong>By car:</strong> parking at Ocean Expo Park is free. The north gate car park (P7) is closest to the aquarium. For a car's navigation, search "Ocean Expo Park" or use mapcode 553075797. To hire a car, see <a href="/plan/car-rental/">Renting a car in Okinawa</a>.</li>
-  <li><strong>By bus:</strong> the Yanbaru Express Bus, the Okinawa Airport Shuttle and routes 111 and 117 run from Naha Airport. From the aquarium's bus stop it's about a 10-minute walk. Check each company's timetable before you travel.</li>
+  <li><strong>By bus:</strong> the Yanbaru Express Bus and routes 111 and 117 run from Naha Airport. The Okinawa Airport Shuttle also serves the aquarium, but its departures from Naha Airport are suspended from 15 October 2026 to 31 January 2027. From the aquarium's bus stop it's about a 10-minute walk. Check each company's timetable before you travel.</li>
 </ul>
 <div class="book">
   <h3>Day tours from Naha</h3>
@@ -191,6 +191,7 @@ PAGES = [
     ("Can I leave and come back in?", "Yes, on the same day, with your admission ticket."),
 ],
 "sources": [
+    ("Okinawa bus information: service notices", "https://kotsu-okinawa.org/en/"),
     ("Okinawa Churaumi Aquarium: fees (official)", "https://churaumi.okinawa/en/guide/info/"),
     ("Okinawa Churaumi Aquarium: hours and closures (official)", "https://churaumi.okinawa/en/guide/hour/"),
     ("Okinawa Churaumi Aquarium: access (official)", "https://churaumi.okinawa/en/guide/access/"),
@@ -668,6 +669,133 @@ PAGES = [
     ("japan-guide.com: Okinawa Honto beaches", "https://www.japan-guide.com/e/e7119.html"),
 ],
 "related": ["/plan/car-rental/", "/plan/getting-there/", "/things-to-do/beaches/"],
+},
+
+# -------------------------------------------------------------- GETTING AROUND
+{
+"path": "/plan/getting-around/",
+"title": "Getting Around Okinawa: Car, Bus, Monorail and Tours | Okinawa Island Guide",
+"h1": "Getting around Okinawa",
+"kicker": "Plan your trip",
+"description": "How to get around Okinawa's main island without stress: when you need a rental car, how the Yui Rail and buses work, day tours, taxis, and ferries and flights to the outer islands.",
+"lead": "Outside Naha, a rental car is the easiest way to see Okinawa's main island. In Naha itself you don't need one: the Yui Rail monorail links the airport, Kokusai-dori and Shuri Castle. Without a car, buses and day tours cover the main sights in the centre and north, but they're slower and less frequent. Ferries from Naha's Tomari Port and short flights reach the outer islands.",
+"checked": "2026-11-28",
+"facts": [
+    ("In Naha", "Yui Rail monorail and walking"),
+    ("Rest of main island", "Rental car, bus or day tour"),
+    ("Monorail day pass", "&yen;1,000 (24 hours)"),
+    ("Outer islands", "Ferry from Tomari Port, or fly"),
+],
+"body": """
+<h2 id="choose">Which way to travel</h2>
+<div class="table-wrap"><table>
+  <caption>Ways to get around the main island</caption>
+  <thead><tr><th scope="col">Option</th><th scope="col">Good for</th><th scope="col">Watch out for</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Rental car</th><td>The north, beaches, families, flexible plans</td><td>Traffic around Naha; you need the right licence</td></tr>
+    <tr><th scope="row">Yui Rail monorail</th><td>Airport, central Naha, Shuri Castle</td><td>Only serves Naha and Urasoe</td></tr>
+    <tr><th scope="row">Route buses</th><td>Budget travel along the main roads</td><td>Slow, less frequent in the north, timetables change</td></tr>
+    <tr><th scope="row">Day tours</th><td>The north without driving</td><td>Fixed times and stops</td></tr>
+    <tr><th scope="row">Taxi</th><td>Short hops, late nights</td><td>Expensive over long distances</td></tr>
+  </tbody>
+</table></div>
+
+<h2 id="car">Driving</h2>
+<p>A car lets you reach Churaumi Aquarium, Kouri Island, Cape Manzamo and the Yanbaru forest at your own pace. Most visitors pick one up near the airport and skip the car while they're staying in Naha. Our <a href="/plan/car-rental/">car rental guide</a> explains the international driving permit rules, expressway tolls and how to book.</p>
+
+<h2 id="monorail">Yui Rail monorail</h2>
+<p>The Yui Rail runs from Naha Airport through central Naha to Shuri and on to Urasoe. It's quick and avoids the city's traffic. A 1-day pass costs &yen;1,000 and a 2-day pass &yen;1,800, valid for 24 or 48 hours from purchase. The prepaid OKICA card also works at the gates.</p>
+
+<h2 id="bus">Buses</h2>
+<p>Four bus companies run routes across the main island. Express route 111 and the Yanbaru Express connect the airport and Naha with Nago and the north. Timetables change often, so check the official bus site before you travel.</p>
+<ul>
+  <li>The <strong>Okinawa Airport Shuttle</strong> to Onna, Nago and the aquarium is suspended from Naha Airport from 15 October 2026 to 31 January 2027.</li>
+  <li>A <strong>1-day pass</strong> covering the four bus companies and the Yui Rail is on sale until 31 March 2027 for &yen;3,500 (children &yen;1,750). It doesn't cover routes 111 and 117, airport limousine buses or sightseeing buses.</li>
+  <li>The Okinawa Multilingual Contact Center can help in English, Chinese, Korean and Thai.</li>
+</ul>
+
+<h2 id="tours">Day tours</h2>
+<p>If you don't want to drive, a day tour from Naha is the simplest way to see the north in one go. Most combine Churaumi Aquarium with stops such as Cape Manzamo, Kouri Island and the Nakijin or Bise areas.</p>
+<div class="book">
+  <h3>Northern Okinawa day tours</h3>
+  <p><a href="https://www.getyourguide.com/s/?q=Okinawa%20day%20tour&partner_id=FSCTQJQ&utm_medium=online_publisher&cmp=okinawaislandguide" {AFF}>Day tours on GetYourGuide</a> &middot; <a href="https://www.viator.com/searchResults/all?text=Okinawa%20day%20tour&pid=P00334768&mcid=42383&medium=link&campaign=okinawaislandguide" {AFF}>on Viator</a> &middot; <a href="https://kkday.tpx.lu/wySVf3US" {AFF}>on KKday</a></p>
+</div>
+
+<h2 id="islands">Reaching the outer islands</h2>
+<div class="table-wrap"><table>
+  <caption>Ferries from Naha (Tomari Port)</caption>
+  <thead><tr><th scope="col">Island</th><th scope="col">Express boat</th><th scope="col">Regular ferry</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Tokashiki</th><td>40 min</td><td>1 h 10 min</td></tr>
+    <tr><th scope="row">Aka</th><td>50 min</td><td>1 h 30 min</td></tr>
+    <tr><th scope="row">Zamami</th><td>50 min to 1 h 10 min</td><td>2 h</td></tr>
+    <tr><th scope="row">Kume</th><td>1 h 30 min</td><td>3 h</td></tr>
+  </tbody>
+</table></div>
+<p>Smaller ferries leave from other ports: Motobu to Ie Island (30 minutes) and Azama in Nanjo to Kudaka Island (15 minutes by express boat). For Miyako, Ishigaki and the Yaeyama islands, fly from Naha. From Ishigaki Port, express boats reach Taketomi in 15 minutes and Iriomote in 40 to 50 minutes. Weather can cancel sailings, so leave slack in your plans.</p>
+""".replace("{AFF}", AFF),
+"faq": [
+    ("Do I need a car in Okinawa?", "Not in Naha. To see the north and the beaches in a short trip, a car is much easier, though buses and day tours work if you don't drive."),
+    ("Is there a train in Okinawa?", "Only the Yui Rail monorail in Naha and Urasoe. There's no train line to the rest of the island."),
+    ("Can you get to Churaumi Aquarium by bus?", "Yes. Route 111 or the Yanbaru Express goes to Nago, with connections to the aquarium. The Airport Shuttle doesn't leave from Naha Airport until February 2027."),
+],
+"sources": [
+    ("Okinawa bus information: routes, passes and notices", "https://kotsu-okinawa.org/en/"),
+    ("Yui Rail: tickets and passes (official)", "https://yui-rail.co.jp/en/guide/"),
+    ("Visit Okinawa Japan: ferries between islands (official)", "https://visitokinawajapan.com/plan-your-trip/getting-around-okinawa/ferries-between-islands/"),
+],
+"related": ["/plan/car-rental/", "/plan/getting-there/", "/north/churaumi-aquarium/"],
+},
+
+# ------------------------------------------------------------ TRAVEL INSURANCE
+{
+"path": "/plan/travel-insurance/",
+"title": "Travel Insurance for Okinawa and Japan: Do You Need It? | Okinawa Island Guide",
+"h1": "Travel insurance for Okinawa",
+"kicker": "Plan your trip",
+"description": "Why Japan's government strongly recommends travel insurance for visitors, what to look for in a policy for Okinawa (medical cover, cashless treatment, typhoon delays), and when to buy it.",
+"lead": "Japan's government strongly recommends that every visitor has private travel insurance with medical cover. Your home country's health cover doesn't pay Japanese hospitals, so without insurance you pay the full bill yourself, and visitors with unpaid medical bills can be refused entry to Japan in future. For Okinawa, also check that the policy covers trip delays, because typhoons can cancel flights and ferries.",
+"checked": "2026-11-28",
+"facts": [
+    ("Recommended by", "Japan's government and JNTO"),
+    ("Home health cover", "Not accepted by Japanese hospitals"),
+    ("Look for", "Medical, cashless treatment, delays"),
+    ("Can buy after arrival", "Yes, some policies"),
+],
+"body": """
+<h2 id="why">Why it matters in Japan</h2>
+<p>Treatment in Japan is good, but visitors aren't covered by Japan's national health insurance. If you're hurt or ill and have no travel insurance, you pay the full cost, which can be a large sum even for a minor injury. Since 2021, foreign visitors with unpaid medical bills may be refused entry to Japan on a later trip.</p>
+
+<h2 id="what">What to look for</h2>
+<ul>
+  <li><strong>Medical cover</strong> high enough for hospital treatment and an emergency evacuation from a small island.</li>
+  <li><strong>Cashless treatment,</strong> where the insurer pays the hospital directly, plus help finding a hospital and medical interpreting. Japan's tourism authorities specifically recommend these.</li>
+  <li><strong>Trip delay and cancellation</strong> for typhoons. Okinawa's typhoon season runs from June to September, peaking in August.</li>
+  <li><strong>Water sports.</strong> Check that snorkelling and diving are covered, and to what depth.</li>
+  <li><strong>The emergency phone number</strong> saved in your phone and written down.</li>
+</ul>
+<p>Some policies, such as those for pregnancy and childbirth care, have exclusions that can be expensive in Japan, so read the details before you buy.</p>
+
+<h2 id="when">When to buy</h2>
+<p>Buy it when you book, so cancellation cover starts early. If you've already arrived, Japan's tourism agency lists policies you can buy after entering Japan.</p>
+<div class="book">
+  <h3>Travel medical insurance</h3>
+  <p>SafetyWing covers medical costs for travellers and digital nomads, bought online by the week or month. Check its limits and exclusions against the list above.</p>
+  <p><!-- AFFILIATE: SafetyWing reuses PEL referenceID; add Okinawa tracking when possible --><a href="https://safetywing.com/nomad-insurance?referenceID=26645558&utm_source=26645558&utm_medium=Ambassador" {AFF}>SafetyWing Nomad Insurance</a></p>
+</div>
+""".replace("{AFF}", AFF),
+"faq": [
+    ("Is travel insurance mandatory for Japan?", "No, but Japan's government strongly recommends it for all visitors, because foreign health insurance isn't accepted by Japanese hospitals."),
+    ("What happens if I can't pay a hospital bill in Japan?", "You remain liable for it, and since 2021 visitors with unpaid medical bills may be refused entry to Japan in future."),
+    ("Can I buy travel insurance after arriving in Japan?", "Yes, some policies can be bought after you arrive. JNTO's safe-travel site lists them."),
+],
+"sources": [
+    ("JNTO: travel insurance (official)", "https://www.japan.travel/en/plan/travel-insurance-in-japan/"),
+    ("JNTO: private medical insurance for visitors", "https://www.jnto.go.jp/emergency/eng/do_travel_insurance04.html"),
+    ("Government of Japan: information for international visitors (Dec 2025)", "https://www.gov-online.go.jp/hlj/en/december_2025/december_2025-09.html"),
+    ("Embassy of Japan in the US: travel insurance", "https://www.us.emb-japan.go.jp/itpr_ja/travel.insurance.html"),
+],
+"related": ["/plan/best-time-to-visit/", "/plan/getting-there/"],
 },
 
 ]
