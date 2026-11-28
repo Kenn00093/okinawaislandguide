@@ -629,6 +629,7 @@ PAGES = [
     ("One week", "Split Naha + a northern base"),
 ],
 "body": """
+<p>More detail: <a href="/where-to-stay/naha/">where to stay in Naha</a>, <a href="/where-to-stay/ishigaki/">on Ishigaki</a> and <a href="/where-to-stay/miyako/">on Miyako</a>.</p>
 <h2 id="compare">The areas at a glance</h2>
 <div class="table-wrap"><table>
   <caption>Main island areas to stay</caption>
@@ -1063,7 +1064,7 @@ PAGES = [
 "h1": "Chatan and American Village",
 "kicker": "Main island",
 "description": "A guide to Chatan on Okinawa's west coast: Mihama American Village and Depot Island, Sunset and Araha beaches, the sunset sea wall, parking and how to get there from Naha.",
-"lead": "Chatan is a seaside town about 30 minutes' drive north of Naha, best known for Mihama American Village, a shopping and dining area modelled on the American West Coast. It has a big Ferris wheel, two beaches in walking distance and some of the best sunset views on the island. It's an easy half-day trip from Naha and a good base if you want evenings out without driving.",
+"lead": "Chatan is a seaside town about 30 minutes' drive north of Naha, best known for Mihama American Village, a shopping and dining area modelled on the American West Coast. It has two beaches in walking distance and some of the best sunset views on the island. It's an easy half-day trip from Naha and a good base if you want evenings out without driving.",
 "checked": "2026-11-28",
 "facts": [
     ("From Naha", "About 30 min by car"),
@@ -1073,7 +1074,7 @@ PAGES = [
 ],
 "body": """
 <h2 id="american-village">Mihama American Village</h2>
-<p>American Village is a resort-style area of shops, restaurants, a cinema, hotels and a hot spring, with a Ferris wheel as its landmark. The busiest part is Depot Island, five connected buildings (Depot A to E) full of clothing stores, cafes and photo spots. Its seaside boardwalk is the place to be at sunset. Restaurants cover everything from Okinawan food to Indian, Thai and Italian.</p>
+<p>American Village is a resort-style area of shops, restaurants, a cinema, hotels and a hot spring, anchored by the Depot Island clock tower (the old Ferris wheel has been taken down). See our <a href="/central/american-village/">American Village guide</a>. The busiest part is Depot Island, five connected buildings (Depot A to E) full of clothing stores, cafes and photo spots. Its seaside boardwalk is the place to be at sunset. Restaurants cover everything from Okinawan food to Indian, Thai and Italian.</p>
 <ul>
   <li><strong>Parking:</strong> there are several car parks. If you're unsure, use the Chatan Town car park, which holds about 1,500 cars.</li>
   <li><strong>Timing:</strong> come in the late afternoon, watch the sunset, then stay for dinner. Shops stay open after dark.</li>
@@ -4809,6 +4810,849 @@ PAGES = [
     ("JRPass.com: JR Pass and Okinawa", "https://www.jrpass.com/forum/using-the-japan-rail-pass/posts/how-to-get-to-okinawa?l=en"),
 ],
 "related": ["/plan/japan-and-okinawa-itinerary/", "/plan/is-okinawa-worth-visiting/", "/things-to-do/ryukyu-castles/"],
+},
+
+
+# ------------------------------------------------------------ KOKUSAI-DORI
+{
+"path": "/naha/kokusai-dori/",
+"title": "Kokusai-dori, Naha: Shopping, Food and the Sunday Transit Mall | Okinawa Island Guide",
+"h1": "Kokusai-dori (Kokusai Street)",
+"kicker": "Main island",
+"description": "A guide to Kokusai-dori, Naha's 1.6 km main street: shopping, food, the covered market arcades, the Sunday car-free Transit Mall, nightlife and nearest monorail stations.",
+"lead": "Kokusai-dori is Naha's main street, about 1.6 km of souvenir shops, restaurants, bars and hotels. It's nicknamed the 'Miracle Mile' because it was one of the first parts of the city to recover after the war. Every Sunday from 12:00 to 18:00, about 1.3 km of it closes to traffic for the Transit Mall, with street performers and stalls (cancelled in rain). The nearest Yui Rail stations are Kencho-mae, Miebashi and Makishi.",
+"checked": "2026-11-28",
+"facts": [
+    ("Length", "About 1.6 km"),
+    ("Car-free", "Sundays 12:00&ndash;18:00"),
+    ("Monorail", "Kencho-mae, Miebashi, Makishi"),
+    ("Nearby", "Makishi Market, Tsuboya"),
+],
+"body": """
+<h2 id="do">What to do</h2>
+<ul>
+  <li><strong>Shop for souvenirs:</strong> beni imo tarts, Ryukyu glass, shisa, T-shirts and awamori. See <a href="/things-to-do/shopping-and-souvenirs/">souvenirs</a>.</li>
+  <li><strong>Explore the covered arcades</strong> off the main street, such as Ichiba Hondori, Heiwa-dori and Mutsumibashi, which lead to <a href="/naha/makishi-market/">Makishi Public Market</a>.</li>
+  <li><strong>Eat:</strong> Okinawa soba, taco rice, Agu pork and steak, plus <a href="/naha/nightlife/">Yatai Mura's food stalls</a> in the evening.</li>
+  <li><strong>Walk to <a href="/naha/#tsuboya">Tsuboya pottery street</a></strong>, about 10 minutes south-east.</li>
+</ul>
+
+<h2 id="transit-mall">The Sunday Transit Mall</h2>
+<p>On Sundays from 12:00 to 18:00, around 1,300 m of Kokusai-dori becomes a pedestrian zone with performances and markets. It's cancelled in bad weather. Buses detour around the street during these hours.</p>
+
+<h2 id="tips">Tips</h2>
+<ul>
+  <li>Prices on the main street are higher than in the side arcades and supermarkets.</li>
+  <li>Many shops offer tax-free shopping for visitors; carry your passport.</li>
+  <li>Restaurants get busy around 12:00&ndash;13:00 and 18:00&ndash;20:00.</li>
+</ul>
+<p>See also our <a href="/naha/">Naha guide</a> and <a href="/where-to-stay/naha/">where to stay in Naha</a>.</p>
+""".replace("{AFF}", AFF),
+"faq": [
+    ("How long is Kokusai-dori?", "About 1.6 km."),
+    ("When is Kokusai-dori closed to cars?", "Sundays from 12:00 to 18:00 for the Transit Mall, unless it rains."),
+],
+"sources": [
+    ("Naha Kokusai-dori: Transit Mall (official)", "https://naha-kokusaidori.okinawa/en/eventinfo/transitmall.html"),
+    ("Jeepe: Kokusai-dori guide", "https://www.jeepe.jp/en/articles/kokusai-dori-naha-guide-1900"),
+    ("Bus Map Okinawa: Transit Mall bus detours", "https://kotsu-okinawa.org/en/transitmall.html"),
+    ("Okinawa MICE: Kokusai Street", "https://mice.okinawastory.jp/en/en-contents/after-mice/c-226"),
+],
+"related": ["/naha/", "/naha/makishi-market/", "/naha/nightlife/"],
+},
+
+# ------------------------------------------------------------ MAKISHI
+{
+"path": "/naha/makishi-market/",
+"title": "Makishi Public Market, Naha: How the Cook-It-Upstairs System Works | Okinawa Island Guide",
+"h1": "Makishi Public Market",
+"kicker": "Main island",
+"description": "A guide to Naha's First Makishi Public Market, rebuilt in 2023: what to buy, how the mochiage system works (buy fish downstairs, have it cooked upstairs), costs and tips.",
+"lead": "Naha City First Makishi Public Market, known as 'Okinawa's kitchen', is the island's largest market, just off Kokusai-dori. It began as a black market after the war, became a city market in 1950, and reopened in a new building in March 2023. Its best-known feature is mochiage: buy fish or meat at a stall on the ground floor, then take it to a restaurant upstairs to be cooked, for a fee of about &yen;500 per person for up to three items.",
+"checked": "2026-11-28",
+"facts": [
+    ("Rebuilt", "Reopened March 2023"),
+    ("Cooking fee", "About &yen;500 for up to 3 items"),
+    ("Where", "Off Kokusai-dori, Matsuo"),
+    ("Monorail", "Makishi or Miebashi"),
+],
+"body": """
+<h2 id="mochiage">How mochiage works</h2>
+<ol>
+  <li>Choose seafood or meat at a ground-floor stall; staff will suggest how to cook it.</li>
+  <li>Pay the stall for the ingredients.</li>
+  <li>Take it upstairs to one of the restaurants and pay the cooking fee there (often about &yen;500 per person for up to three preparations, with rice or soup).</li>
+</ol>
+<p>Lobster, prawns and large fish can be expensive; ask the price by weight before you buy.</p>
+
+<h2 id="buy">What you'll find</h2>
+<ul>
+  <li>Colourful reef fish, lobster, shellfish and sea grapes</li>
+  <li>Pork in every cut, including <em>mimiga</em> (ear) and <em>tebichi</em> (trotters)</li>
+  <li>Goya, island vegetables and tropical fruit</li>
+  <li>Sata andagi doughnuts and snacks in the surrounding arcades</li>
+</ul>
+<p>Hours vary by shop, roughly 8:00 to 22:00, with last orders upstairs around 20:00.</p>
+<p>See <a href="/naha/kokusai-dori/">Kokusai-dori</a> and our <a href="/things-to-do/okinawan-food/">Okinawan food guide</a>.</p>
+""".replace("{AFF}", AFF),
+"faq": [
+    ("How does Makishi Market's cook-it-upstairs service work?", "Buy ingredients downstairs, then pay a restaurant upstairs a cooking fee, typically about &yen;500 per person for up to three items."),
+    ("When did the new Makishi Public Market open?", "March 2023."),
+],
+"sources": [
+    ("Government of Japan: Highlighting Japan, Makishi Public Market", "https://www.gov-online.go.jp/hlj/en/november_2025/november_2025-07.html"),
+    ("Enjoy Okinawa: Makishi Public Market (cooking fee)", "https://enjoyokinawa.cerulean-blue.co.jp/en/?p=81"),
+    ("Ryukyu Shimpo: new market opens (Japanese)", "https://ryukyushimpo.jp/news/entry-1680098.html"),
+],
+"related": ["/naha/kokusai-dori/", "/things-to-do/okinawan-food/", "/naha/nightlife/"],
+},
+
+# ------------------------------------------------------------ BLUE CAVE
+{
+"path": "/central/blue-cave/",
+"title": "Blue Cave Okinawa (Cape Maeda): Snorkelling, Diving and Tips | Okinawa Island Guide",
+"h1": "The Blue Cave at Cape Maeda",
+"kicker": "Main island",
+"description": "How to visit the Blue Cave at Cape Maeda in Onna: boat vs beach entry, how often it's closed by waves, the best time of day, parking, and booking a snorkelling or diving tour.",
+"lead": "The Blue Cave is a small sea cave at Cape Maeda in Onna, where sunlight turns the water a glowing blue. It's one of Okinawa's most popular snorkelling and diving trips. You reach it either from the shore, down steps from the Cape Maeda car park, or by boat. The cave closes when waves are high, which happens often, so boat tours, which can go out in a wider range of conditions, are more reliable. Mornings are clearest and least crowded.",
+"checked": "2026-11-28",
+"facts": [
+    ("Where", "Cape Maeda, Onna"),
+    ("Access", "Beach entry or boat"),
+    ("Best time", "Early morning"),
+    ("Parking", "About &yen;100/hour at Cape Maeda"),
+],
+"body": """
+<h2 id="boat-or-beach">Boat or beach entry?</h2>
+<ul>
+  <li><strong>Beach entry:</strong> walk down steps from Cape Maeda and swim out with a guide. Cheaper, but often cancelled when waves are high; one operator says shore trips run on less than 40% of days.</li>
+  <li><strong>Boat entry:</strong> a short boat ride from a nearby port to the cave mouth. Better odds of getting in, and easier for weaker swimmers.</li>
+</ul>
+<p>The Cape Maeda site shows a flag each day: blue means open, yellow means guided groups only, and red or orange means closed.</p>
+
+<h2 id="tips">Tips</h2>
+<ul>
+  <li>Book an early slot; the first trips of the day have the best light and fewest people.</li>
+  <li>Choose a licensed operator; at busy times some unlicensed groups meet at Cape Maeda.</li>
+  <li>Cape Maeda has coin showers, toilets and lockers; its car park fills up in summer.</li>
+  <li>Children from about 5 can usually join snorkelling tours.</li>
+</ul>
+<div class="book">
+  <h3>Book a Blue Cave tour</h3>
+  <p><a href="https://klook.tpx.lu/xg6zwA8D" {AFF}>Blue Cave tours on Klook</a> &middot; <a href="https://www.getyourguide.com/s/?q=Blue%20Cave%20Okinawa&partner_id=FSCTQJQ&utm_medium=online_publisher&cmp=okinawaislandguide" {AFF}>on GetYourGuide</a> &middot; <a href="https://www.viator.com/searchResults/all?text=Blue%20Cave%20Okinawa&pid=P00334768&mcid=42383&medium=link&campaign=okinawaislandguide" {AFF}>on Viator</a></p>
+</div>
+<p>More: <a href="/things-to-do/snorkelling-and-diving/">snorkelling and diving</a> and <a href="/central/onna/">Onna</a>.</p>
+""".replace("{AFF}", AFF),
+"faq": [
+    ("Is the Blue Cave in Okinawa often closed?", "Yes, it closes when waves are high. Boat tours get in more often than beach-entry trips."),
+    ("What's the best time to visit the Blue Cave?", "Early morning, for the clearest water and fewer crowds."),
+],
+"sources": [
+    ("AAA TripCanvas: Okinawa Blue Cave (flag system)", "https://www.aaa.com/tripcanvas/attraction/okinawa-blue-cave-VA100299"),
+    ("Klook: Blue Cave boat course (operating rate)", "https://www.klook.com/en-GB/activity/146721-okinawa-japan-blue-cave-diving-snorkeling-boat-course/"),
+    ("Veltra: Blue Cave beach entry (parking, showers)", "https://www.veltra.com/en/a_8y6dsa65n9ww-blue-cave-snorkeling-adventure-from-cape-maeda-beach-entry"),
+    ("Activity Japan: boat vs beach entry", "https://en.activityjapan.com/feature/okinawa-bluegrotto-disappoint"),
+],
+"related": ["/things-to-do/snorkelling-and-diving/", "/central/onna/", "/central/cape-manzamo/"],
+},
+
+# ------------------------------------------------------------ MANZAMO
+{
+"path": "/central/cape-manzamo/",
+"title": "Cape Manzamo: Okinawa's Elephant-Trunk Cliff | Okinawa Island Guide",
+"h1": "Cape Manzamo",
+"kicker": "Main island",
+"description": "Visiting Cape Manzamo in Onna: the elephant-trunk rock, the &yen;100 viewing fee, opening hours, sunset tips, the visitor facility and getting there from Naha.",
+"lead": "Cape Manzamo is a 20 m Ryukyu limestone cliff in Onna whose rock is shaped like an elephant's trunk, with a lawn on top and views over clear blue water. It's one of Okinawa's most photographed spots and lovely at sunset. Buy a &yen;100 ticket in the visitor facility (free for preschool children), then follow the short loop path, about 20 minutes. Hours are 8:00 to 20:00 from March to October and 8:00 to 19:00 from November to February.",
+"checked": "2026-11-28",
+"facts": [
+    ("Entry", "&yen;100 (preschoolers free)"),
+    ("Hours", "8:00&ndash;20:00 Mar&ndash;Oct; to 19:00 Nov&ndash;Feb"),
+    ("Walk", "About 20 min loop"),
+    ("From Naha", "About 1 hour by car"),
+],
+"body": """
+<h2 id="visit">Visiting</h2>
+<p>The Manzamo visitor facility, opened in 2020, has the ticket machine, shops, restaurants with sea views, toilets and free parking. The viewing path loops along the clifftop; the classic view of the elephant's trunk is near the end. Credit cards aren't accepted for the ticket.</p>
+
+<h2 id="tips">Tips</h2>
+<ul>
+  <li>Come for sunset, but arrive early, as the car park fills.</li>
+  <li>Combine with the <a href="/central/blue-cave/">Blue Cave</a>, Onna's beaches and <a href="/central/yomitan/">Yomitan</a>.</li>
+  <li>By car, it's about 20 minutes from the Ishikawa interchange on the expressway.</li>
+</ul>
+<p>See also <a href="/central/onna/">Onna</a> and <a href="/things-to-do/sunset-and-photo-spots/">sunset spots</a>.</p>
+""".replace("{AFF}", AFF),
+"faq": [
+    ("How much is Cape Manzamo?", "&yen;100 per person; preschool children are free."),
+    ("What time does Cape Manzamo close?", "20:00 from March to October and 19:00 from November to February; the path is for viewing until sunset."),
+],
+"sources": [
+    ("GLT Japan: Manzamo hours and admission", "https://www.gltjp.com/en/article/item/20432/"),
+    ("ANA: Cape Manzamo", "https://www.ana.co.jp/en/in/japan-travel-planner/okinawa/0000008.html"),
+    ("Jeepe: Manzamo (20-min walkway, parking)", "https://www.jeepe.jp/en/articles/manzamo-okinawa-scenic-view-1062"),
+    ("GLT Japan: Manzamo facility details", "https://www.gltjp.com/en/directory/item/15041/"),
+],
+"related": ["/central/onna/", "/central/blue-cave/", "/things-to-do/sunset-and-photo-spots/"],
+},
+
+# ------------------------------------------------------------ AMERICAN VILLAGE
+{
+"path": "/central/american-village/",
+"title": "American Village, Chatan: Shops, Food, Sunset Beach and Tips | Okinawa Island Guide",
+"h1": "Mihama American Village",
+"kicker": "Main island",
+"description": "A guide to Mihama American Village in Chatan: Depot Island shops, restaurants, Sunset Beach, the seaside boardwalk, parking and getting there from Naha.",
+"lead": "Mihama American Village in Chatan is an Americana-themed area of shops, restaurants, cafés, hotels, a cinema and a hot spring, about 30 minutes north of Naha. Its heart is Depot Island, a maze of colourful buildings. Sunset Beach is right next door, and the seaside boardwalk is the place to be at sunset. The big Ferris wheel that used to be its landmark has been taken down; the Depot Island clock tower is now the meeting point.",
+"checked": "2026-11-28",
+"facts": [
+    ("Where", "Mihama, Chatan"),
+    ("From Naha", "About 30 min by car"),
+    ("Beaches", "Sunset Beach, Araha Beach"),
+    ("Parking", "Large free car parks"),
+],
+"body": """
+<h2 id="do">What to do</h2>
+<ul>
+  <li><strong>Depot Island:</strong> clothing, island-style fashion, cafés and photo spots, with an information centre in the Seaside building.</li>
+  <li><strong>Sunset Beach:</strong> a man-made beach next to the village, with swimming in season and sunsets over the sea.</li>
+  <li><strong>Chatan Fisharena:</strong> a boardwalk with seafood restaurants and bars, and sunset boat trips.</li>
+  <li><strong>Araha Beach:</strong> a short drive south, with a palm-lined park and barbecues.</li>
+  <li><strong>Food:</strong> burgers, steak and taco rice, as well as Okinawan, Thai and Indian restaurants.</li>
+</ul>
+
+<h2 id="tips">Tips</h2>
+<ul>
+  <li>Come in the late afternoon and stay for sunset and dinner.</li>
+  <li>There's plenty of free parking, but it gets busy on weekend evenings.</li>
+  <li>By bus, Route 20 or 120 from Naha stops nearby.</li>
+</ul>
+<p>See <a href="/central/chatan/">Chatan</a> and <a href="/central/ginowan/">Ginowan</a>.</p>
+""".replace("{AFF}", AFF),
+"faq": [
+    ("Is the American Village Ferris wheel still there?", "No. It closed and has been taken down; the Depot Island clock tower is now the landmark."),
+    ("How far is American Village from Naha?", "About 30 minutes by car."),
+],
+"sources": [
+    ("ANA: Mihama American Village", "https://www.ana.co.jp/en/ca/japan-travel-planner/okinawa/0000010.html"),
+    ("Stars and Stripes Okinawa: Ferris wheel to be taken down", "https://okinawa.stripes.com/travel/ferris-wheel-at-okinawa's-mihama-american-village-to-be-taken-down.html"),
+    ("Japan Uncharted: American Village (Ferris wheel closed 2022)", "https://japanuncharted.com/okinawa/theme-park/mihama-american-village-guide"),
+    ("JapanTravel: Depot Island", "https://jal.japantravel.com/okinawa/mihama-american-village/5724"),
+],
+"related": ["/central/chatan/", "/things-to-do/sunset-and-photo-spots/", "/central/ginowan/"],
+},
+
+# ------------------------------------------------------------ ZAMAMI
+{
+"path": "/islands/zamami/",
+"title": "Zamami Island: Ferries, Furuzamami Beach and Snorkelling | Okinawa Island Guide",
+"h1": "Zamami Island",
+"kicker": "Islands",
+"description": "How to visit Zamami in the Kerama Islands: Queen Zamami and Ferry Zamami from Tomari Port, Furuzamami Beach, sea turtles at Ama Beach, viewpoints and whale watching.",
+"lead": "Zamami is one of the Kerama Islands, part of a national park famous for some of Japan's clearest water. The express Queen Zamami takes about 50 to 70 minutes from Tomari Port in Naha, and the slower Ferry Zamami about 90 to 120 minutes. Highlights are Furuzamami Beach for snorkelling, sea turtles at Ama Beach, hilltop viewpoints and, from January to March, whale watching. Book the Queen early in summer.",
+"checked": "2026-11-28",
+"facts": [
+    ("Express boat", "Queen Zamami, 50&ndash;70 min"),
+    ("Ferry", "Ferry Zamami, 90&ndash;120 min"),
+    ("Departs", "Tomari Port, Naha"),
+    ("Best beach", "Furuzamami"),
+],
+"body": """
+<h2 id="getting-there">Getting there</h2>
+<p>The Queen Zamami leaves from Tomari Port's north pier and the Ferry Zamami from in front of the Tomarin terminal. Both usually stop at Aka Island on the way. There are typically two express and one ferry return trips a day, more in peak season. Reservations are recommended for the Queen, which sells out on summer weekends.</p>
+
+<h2 id="do">What to do</h2>
+<ul>
+  <li><strong>Furuzamami Beach:</strong> white sand and coral close to shore, with showers and rentals; about 20 minutes' walk or a short bus ride from the port.</li>
+  <li><strong>Ama Beach:</strong> a calm bay where green turtles often feed.</li>
+  <li><strong>Viewpoints:</strong> Takatsuki-yama and Kaminohama for island views and sunsets.</li>
+  <li><strong>Whale watching</strong> from January to March. See <a href="/things-to-do/whale-watching/">whale watching</a>.</li>
+</ul>
+<p>Day trips work, but staying a night lets you enjoy the island after the day visitors leave. See <a href="/islands/kerama/">the Kerama Islands</a>.</p>
+<div class="book">
+  <h3>Zamami tours</h3>
+  <p><a href="https://klook.tpx.lu/c9LDwmhA" {AFF}>Zamami trips on Klook</a> &middot; <a href="https://klook.tpx.lu/7laDG8K6" {AFF}>Kerama snorkelling on Klook</a> &middot; <a href="https://www.getyourguide.com/s/?q=Zamami&partner_id=FSCTQJQ&utm_medium=online_publisher&cmp=okinawaislandguide" {AFF}>on GetYourGuide</a></p>
+</div>
+""".replace("{AFF}", AFF),
+"faq": [
+    ("How long is the ferry to Zamami?", "About 50 to 70 minutes on the Queen Zamami, or 90 to 120 minutes on the Ferry Zamami."),
+    ("Can you see turtles on Zamami?", "Often, at Ama Beach, though sightings aren't guaranteed."),
+],
+"sources": [
+    ("Activity Japan: Kerama ferry guide", "https://en.activityjapan.com/feature/kerama-ferry"),
+    ("Okinawa Island Guide (oki-islandguide.com): Tomari to Zamami", "https://www.oki-islandguide.com/getting-here-and-around/from-tomari-port-naha-city-to-zamami-aka-port"),
+    ("Bus Map Okinawa: island ferries", "https://kotsu-okinawa.org/en/index_ferry.html"),
+    ("Zamami English Guide: ferries", "https://zamamienglishguide.com/ferries"),
+],
+"related": ["/islands/kerama/", "/islands/tokashiki/", "/things-to-do/snorkelling-and-diving/"],
+},
+
+# ------------------------------------------------------------ TOKASHIKI
+{
+"path": "/islands/tokashiki/",
+"title": "Tokashiki Island: Aharen Beach and the Quickest Kerama Day Trip | Okinawa Island Guide",
+"h1": "Tokashiki Island",
+"kicker": "Islands",
+"description": "How to visit Tokashiki, the closest Kerama island to Naha: the 35-minute Marine Liner from Tomari Port, Aharen and Tokashiku beaches, snorkelling, and day-trip tips.",
+"lead": "Tokashiki is the largest of the Kerama Islands and the quickest to reach from Naha: the Marine Liner Tokashiki express takes about 35 minutes from Tomari Port's north pier, and the Ferry Tokashiki about 70 minutes. That makes it the easiest Kerama day trip. Its best-known beach, Aharen, has a long stretch of white sand and good snorkelling. A small environmental tax is added to the fare.",
+"checked": "2026-11-28",
+"facts": [
+    ("Express boat", "Marine Liner, about 35 min"),
+    ("Ferry", "Ferry Tokashiki, about 70 min"),
+    ("Departs", "Tomari Port (north pier)"),
+    ("Best beach", "Aharen"),
+],
+"body": """
+<h2 id="getting-there">Getting there</h2>
+<p>The Marine Liner Tokashiki usually runs twice a day each way, and the Ferry Tokashiki once, with extra sailings at Golden Week and in summer. Both leave from the north pier (Hokugan) of Tomari Port. From Tokashiki Port, local buses and taxis run to Aharen and Tokashiku beaches.</p>
+
+<h2 id="do">What to do</h2>
+<ul>
+  <li><strong>Aharen Beach:</strong> long, white and shallow, with rentals, glass-bottom boats and snorkelling.</li>
+  <li><strong>Tokashiku Beach:</strong> quieter, with turtles sometimes seen offshore.</li>
+  <li><strong>Viewpoints:</strong> drive or cycle to hilltop lookouts over the islands.</li>
+</ul>
+<p>Choose Tokashiki for an easy day trip and a classic beach; choose <a href="/islands/zamami/">Zamami</a> for more dramatic snorkelling and an overnight stay. See <a href="/islands/kerama/">the Kerama Islands</a>.</p>
+<div class="book">
+  <h3>Tokashiki trips</h3>
+  <p><a href="https://klook.tpx.lu/Z4TcHJKc" {AFF}>Tokashiki trips on Klook</a> &middot; <a href="https://klook.tpx.lu/7laDG8K6" {AFF}>Kerama snorkelling on Klook</a> &middot; <a href="https://www.getyourguide.com/s/?q=Tokashiki&partner_id=FSCTQJQ&utm_medium=online_publisher&cmp=okinawaislandguide" {AFF}>on GetYourGuide</a></p>
+</div>
+""".replace("{AFF}", AFF),
+"faq": [
+    ("How long is the boat to Tokashiki?", "About 35 minutes on the Marine Liner or 70 minutes on the ferry from Tomari Port."),
+    ("Is Tokashiki good for a day trip?", "Yes, it's the quickest Kerama island to reach from Naha."),
+],
+"sources": [
+    ("Okinawa Island Guide (oki-islandguide.com): Tomari to Tokashiki", "https://oki-islandguide.com/getting-here-and-around/from-tomari-port-naha-city-to-tokashiki-port"),
+    ("Activity Japan: Tokashiki access", "https://en.activityjapan.com/feature/tokashikijima_access"),
+    ("Bus Map Okinawa: island ferries", "https://kotsu-okinawa.org/en/index_ferry.html"),
+    ("JapanTravel: Tokashiki Island ferry", "https://en.japantravel.com/article/tokashiki-island-ferry/3015"),
+],
+"related": ["/islands/kerama/", "/islands/zamami/", "/things-to-do/beaches/"],
+},
+
+# ------------------------------------------------------------ KABIRA
+{
+"path": "/islands/kabira-bay/",
+"title": "Kabira Bay, Ishigaki: Glass-Bottom Boats and Viewpoints | Okinawa Island Guide",
+"h1": "Kabira Bay, Ishigaki",
+"kicker": "Islands",
+"description": "Visiting Kabira Bay on Ishigaki: why you can't swim there, glass-bottom boat trips, the Kabira Park lookout, black pearls, and nearby beaches for swimming.",
+"lead": "Kabira Bay, on Ishigaki's north-west coast, is famous for its layered turquoise water, white sand and small green islands. It's for looking rather than swimming: swimming isn't allowed because of strong currents and boat traffic, and the bay is used for black pearl farming. Instead, take a glass-bottom boat over the coral, and see the classic view from the Kabira Park lookout. It's about 30 minutes by car from Ishigaki town.",
+"checked": "2026-11-28",
+"facts": [
+    ("Swimming", "Not allowed"),
+    ("Do", "Glass-bottom boat, lookout"),
+    ("From Ishigaki town", "About 30 min by car"),
+    ("Swim nearby", "Sukuji Beach"),
+],
+"body": """
+<h2 id="do">What to do</h2>
+<ul>
+  <li><strong>Glass-bottom boats:</strong> about 30-minute trips over coral and fish, leaving from the beach.</li>
+  <li><strong>Kabira Park lookout:</strong> the postcard view over the bay.</li>
+  <li><strong>Black pearls:</strong> shops near the bay sell Ishigaki's farmed pearls.</li>
+  <li><strong>Swim nearby</strong> at Sukuji Beach, a few minutes away, which is shallow and calm.</li>
+</ul>
+<p>Combine Kabira Bay with the north of the island on day 1 of our <a href="/islands/ishigaki-itinerary-3-days/">3-day Ishigaki itinerary</a>.</p>
+<div class="book">
+  <h3>Kabira Bay tours</h3>
+  <p><a href="https://klook.tpx.lu/mDKCxrTs" {AFF}>Kabira Bay on Klook</a> &middot; <a href="https://klook.tpx.lu/ijGYzNZm" {AFF}>Ishigaki tours on Klook</a></p>
+</div>
+""".replace("{AFF}", AFF),
+"faq": [
+    ("Can you swim at Kabira Bay?", "No. Swimming isn't allowed; take a glass-bottom boat instead, and swim at nearby Sukuji Beach."),
+    ("How far is Kabira Bay from Ishigaki town?", "About 30 minutes by car."),
+],
+"sources": [
+    ("CNN via KTVZ: Kabira Bay, Ishigaki", "https://ktvz.com/?p=1631872"),
+    ("japan-guide.com: getting to the Yaeyama Islands", "https://www.japan-guide.com/e/e7202.html"),
+],
+"related": ["/islands/ishigaki/", "/islands/ishigaki-itinerary-3-days/", "/islands/taketomi/"],
+},
+
+# ------------------------------------------------------------ YONAHA MAEHAMA
+{
+"path": "/islands/yonaha-maehama/",
+"title": "Yonaha Maehama Beach, Miyako: Guide and Tips | Okinawa Island Guide",
+"h1": "Yonaha Maehama Beach",
+"kicker": "Islands",
+"description": "Visiting Yonaha Maehama Beach on Miyako, often ranked Japan's best: the 7 km white sand, swimming area and facilities, sunset, and the view from Kurima Island.",
+"lead": "Yonaha Maehama, on Miyako's south-west coast, is often ranked among Japan's best beaches: around 6 to 7 km of fine white sand and shallow, emerald water facing Kurima Island. It has a designated swimming area in season, rentals and showers (bring &yen;100 coins), and faces west for the sunset. For the best view of the whole beach, cross the 1,690 m Kurima Bridge to the observation deck on Kurima Island.",
+"checked": "2026-11-28",
+"facts": [
+    ("Length", "About 6&ndash;7 km"),
+    ("Facilities", "Swimming area, rentals, showers"),
+    ("Faces", "West, for sunsets"),
+    ("Best view", "From Kurima Island"),
+],
+"body": """
+<h2 id="visit">Visiting</h2>
+<p>Swim inside the marked area in season, and follow the flags. The beach is shallow and gentle, good for families. It can be busy in summer, with jet skis offshore; for somewhere quieter, try Nagamahama on Kurima Island.</p>
+
+<h2 id="nearby">Nearby</h2>
+<ul>
+  <li><a href="/islands/kurima-and-ikema/">Kurima Island</a>, across the bridge, with viewpoints and cafés</li>
+  <li><a href="/islands/irabu-and-shimoji/">Irabu and Shimoji</a>, about 20 minutes' drive</li>
+</ul>
+<p>See our <a href="/islands/miyako-itinerary-3-days/">3-day Miyako itinerary</a>.</p>
+""".replace("{AFF}", AFF),
+"faq": [
+    ("How long is Yonaha Maehama Beach?", "About 6 to 7 km."),
+    ("Can you swim at Yonaha Maehama?", "Yes, in a designated swimming area during the season."),
+],
+"sources": [
+    ("ANA: Yonaha Maehama Beach", "https://www.ana.co.jp/en/hk/japan-travel-planner/okinawa/0000006.html"),
+    ("Lonely Planet: Yonaha-Maehama", "https://www.lonelyplanet.com/pois/1234012"),
+    ("Lonely Planet: Nagamahama", "https://www.lonelyplanet.com/points-of-interest/nagamahama/1234014"),
+    ("GLT Japan: Kurima Bridge", "https://www.gltjp.com/en/directory/item/17462/"),
+],
+"related": ["/islands/miyako/", "/islands/kurima-and-ikema/", "/islands/miyako-itinerary-3-days/"],
+},
+
+# ------------------------------------------------------------ KURIMA & IKEMA
+{
+"path": "/islands/kurima-and-ikema/",
+"title": "Kurima and Ikema Islands, Miyako: Bridges, Beaches and Views | Okinawa Island Guide",
+"h1": "Kurima and Ikema islands",
+"kicker": "Islands",
+"description": "A guide to Kurima and Ikema, the bridge-linked islands of Miyako: the Kurima Bridge (1,690 m, 1995) and Ikema Bridge (1992), viewpoints, quiet beaches and cafés.",
+"lead": "Kurima and Ikema are two small islands joined to Miyako by bridges. Kurima, in the south, is reached by the 1,690 m Kurima Bridge, opened in 1995, and faces Yonaha Maehama Beach. Ikema, in the north, is reached by the Ikema Bridge, about 1.4 km long and opened in 1992, over shallow aquamarine water. Both are quick, scenic drives with quiet beaches and cafés.",
+"checked": "2026-11-28",
+"facts": [
+    ("Kurima Bridge", "1,690 m (1995)"),
+    ("Ikema Bridge", "About 1.4 km (1992)"),
+    ("Kurima beach", "Nagamahama"),
+    ("Ikema beaches", "Ikizu, Funakuzu"),
+],
+"body": """
+<h2 id="kurima">Kurima Island</h2>
+<p>Kurima's viewpoints, including the Ryugujo observation deck, look back over Yonaha Maehama and the bridge. Nagamahama on the north-west coast is usually much quieter than Maehama. Look for sea turtles from the bridge's low section on the Miyako side.</p>
+
+<h2 id="ikema">Ikema Island</h2>
+<p>The drive over the Ikema Bridge is one of Miyako's most beautiful. On the island, small beaches such as Ikizu and Funakuzu are good for a swim or snorkel, and the Yabiji reefs lie offshore.</p>
+<p>With Irabu (Japan's longest toll-free bridge, 3,540 m), these make Miyako's three big bridges. See <a href="/islands/irabu-and-shimoji/">Irabu and Shimoji</a> and our <a href="/islands/miyako-itinerary-3-days/">Miyako itinerary</a>.</p>
+""".replace("{AFF}", AFF),
+"faq": [
+    ("How long is Kurima Bridge?", "1,690 m; it opened in 1995."),
+    ("When did the Ikema Bridge open?", "In 1992."),
+],
+"sources": [
+    ("Tourist in Japan: bridges of Miyakojima", "https://www.touristinjapan.com/bridges-of-miyakojima/"),
+    ("GLT Japan: Kurima Bridge", "https://www.gltjp.com/en/directory/item/17462/"),
+    ("NAVITIME: scenic drives (Ikema Bridge 1992)", "https://japantravel.navitime.com/en/area/jp/guide/NTJtrv0259-th/"),
+    ("Lonely Planet: Ikema-Ohashi", "https://www.lonelyplanet.com/japan/miyako-jima/attractions/yonaha-maehama/a/poi-sig/1234012/356789"),
+    ("Miyako Tour: Irabu Bridge 3,540 m", "https://miyako-tour.com/en/column/bridge_20200619"),
+],
+"related": ["/islands/miyako/", "/islands/yonaha-maehama/", "/islands/irabu-and-shimoji/"],
+},
+
+# ------------------------------------------------------------ KARATE
+{
+"path": "/things-to-do/karate/",
+"title": "Karate in Okinawa: The Karate Kaikan, Dojo Training and Tours | Okinawa Island Guide",
+"h1": "Karate in Okinawa",
+"kicker": "Things to do",
+"description": "Okinawa is the birthplace of karate. How to visit the Okinawa Karate Kaikan museum, train at a dojo as a visitor, watch a class, and book karate experiences.",
+"lead": "Okinawa is the birthplace of karate, which grew from local fighting arts and Chinese influences and has since spread to more than 180 countries and regions. The best place to start is the Okinawa Karate Kaikan in Tomigusuku, about 14 minutes by car from Naha Airport. Opened in 2017, it has a museum with good English explanations and interactive training exhibits, open 9:00 to 18:00 and closed on Wednesdays. Visitors can also book trial lessons at dojos across the island.",
+"checked": "2026-11-28",
+"facts": [
+    ("Karate Kaikan", "Tomigusuku, opened 2017"),
+    ("Museum hours", "9:00&ndash;18:00 (last entry 17:30)"),
+    ("Closed", "Wednesdays, 30 Dec&ndash;3 Jan"),
+    ("From Naha Airport", "About 14 min by car"),
+],
+"body": """
+<h2 id="kaikan">Okinawa Karate Kaikan</h2>
+<p>The Karate Kaikan was built to preserve and promote Okinawan karate. Its exhibition room covers karate's history with documents, uniforms and weapons, and an interactive area lets you try traditional training methods. The main dojo, with its natural wood floors, can be watched from the stands, and practitioners can book it for training (reservations and fees required). There's a soba restaurant, Karate Cafe Agari, open 11:00 to 15:00.</p>
+
+<h2 id="train">Training as a visitor</h2>
+<ul>
+  <li><strong>Trial lessons:</strong> short introductory sessions for beginners, often with an English-speaking instructor, bookable online.</li>
+  <li><strong>Training for practitioners:</strong> many traditional dojos welcome visiting karateka; arrange in advance through your own style's organisation or the Karate Kaikan.</li>
+  <li><strong>Etiquette:</strong> bow when entering and leaving the dojo, follow the instructor, and take off shoes and jewellery.</li>
+</ul>
+<div class="book">
+  <h3>Book a karate experience</h3>
+  <p><!-- TP oig-karate-klook --><a href="https://klook.tpx.lu/uxfylUtU" {AFF}>Karate experiences on Klook</a> &middot; <a href="https://www.getyourguide.com/s/?q=Okinawa%20karate&partner_id=FSCTQJQ&utm_medium=online_publisher&cmp=okinawaislandguide" {AFF}>on GetYourGuide</a> &middot; <a href="https://www.viator.com/searchResults/all?text=Okinawa%20karate&pid=P00334768&mcid=42383&medium=link&campaign=okinawaislandguide" {AFF}>on Viator</a></p>
+</div>
+<p>See also <a href="/things-to-do/ryukyu-culture-experiences/">Ryukyu culture experiences</a>.</p>
+""".replace("{AFF}", AFF),
+"faq": [
+    ("Is Okinawa the birthplace of karate?", "Yes. Karate developed in Okinawa and spread around the world from there."),
+    ("Can tourists train in karate in Okinawa?", "Yes, through bookable trial lessons, or by arranging dojo training in advance if you already practise."),
+],
+"sources": [
+    ("Okinawa Karate Kaikan: about (official)", "https://www.karatekaikan.jp/en/pages/about"),
+    ("japan-guide.com: Okinawa Karate Kaikan", "https://www.japan-guide.com/e/e7130.html"),
+    ("NAVITIME: Karate Kaikan hours and closing days", "https://japantravel.navitime.com/en/area/jp/spot/02301-pn0002886/"),
+    ("ANA: Okinawa Karate Kaikan", "https://www.ana.co.jp/en/de/japan-travel-planner/okinawa/0000003.html"),
+],
+"related": ["/things-to-do/ryukyu-culture-experiences/", "/south/senagajima/", "/naha/"],
+},
+
+# ------------------------------------------------------------ AWAMORI
+{
+"path": "/things-to-do/awamori/",
+"title": "Awamori: Okinawa's Spirit, and Distilleries You Can Visit | Okinawa Island Guide",
+"h1": "Awamori and distillery visits",
+"kicker": "Things to do",
+"description": "What awamori is, how to drink it, aged kusu, and Okinawa distilleries open to visitors, including Zuisen in Shuri (free tour and tasting) and others reachable by car.",
+"lead": "Awamori is Okinawa's own distilled spirit, made from rice with black koji mould and usually 25&ndash;43% alcohol. Aged awamori is called kusu. Okinawa has dozens of distilleries, many offering free tours. The easiest to reach is Zuisen Distillery in Shuri, founded in 1887 and one of the three historic Shuri distilleries, a 10 to 15-minute walk from Shuri Station, with a free self-guided tour and tasting.",
+"checked": "2026-11-28",
+"facts": [
+    ("Made from", "Rice and black koji"),
+    ("Aged", "Kusu (3+ years)"),
+    ("Easiest visit", "Zuisen, Shuri (free)"),
+    ("Drink with", "Water or ice"),
+],
+"body": """
+<h2 id="drink">How to drink it</h2>
+<ul>
+  <li><strong>Mizuwari:</strong> with water, the local way at dinner.</li>
+  <li><strong>On the rocks</strong> for aged kusu.</li>
+  <li><strong>In cocktails</strong> with shikuwasa or other local citrus.</li>
+</ul>
+
+<h2 id="distilleries">Distilleries to visit</h2>
+<ul>
+  <li><strong>Zuisen (Shuri, Naha):</strong> founded 1887; video, displays and free tastings; closed Sundays, holidays and some Saturdays. Combine with <a href="/naha/shuri-castle/">Shuri Castle</a>.</li>
+  <li><strong>Chuko (Tomigusuku):</strong> free tours of a hand-operated distillery and a large wooden storehouse; reserve in advance.</li>
+  <li><strong>Helios (Nago):</strong> tours several times a day; handy on the way north.</li>
+</ul>
+<p>Most distilleries outside Naha need a car; if you'll be tasting, go with a <a href="/things-to-do/private-tours/">driver or tour</a>.</p>
+<div class="book">
+  <h3>Awamori tours</h3>
+  <p><a href="https://www.getyourguide.com/s/?q=awamori&partner_id=FSCTQJQ&utm_medium=online_publisher&cmp=okinawaislandguide" {AFF}>Awamori tastings on GetYourGuide</a> &middot; <a href="https://www.viator.com/searchResults/all?text=awamori%20Okinawa&pid=P00334768&mcid=42383&medium=link&campaign=okinawaislandguide" {AFF}>on Viator</a></p>
+</div>
+<p>Buying bottles to take home? See <a href="/things-to-do/shopping-and-souvenirs/">souvenirs</a> and check your home customs allowance.</p>
+""".replace("{AFF}", AFF),
+"faq": [
+    ("What is awamori?", "Okinawa's distilled rice spirit, made with black koji mould."),
+    ("Can you visit an awamori distillery in Naha?", "Yes. Zuisen Distillery near Shuri Castle offers a free self-guided tour and tasting."),
+],
+"sources": [
+    ("Michelin Guide: awamori tours in Okinawa", "https://guide.michelin.com/hk/en/article/travel/awamori-tour-in-okinawa"),
+    ("GLT Japan: Zuisen Distillery (founded 1887)", "https://www.gltjp.com/en/directory/item/13418/"),
+    ("Okinawa MICE: Zuisen visit details", "https://mice.okinawastory.jp/en/en-contents/contents-all/c-131/?lang=cn"),
+    ("Chuko Awamori: distillery tour (official)", "https://chuko-awamori.com/lang/en/tour"),
+],
+"related": ["/naha/nightlife/", "/things-to-do/okinawan-food/", "/naha/shuri-castle/"],
+},
+
+# ------------------------------------------------------------ GLASS
+{
+"path": "/south/ryukyu-glass-village/",
+"title": "Ryukyu Glass Village, Itoman: Glass-Blowing Experience | Okinawa Island Guide",
+"h1": "Ryukyu Glass Village",
+"kicker": "Main island",
+"description": "Visiting Ryukyu Glass Village in Itoman, Okinawa's largest handmade glass workshop: free entry, watching artisans, the glass-blowing experience, shops, and getting there.",
+"lead": "Ryukyu Glass Village in Itoman is the largest handmade glass workshop on Okinawa. Entry is free: you can watch artisans working at a kiln of about 1,300&deg;C, browse the shops and museum, and try making your own piece. A guided glass-blowing session costs about &yen;4,400, and your glass is ready to collect or post a few days later. It's about 25 minutes by car from Naha Airport and 3 minutes from the Himeyuri memorial.",
+"checked": "2026-11-28",
+"facts": [
+    ("Entry", "Free"),
+    ("Glass blowing", "About &yen;4,400"),
+    ("Hours", "About 9:00&ndash;18:00"),
+    ("From Naha Airport", "About 25 min by car"),
+],
+"body": """
+<h2 id="glass">About Ryukyu glass</h2>
+<p>Ryukyu glass is a post-war craft that began with recycled bottles, giving it its bubbles and bold colours. Today it's one of Okinawa's most popular souvenirs.</p>
+
+<h2 id="experience">Making your own</h2>
+<p>Staff guide you through gathering molten glass, shaping and blowing it, and choosing colours and patterns. Book ahead at busy times. Simpler activities, such as painting glass or making photo frames, suit younger children.</p>
+
+<h2 id="getting-there">Getting there</h2>
+<p>Drive about 25 minutes from Naha Airport. By bus, change at Itoman Bus Terminal for the Ryukyu Glass Village stop. Combine it with <a href="/south/itoman/">Itoman</a>, the <a href="/south/battle-of-okinawa-peace-memorials/">peace memorials</a> or <a href="/south/okinawa-world/">Okinawa World</a>. There are other glass studios in Onna and Uruma if you're staying further north.</p>
+<div class="book">
+  <h3>Book a glass-blowing session</h3>
+  <p><!-- TP oig-glass-klook --><a href="https://klook.tpx.lu/NYf6lBpq" {AFF}>Glass blowing on Klook</a> &middot; <a href="https://klook.tpx.lu/44J7QPFl" {AFF}>Culture experiences on Klook</a></p>
+</div>
+""".replace("{AFF}", AFF),
+"faq": [
+    ("How much is glass blowing at Ryukyu Glass Village?", "About &yen;4,400 per person; prices vary by item."),
+    ("Is Ryukyu Glass Village free?", "Yes, entry is free."),
+],
+"sources": [
+    ("Stars and Stripes Okinawa: Ryukyu Glass Village (&yen;4,400 experience)", "https://okinawa.stripes.com/travel/ryukyu-glass-village.html"),
+    ("Jeepe: Ryukyu Glass Village (free entry, access)", "https://www.jeepe.jp/en/articles/ryukyu-glass-village-1911"),
+    ("Stars and Stripes: largest handmade glass workshop", "https://www.stripes.com/living/pacific_travel/2025-09-11/ryukyu-glass-village-okinawa-19015697.html"),
+    ("Okinawa Island Guide (oki-islandguide.com): hours", "https://oki-islandguide.com/attractions/ryukyu-glass-village"),
+],
+"related": ["/south/itoman/", "/things-to-do/ryukyu-culture-experiences/", "/things-to-do/shopping-and-souvenirs/"],
+},
+
+# ------------------------------------------------------------ WITHOUT A CAR
+{
+"path": "/plan/okinawa-without-a-car/",
+"title": "Okinawa Without a Car: A Car-Free Itinerary | Okinawa Island Guide",
+"h1": "Okinawa without a car",
+"kicker": "Plan your trip",
+"description": "How to see Okinawa without driving: a car-free plan using the Yui Rail, express buses, day tours and ferries, where to stay, and which places are hard to reach.",
+"lead": "You can have a great trip to Okinawa without a car if you base yourself in Naha. The Yui Rail monorail covers the airport, Kokusai-dori and Shuri; ferries from Tomari Port reach the Kerama Islands; express buses run to Nago and Churaumi; and day tours cover the north and south. What's hard without a car is the far north (Yanbaru), the east coast islands and lesser-known beaches.",
+"checked": "2026-11-28",
+"facts": [
+    ("Base", "Naha"),
+    ("Monorail", "Airport, Kokusai-dori, Shuri"),
+    ("North", "Express bus or day tour"),
+    ("Hard car-free", "Yanbaru, east coast"),
+],
+"body": """
+<h2 id="plan">A 5-day car-free plan</h2>
+<ol>
+  <li><strong>Day 1:</strong> monorail from the airport; <a href="/naha/kokusai-dori/">Kokusai-dori</a> and <a href="/naha/makishi-market/">Makishi Market</a>.</li>
+  <li><strong>Day 2:</strong> monorail to <a href="/naha/shuri-castle/">Shuri Castle</a>; walk to Zuisen <a href="/things-to-do/awamori/">awamori distillery</a>.</li>
+  <li><strong>Day 3:</strong> northern day tour: Churaumi, Kouri Island and Cape Manzamo.</li>
+  <li><strong>Day 4:</strong> ferry to <a href="/islands/tokashiki/">Tokashiki</a> or <a href="/islands/zamami/">Zamami</a>.</li>
+  <li><strong>Day 5:</strong> southern half-day tour, or bus to <a href="/central/american-village/">American Village</a>.</li>
+</ol>
+
+<h2 id="how">How to get around</h2>
+<ul>
+  <li><strong>Yui Rail:</strong> 1- and 2-day passes; Suica works at the gates.</li>
+  <li><strong><a href="/plan/buses/">Buses</a>:</strong> cash or OKICA; express routes to Nago and Motobu.</li>
+  <li><strong>Day tours:</strong> the simplest way to see the north. See <a href="/plan/day-trips-from-naha/">day trips from Naha</a>.</li>
+  <li><strong>Taxis:</strong> affordable for short hops in Naha.</li>
+</ul>
+<p>Outer islands such as <a href="/islands/ishigaki/">Ishigaki</a> also work car-free with ferries and tours.</p>
+<div class="book">
+  <h3>Book tours</h3>
+  <p><a href="https://klook.tpx.lu/F8BKF7M2" {AFF}>Day tours on Klook</a> &middot; <a href="https://kkday.tpx.lu/wySVf3US" {AFF}>Northern tours on KKday</a></p>
+</div>
+""".replace("{AFF}", AFF),
+"faq": [
+    ("Can you visit Okinawa without a car?", "Yes, if you base yourself in Naha and use the monorail, buses, ferries and day tours."),
+    ("Where should I stay in Okinawa without a car?", "Naha, near a Yui Rail station."),
+],
+"sources": [
+    ("Visit Okinawa Japan: local buses (official)", "https://visitokinawajapan.com/plan-your-trip/getting-around-okinawa/okinawa-by-bus/local-buses/"),
+    ("Hoshino Resorts: Okinawa by local bus", "https://hoshinoresorts.com/en/guide/area/okinawa-area/okinawa/okinawa-island/howtoride_bus/"),
+    ("Visit Okinawa Japan: ferries between islands (official)", "https://visitokinawajapan.com/plan-your-trip/getting-around-okinawa/ferries-between-islands/"),
+],
+"related": ["/plan/buses/", "/plan/day-trips-from-naha/", "/where-to-stay/naha/"],
+},
+
+# ------------------------------------------------------------ FROM ASIA
+{
+"path": "/plan/okinawa-from-taiwan-korea-hong-kong/",
+"title": "Getting to Okinawa from Taiwan, Korea and Hong Kong | Okinawa Island Guide",
+"h1": "Getting to Okinawa from Taiwan, Korea and Hong Kong",
+"kicker": "Plan your trip",
+"description": "Flights to Naha from Taipei, Seoul, Busan and Hong Kong, direct flights to Ishigaki and Miyako, and the Yaima Maru ferry between Keelung and Ishigaki that began in May 2026.",
+"lead": "Okinawa is close to East Asia: Naha has direct flights from Taipei, Seoul, Busan, Hong Kong and other cities, many on low-cost airlines, and flights from Taipei take around 1.5 hours. Some routes go straight to Ishigaki or Miyako. Since 28 May 2026, the Yaima Maru ferry has also linked Keelung in northern Taiwan with Ishigaki overnight, in about 8 hours, the first regular passenger ferry on the route since 2008.",
+"checked": "2026-11-28",
+"facts": [
+    ("Taipei &rarr; Naha", "About 1.5 h flight"),
+    ("Direct routes", "Taipei, Seoul, Busan, Hong Kong"),
+    ("Ferry", "Keelung &harr; Ishigaki, about 8 h"),
+    ("Ferry since", "28 May 2026"),
+],
+"body": """
+<h2 id="flights">Flights</h2>
+<p>Routes and airlines change often, especially with low-cost carriers, so compare options for your dates. Flights from Seoul take about 2 to 2.5 hours and from Hong Kong about 2 hours. If you're visiting the Yaeyama Islands, check for direct flights to Ishigaki, which avoid a change in Naha.</p>
+<div class="book">
+  <h3>Compare flights</h3>
+  <p><a href="https://aviasales.tpx.lu/EGnmnwOw" {AFF}>Search flights to Okinawa on Aviasales</a></p>
+</div>
+
+<h2 id="ferry">The Keelung&ndash;Ishigaki ferry</h2>
+<p>The Yaima Maru, run by Shosen Yaima (Yaima Line), carries up to 545 passengers on the 270 km crossing, with cabins and dormitory rooms. It sails overnight, leaving Keelung late in the evening and arriving in Ishigaki the next morning. In its first months it ran once or twice a week; check the current schedule before planning around it. See <a href="/islands/ishigaki/">Ishigaki</a>.</p>
+
+<h2 id="tips">Tips</h2>
+<ul>
+  <li>Check your entry rules; see <a href="/plan/entry-requirements/">entry requirements</a>.</li>
+  <li>Low-cost fares often exclude checked bags.</li>
+  <li>Combine Okinawa with the mainland using a domestic flight; see <a href="/plan/japan-and-okinawa-itinerary/">adding Okinawa to a Japan trip</a>.</li>
+</ul>
+""".replace("{AFF}", AFF),
+"faq": [
+    ("Is there a ferry from Taiwan to Okinawa?", "Yes. Since 28 May 2026 the Yaima Maru has sailed between Keelung and Ishigaki, taking about 8 hours."),
+    ("How long is the flight from Taipei to Okinawa?", "About 1.5 hours to Naha."),
+],
+"sources": [
+    ("Jiji Press via Adnkronos: Keelung&ndash;Ishigaki ferry", "https://english.adnkronos.com/2026/05/28/ferry-service-to-link-japans-ishigaki-island-taiwan-city/"),
+    ("Focus Taiwan: Yaima Maru maiden voyage", "https://focustaiwan.tw/business/202605280018"),
+    ("Traffic News: Yaima Maru details (Japanese)", "https://trafficnews.jp/post/665153"),
+    ("Antara (Kyodo): route suspended in 2008", "https://jogja.antaranews.com/berita/831747/okinawa-jepang-terhubung-kembali-dengan-taiwan-setelah-18-tahun"),
+    ("Kupi: flights from Okinawa", "https://www.kupi.com/en/flights/from-okinawa"),
+],
+"related": ["/plan/getting-there/", "/islands/ishigaki/", "/plan/entry-requirements/"],
+},
+
+# ------------------------------------------------------------ STAY NAHA
+{
+"path": "/where-to-stay/naha/",
+"title": "Where to Stay in Naha: Best Areas for Every Trip | Okinawa Island Guide",
+"h1": "Where to stay in Naha",
+"kicker": "Where to stay",
+"description": "The best areas to stay in Naha: Kokusai-dori and Makishi, Kencho-mae, Omoromachi, Tomari for ferries, Shuri and Asahibashi, with who each suits and transport tips.",
+"lead": "For most visitors, the best place to stay in Naha is near Kokusai-dori, between Kencho-mae and Makishi monorail stations, for restaurants, shops and easy transport. Kencho-mae is handy for the airport and buses; Omoromachi is newer and quieter, with big shopping centres; Tomari suits early ferries to the Keramas; and Shuri is calm and close to the castle. Choose somewhere within a few minutes' walk of a Yui Rail station.",
+"checked": "2026-11-28",
+"facts": [
+    ("Best overall", "Kokusai-dori / Makishi"),
+    ("Airport and buses", "Kencho-mae, Asahibashi"),
+    ("Ferries", "Tomari"),
+    ("Quiet", "Shuri, Omoromachi"),
+],
+"body": """
+<h2 id="areas">Areas compared</h2>
+<div class="table-wrap"><table>
+  <caption>Where to stay in Naha</caption>
+  <thead><tr><th scope="col">Area</th><th scope="col">Best for</th><th scope="col">Nearest station</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Kokusai-dori / Makishi</th><td>First-timers, food, nightlife</td><td>Makishi, Miebashi</td></tr>
+    <tr><th scope="row">Kencho-mae</th><td>Airport access, buses, business hotels</td><td>Kencho-mae</td></tr>
+    <tr><th scope="row">Asahibashi</th><td>Naha Bus Terminal and buses across the island</td><td>Asahibashi</td></tr>
+    <tr><th scope="row">Tomari</th><td>Early ferries to the Kerama Islands</td><td>Miebashi (10 min walk)</td></tr>
+    <tr><th scope="row">Omoromachi</th><td>Families, shopping malls, quieter streets</td><td>Omoromachi</td></tr>
+    <tr><th scope="row">Shuri</th><td>History, calm evenings</td><td>Shuri</td></tr>
+  </tbody>
+</table></div>
+<!-- hotel links to add once traffic history is established -->
+
+<h2 id="tips">Tips</h2>
+<ul>
+  <li>Parking at Naha hotels often costs extra; if you'll rent a car, check before booking.</li>
+  <li>Many hotels hold bags before check-in; see <a href="/plan/luggage-storage/">luggage storage</a>.</li>
+  <li>From 1 February 2027, Okinawa adds a 2% accommodation tax (capped at &yen;2,000 per person per night).</li>
+</ul>
+<p>See <a href="/where-to-stay/">where to stay in Okinawa</a> for beach areas.</p>
+""".replace("{AFF}", AFF),
+"faq": [
+    ("Where is the best area to stay in Naha?", "Near Kokusai-dori, between Kencho-mae and Makishi stations."),
+    ("Is Naha a good base for Okinawa?", "Yes, especially without a car or for a short trip."),
+],
+"sources": [
+    ("Yui Rail: area guide (official)", "https://yui-rail.co.jp/navi/en/?p=246"),
+    ("Okinawa Prefecture: accommodation tax notice (official, PDF)", "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/038/948/syukuhakuzei_en_poster.pdf"),
+],
+"related": ["/where-to-stay/", "/naha/", "/plan/okinawa-without-a-car/"],
+},
+
+# ------------------------------------------------------------ STAY ISHIGAKI
+{
+"path": "/where-to-stay/ishigaki/",
+"title": "Where to Stay on Ishigaki: Town, Resorts or the North | Okinawa Island Guide",
+"h1": "Where to stay on Ishigaki",
+"kicker": "Where to stay",
+"description": "The best areas to stay on Ishigaki: Ishigaki town near the ferry terminal for island-hopping, beach resorts on the south and west coasts, and quiet stays near Kabira and the north.",
+"lead": "If you plan to island-hop, stay in Ishigaki town near the Ritou (remote islands) ferry terminal, where you'll find most restaurants and easy walks to the boats for Taketomi and Iriomote. For a beach holiday, choose a resort on the coast, such as around Maezato or Fusaki; for peace and nature, stay near Kabira or in the far north. Outside town, you'll want a car.",
+"checked": "2026-11-28",
+"facts": [
+    ("Island-hopping", "Ishigaki town, near the port"),
+    ("Beach resorts", "Maezato, Fusaki"),
+    ("Quiet", "Kabira, north"),
+    ("Outside town", "Car needed"),
+],
+"body": """
+<h2 id="areas">Areas</h2>
+<ul>
+  <li><strong>Ishigaki town:</strong> walk to the ferry terminal, Euglena Mall and dozens of restaurants serving Ishigaki beef. Best for short stays and day trips.</li>
+  <li><strong>South and west coast resorts:</strong> beachfront hotels with pools, 10&ndash;20 minutes from town.</li>
+  <li><strong>Kabira and the north:</strong> guesthouses and small hotels near <a href="/islands/kabira-bay/">Kabira Bay</a>, with dark skies for stargazing.</li>
+</ul>
+<!-- hotel links to add once traffic history is established -->
+<p>Staying a night on <a href="/islands/taketomi/">Taketomi</a> or <a href="/islands/iriomote/">Iriomote</a> is also worth it. See our <a href="/islands/ishigaki-itinerary-3-days/">3-day itinerary</a>.</p>
+""".replace("{AFF}", AFF),
+"faq": [
+    ("Where should I stay on Ishigaki for island-hopping?", "In Ishigaki town, near the remote islands ferry terminal."),
+    ("Do I need a car on Ishigaki?", "Not if you stay in town and focus on ferries; yes for the north and beaches."),
+],
+"sources": [
+    ("japan-guide.com: getting to the Yaeyama Islands", "https://www.japan-guide.com/e/e7202.html"),
+    ("Visit Okinawa Japan: ferries between islands (official)", "https://visitokinawajapan.com/plan-your-trip/getting-around-okinawa/ferries-between-islands/"),
+],
+"related": ["/islands/ishigaki/", "/where-to-stay/", "/islands/ishigaki-itinerary-3-days/"],
+},
+
+# ------------------------------------------------------------ STAY MIYAKO
+{
+"path": "/where-to-stay/miyako/",
+"title": "Where to Stay on Miyako: Hirara, Beach Resorts or Irabu | Okinawa Island Guide",
+"h1": "Where to stay on Miyako",
+"kicker": "Where to stay",
+"description": "The best areas to stay on Miyako: Hirara town for restaurants and value, beach resorts near Yonaha Maehama and Shigira, and Irabu and Shimoji for quiet luxury and diving.",
+"lead": "Miyako is a driving island, so choose your base by style. Hirara, the main town, has the most restaurants and good-value hotels. For a classic beach holiday, stay near Yonaha Maehama or at the big resorts around Shigira on the south coast. Irabu and Shimoji, across the Irabu Bridge, have quieter luxury hotels and are best for divers.",
+"checked": "2026-11-28",
+"facts": [
+    ("Value, food", "Hirara"),
+    ("Beach", "Yonaha Maehama, Shigira"),
+    ("Quiet, diving", "Irabu, Shimoji"),
+    ("Car", "Essential"),
+],
+"body": """
+<h2 id="areas">Areas</h2>
+<ul>
+  <li><strong>Hirara:</strong> restaurants, izakaya and convenience; 10&ndash;20 minutes from most beaches.</li>
+  <li><strong>Yonaha Maehama and the south-west:</strong> beachfront hotels next to <a href="/islands/yonaha-maehama/">Miyako's best-known beach</a>.</li>
+  <li><strong>Shigira (south coast):</strong> a large resort area with golf and several hotels.</li>
+  <li><strong><a href="/islands/irabu-and-shimoji/">Irabu and Shimoji</a>:</strong> villas and resorts near 17END and the dive sites.</li>
+</ul>
+<!-- hotel links to add once traffic history is established -->
+<p>See our <a href="/islands/miyako-itinerary-3-days/">3-day Miyako itinerary</a> and <a href="/where-to-stay/">where to stay in Okinawa</a>.</p>
+""".replace("{AFF}", AFF),
+"faq": [
+    ("Where should I stay on Miyako?", "Hirara for value and restaurants; near Yonaha Maehama or Shigira for beaches; Irabu for quiet luxury."),
+    ("Do you need a car on Miyako?", "Practically yes; the sights are spread out and buses are limited."),
+],
+"sources": [
+    ("Visit Okinawa Japan: Miyako Island (official)", "https://visitokinawajapan.com/destinations/miyako-islands/miyako-island/"),
+    ("Lonely Planet: Yonaha-Maehama", "https://www.lonelyplanet.com/pois/1234012"),
+],
+"related": ["/islands/miyako/", "/where-to-stay/", "/islands/miyako-itinerary-3-days/"],
+},
+
+# ------------------------------------------------------------ PACKING
+{
+"path": "/plan/packing-list/",
+"title": "Okinawa Packing List: What to Bring for Every Season | Okinawa Island Guide",
+"h1": "Okinawa packing list",
+"kicker": "Plan your trip",
+"description": "What to pack for Okinawa: beach gear, rash guards and reef shoes, rain and typhoon kit, winter layers, plug adaptors, documents, and what's easy to buy locally.",
+"lead": "Pack light, breathable clothes, a rash guard and reef shoes for the sea, and a light rain jacket for showers. From November to March add a warm layer and a windproof jacket. Bring your International Driving Permit if you'll drive, a Type A plug adaptor if needed (Japan uses 100 V), and some cash. Sunscreen, vinegar for jellyfish stings and most beach gear are easy to buy locally.",
+"checked": "2026-11-28",
+"facts": [
+    ("Plugs", "Type A, 100 V"),
+    ("Sea", "Rash guard, reef shoes"),
+    ("Winter", "Warm layer, windproof jacket"),
+    ("Documents", "Passport, IDP if driving"),
+],
+"body": """
+<h2 id="essentials">Essentials</h2>
+<ul>
+  <li>Passport, and an International Driving Permit (1949 Geneva) if you'll drive. See <a href="/plan/driving-in-okinawa/">driving</a>.</li>
+  <li><a href="/plan/travel-insurance/">Travel insurance</a> details and an <a href="/plan/esim/">eSIM</a>.</li>
+  <li>Some yen in cash. See <a href="/plan/money-and-payments/">money and payments</a>.</li>
+  <li>Type A plug adaptor and a small power bank.</li>
+</ul>
+
+<h2 id="beach">For the beach</h2>
+<ul>
+  <li>Rash guard or thin wetsuit (sun and jellyfish protection)</li>
+  <li>Reef shoes or water shoes</li>
+  <li>Reef-friendly sunscreen, hat and sunglasses</li>
+  <li>Dry bag for your phone</li>
+</ul>
+
+<h2 id="seasons">By season</h2>
+<ul>
+  <li><strong>Summer (June&ndash;September):</strong> very light clothes, refillable water bottle, rain jacket; see <a href="/plan/okinawa-in-summer/">summer</a>.</li>
+  <li><strong>Rainy season (May&ndash;June):</strong> umbrella and quick-dry shoes; see <a href="/plan/rainy-season/">rainy season</a>.</li>
+  <li><strong>Winter (December&ndash;February):</strong> sweater or fleece, light down or windproof jacket; see <a href="/plan/okinawa-in-winter/">winter</a>.</li>
+</ul>
+
+<h2 id="buy-there">Easy to buy there</h2>
+<p>Convenience stores and drugstores sell sunscreen, umbrellas, snacks and toiletries, and beach shops rent snorkelling gear. Hiking? Add sturdy shoes and insect repellent for <a href="/things-to-do/hiking-and-waterfalls/">forest trails</a>.</p>
+""".replace("{AFF}", AFF),
+"faq": [
+    ("What plug does Okinawa use?", "Type A (two flat pins), 100 V, the same as the rest of Japan."),
+    ("Do I need warm clothes for Okinawa?", "From November to March, yes: bring a warm layer and a windproof jacket for cool, breezy days."),
+],
+"sources": [
+    ("JNTO: electricity and plugs in Japan", "https://www.japan.travel/en/plan/"),
+    ("Okinawa Prefecture: habu jellyfish leaflet (official PDF)", "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/005/074/r8_english_leaflet.pdf"),
+],
+"related": ["/plan/best-time-to-visit/", "/plan/dangerous-sea-life/", "/plan/driving-in-okinawa/"],
 },
 
 ]
