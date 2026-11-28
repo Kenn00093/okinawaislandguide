@@ -1,0 +1,332 @@
+"""Builds OkinawaIslandGuide.com into ../site as plain static HTML.
+
+No JavaScript anywhere: every word is in the HTML that crawlers and AI answer engines
+download. Run:  python3 build/build.py
+"""
+
+import hashlib
+import html
+import json
+import re
+import shutil
+from datetime import date
+from pathlib import Path
+
+from config import LANG, NAV, SECTIONS, SITE_LIVE, SITE_NAME, SITE_TAGLINE, SITE_URL
+from content import PAGES
+
+ROOT = Path(__file__).resolve().parent.parent
+OUT = ROOT / "site"
+STATIC = ROOT / "build" / "static"
+CSS_VERSION = hashlib.md5((STATIC / "style.css").read_bytes()).hexdigest()[:8]
+PAGE_BY_PATH = {p["path"]: p for p in PAGES}
+
+
+def text(s):
+    return html.unescape(re.sub(r"<[^>]+>", "", s)).strip()
+
+
+def human_date(iso):
+    d = date.fromisoformat(iso)
+    return f"{d.day} {d.strftime('%B %Y')}"
+
+
+def ld(obj):
+    return ('<script type="application/ld+json">'
+            + json.dumps(obj, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+            + "</script>")
+
+
+ORG = {"@type": "Organization", "@id": SITE_URL + "/#organization", "name": SITE_NAME,
+       "url": SITE_URL + "/", "logo": SITE_URL + "/assets/logo-512.png", "description": SITE_TAGLINE}
+WEBSITE = {"@type": "WebSite", "@id": SITE_URL + "/#website", "name": SITE_NAME, "url": SITE_URL + "/",
+           "inLanguage": LANG, "publisher": {"@id": SITE_URL + "/#organization"}}
+
+
+def nav_html(current):
+    out = []
+    for path, label in NAV:
+        cur = ' aria-current="page"' if current and current.startswith(path) else ""
+        out.append(f'<li><a href="{path}"{cur}>{label}</a></li>')
+    return "\n        ".join(out)
+
+
+def layout(*, path, title, description, body, current="", schema=None, og_type="website", noindex=False):
+    url = SITE_URL + path
+    robots = ('<meta name="robots" content="noindex">' if (noindex or not SITE_LIVE) else
+              '<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">')
+    schema_html = ld({"@context": "https://schema.org", "@graph": [ORG, WEBSITE] + (schema or [])})
+    return f"""<!doctype html>
+<html lang="{LANG}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{title}</title>
+<meta name="description" content="{description}">
+{robots}
+<link rel="canonical" href="{url}">
+<link rel="alternate" type="text/plain" title="LLM summary" href="/llms.txt">
+<meta property="og:site_name" content="{SITE_NAME}">
+<meta property="og:type" content="{og_type}">
+<meta property="og:title" content="{title}">
+<meta property="og:description" content="{description}">
+<meta property="og:url" content="{url}">
+<meta property="og:image" content="{SITE_URL}/assets/logo-512.png">
+<meta name="theme-color" content="#1F3A68">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Zen+Maru+Gothic:wght@500;700&display=swap">
+<link rel="stylesheet" href="/style.css?v={CSS_VERSION}">
+{schema_html}
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/" aria-label="{SITE_NAME} home">
+      <img src="/assets/logo-mark.svg" width="44" height="44" alt="">
+      <span class="brand-word"><b>Okinawa</b><span>Island Guide</span></span>
+    </a>
+    <nav aria-label="Main">
+      <ul class="nav">
+        {nav_html(current)}
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main">
+{body}
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <p class="footer-brand">{SITE_NAME}</p>
+      <p>{SITE_TAGLINE}. Prices, hours and rules are checked against official sources, with the date shown on every page.</p>
+    </div>
+    <div>
+      <p class="footer-head">Guides</p>
+      <ul class="footer-links">
+        {"".join(f'<li><a href="{p}">{l}</a></li>' for p, l in NAV)}
+      </ul>
+    </div>
+    <div>
+      <p class="footer-head">About</p>
+      <ul class="footer-links">
+        <li><a href="/about/">About us</a></li>
+        <li><a href="/about/#disclosure">Disclosure</a></li>
+        <li><a href="/privacy/">Privacy</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap disclosure">
+    <p>Some links on this site are affiliate links. If you book through them we may earn a commission, at no extra cost to you.</p>
+    <p>&copy; {date.today().year} {SITE_NAME}. Published by NGM Holdings Inc.</p>
+  </div>
+</footer>
+</body>
+</html>
+"""
+
+
+def breadcrumb(items):
+    return {"@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": i + 1, "name": n, "item": SITE_URL + p}
+        for i, (n, p) in enumerate(items)]}
+
+
+def crumbs_for(p):
+    seg = p["path"].strip("/").split("/")[0]
+    trail = [("Home", "/")]
+    if seg in SECTIONS:
+        trail.append(SECTIONS[seg])
+    trail.append((text(p["h1"]).split(":")[0], p["path"]))
+    return trail
+
+
+def article_page(p):
+    path = p["path"]
+    toc = re.findall(r'<h2 id="([^"]+)">(.*?)</h2>', p["body"])
+    toc_html = "".join(f'<li><a href="#{i}">{t}</a></li>' for i, t in toc)
+    facts = "".join(f"<li><b>{k}</b>{v}</li>" for k, v in p["facts"])
+    faq_html = "".join(f'<div class="faq-item"><h3>{q}</h3><p>{a}</p></div>' for q, a in p["faq"])
+    sources = "".join(f'<li><a href="{u}" rel="noopener" target="_blank">{n}</a></li>' for n, u in p["sources"])
+    related = "".join(
+        f'<li><a class="card-link" href="{r}"><span class="card-kicker">{PAGE_BY_PATH[r]["kicker"]}</span>'
+        f'<span class="card-title">{PAGE_BY_PATH[r]["h1"]}</span></a></li>'
+        for r in p["related"] if r in PAGE_BY_PATH)
+    trail = crumbs_for(p)
+    crumbs = "".join(f'<li><a href="{u}">{n}</a></li>' for n, u in trail[:-1]) + \
+        f'<li aria-current="page">{trail[-1][0]}</li>'
+    affiliate_note = '<p class="small">Some links on this page are affiliate links.</p>' if 'rel="sponsored' in p["body"] else ""
+    body = f"""
+<article class="article">
+  <div class="wrap article-head">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol>{crumbs}</ol></nav>
+    <p class="kicker">{p['kicker']}</p>
+    <h1>{p['h1']}</h1>
+    <p class="lead">{p['lead']}</p>
+    <ul class="facts">{facts}</ul>
+    <p class="meta">By the {SITE_NAME} team &middot; Facts checked <time datetime="{p['checked']}">{human_date(p['checked'])}</time></p>
+    {affiliate_note}
+  </div>
+  <div class="wrap article-grid">
+    <aside class="toc" aria-label="On this page">
+      <p class="toc-head">On this page</p>
+      <ol>{toc_html}<li><a href="#faq">Common questions</a></li></ol>
+    </aside>
+    <div class="prose">
+      {p['body']}
+      <section id="faq" class="faq" aria-labelledby="faq-title">
+        <h2 id="faq-title">Common questions</h2>
+        {faq_html}
+      </section>
+      <section class="sources" aria-labelledby="src-title">
+        <h2 id="src-title">Sources</h2>
+        <ul>{sources}</ul>
+        <p>Prices and hours change. Check the official site before you travel.</p>
+      </section>
+    </div>
+  </div>
+  {f'<section class="wrap related" aria-labelledby="rel-title"><h2 id="rel-title">Keep planning</h2><ul class="cards">{related}</ul></section>' if related else '<div class="related"></div>'}
+</article>
+"""
+    schema = [
+        {"@type": "Article", "@id": SITE_URL + path + "#article", "headline": text(p["h1"]),
+         "description": text(p["description"]), "inLanguage": LANG,
+         "dateModified": p["checked"], "datePublished": p["checked"],
+         "mainEntityOfPage": SITE_URL + path, "author": {"@id": SITE_URL + "/#organization"},
+         "publisher": {"@id": SITE_URL + "/#organization"}},
+        breadcrumb(trail),
+        {"@type": "FAQPage", "@id": SITE_URL + path + "#faq", "mainEntity": [
+            {"@type": "Question", "name": text(q), "acceptedAnswer": {"@type": "Answer", "text": text(a)}}
+            for q, a in p["faq"]]},
+    ]
+    return layout(path=path, title=p["title"], description=p["description"], body=body,
+                  current=trail[1][1] if len(trail) > 2 else "", schema=schema, og_type="article")
+
+
+def home_page():
+    cards = "".join(
+        f'<li><a class="card-link" href="{p["path"]}"><span class="card-kicker">{p["kicker"]}</span>'
+        f'<span class="card-title">{p["h1"]}</span><span class="card-text">{p["description"]}</span></a></li>'
+        for p in PAGES)
+    body = f"""
+<section class="hero">
+  <div class="wrap hero-inner">
+    <p class="kicker">Okinawa travel guide</p>
+    <h1>Okinawa and its islands, planned properly</h1>
+    <p class="lead">Beaches, islands, Shuri Castle, the aquarium, festivals and food, from Naha to Ishigaki and Miyako. Every price, opening time and booking rule is checked against official sources and dated, so you can plan with confidence.</p>
+  </div>
+</section>
+<section class="wrap answer" aria-labelledby="quick-title">
+  <h2 id="quick-title">Okinawa in one paragraph</h2>
+  <p>Okinawa is Japan's southernmost prefecture: a subtropical chain of islands stretching from the main island, where Naha and its airport are, south-west towards Taiwan. Most visitors fly into Naha, rent a car for the main island, and add a short flight or ferry to the Kerama, Miyako or Yaeyama islands for the clearest water. The islands were once the independent Ryukyu Kingdom, which is why the food, music and architecture feel different from the rest of Japan.</p>
+</section>
+<section class="wrap" style="margin-top:44px;padding-bottom:56px" aria-labelledby="guides-title">
+  <h2 id="guides-title">Latest guides</h2>
+  <ul class="cards">{cards}</ul>
+</section>
+"""
+    schema = [{"@type": "WebPage", "@id": SITE_URL + "/#webpage", "url": SITE_URL + "/", "name": SITE_NAME,
+               "isPartOf": {"@id": SITE_URL + "/#website"}}]
+    return layout(path="/", title="Okinawa Island Guide: Practical Travel Guide to Okinawa and Its Islands",
+                  description="A practical, up-to-date travel guide to Okinawa: Shuri Castle, Churaumi Aquarium, beaches, islands, getting around and where to stay.",
+                  body=body, schema=schema)
+
+
+def simple_page(path, title, description, kicker, h1, inner):
+    body = f"""
+<article class="article">
+  <div class="wrap article-head"><p class="kicker">{kicker}</p><h1>{h1}</h1></div>
+  <div class="wrap prose" style="padding-bottom:56px">{inner}</div>
+</article>"""
+    return layout(path=path, title=title, description=description, body=body)
+
+
+ABOUT = """
+<p>Okinawa Island Guide is a practical travel guide to Okinawa's main island and outer islands, published by NGM Holdings Inc.</p>
+<h2 id="standards">How we keep it accurate</h2>
+<ul>
+  <li>Every price, opening time and booking rule comes from the official source where one exists, and each page lists its sources.</li>
+  <li>Every page shows the date its facts were last checked.</li>
+  <li>When rules change, such as Shuri Castle's new reservation system, we update the page and the date.</li>
+</ul>
+<h2 id="disclosure">Disclosure</h2>
+<p>Some links on this site are affiliate links to booking sites such as tour, ticket, eSIM, car rental and hotel providers. If you book through them we may earn a commission, at no extra cost to you. Partners never pay to change what a guide says.</p>
+"""
+
+PRIVACY = """
+<p>This site does not use cookies, tracking scripts or advertising networks.</p>
+<h2 id="logs">Server logs</h2>
+<p>Our hosting provider, Cloudflare, may keep standard technical logs (such as IP addresses) for security and performance.</p>
+<h2 id="links">Links to other sites</h2>
+<p>Booking partners and other external sites have their own privacy policies.</p>
+"""
+
+
+def sitemap(paths):
+    urls = "".join(f"<url><loc>{SITE_URL}{p}</loc></url>" for p in paths)
+    return f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>\n'
+
+
+def robots():
+    bots = ["GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-SearchBot", "Claude-User",
+            "PerplexityBot", "Perplexity-User", "Google-Extended", "Applebot-Extended", "Bingbot"]
+    return ("User-agent: *\nAllow: /\n\n" + "".join(f"User-agent: {b}\nAllow: /\n\n" for b in bots)
+            + f"Sitemap: {SITE_URL}/sitemap.xml\n")
+
+
+def llms_txt():
+    lines = [f"# {SITE_NAME}", "", f"> {SITE_TAGLINE}. Each page shows the date its facts were checked.", "", "## Guides", ""]
+    lines += [f"- [{text(p['h1'])}]({SITE_URL}{p['path']}): {text(p['lead'])}" for p in PAGES]
+    return "\n".join(lines) + "\n"
+
+
+HEADERS = """/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: SAMEORIGIN
+
+/style.css
+  Cache-Control: public, max-age=86400
+
+/assets/*
+  Cache-Control: public, max-age=86400
+"""
+
+
+def write(rel, content):
+    f = OUT / rel.lstrip("/")
+    f.parent.mkdir(parents=True, exist_ok=True)
+    f.write_text(content, encoding="utf-8")
+
+
+def main():
+    if OUT.exists():
+        shutil.rmtree(OUT)
+    shutil.copytree(STATIC, OUT)
+    paths = ["/"]
+    write("index.html", home_page())
+    for p in PAGES:
+        write(p["path"] + "index.html", article_page(p))
+        paths.append(p["path"])
+    write("about/index.html", simple_page("/about/", f"About {SITE_NAME}: Who We Are and Our Disclosure",
+          "Who publishes Okinawa Island Guide, how we keep facts current, and our affiliate disclosure.",
+          "About", f"About {SITE_NAME}", ABOUT)); paths.append("/about/")
+    write("privacy/index.html", simple_page("/privacy/", f"Privacy Policy | {SITE_NAME}",
+          "How Okinawa Island Guide handles your information: no cookies or tracking.", "Privacy", "Privacy policy", PRIVACY)); paths.append("/privacy/")
+    write("404.html", layout(path="/404.html", title=f"Page not found | {SITE_NAME}", description="Page not found.",
+          body='<section class="wrap article-head notfound"><h1>We couldn\'t find that page</h1><p class="lead">It may have moved, or it\'s still being written. <a href="/">Go to the home page</a>.</p></section>',
+          noindex=True))
+    write("sitemap.xml", sitemap(paths))
+    write("robots.txt", robots())
+    write("llms.txt", llms_txt())
+    write("_headers", HEADERS)
+    print(f"Built {len(paths)} pages into {OUT} (live={SITE_LIVE})")
+
+
+if __name__ == "__main__":
+    main()
