@@ -798,4 +798,257 @@ PAGES = [
 "related": ["/plan/best-time-to-visit/", "/plan/getting-there/"],
 },
 
+# ------------------------------------------------------------------------ NAHA
+{
+"path": "/naha/",
+"title": "Naha Travel Guide: Things to Do in Okinawa's Capital | Okinawa Island Guide",
+"h1": "Naha: things to do in Okinawa's capital",
+"kicker": "Main island",
+"description": "What to see and do in Naha: Kokusai-dori, Makishi Public Market, Tsuboya pottery street, Shuri Castle, Tamaudun, Shikinaen Garden and Naminoue, with prices, hours and how to get around.",
+"lead": "Naha is Okinawa's capital and the easiest place to start a trip: the airport is next door and the Yui Rail monorail runs through the centre. Give it at least a full day. Walk Kokusai-dori and the covered market streets, eat at Makishi Public Market, browse the pottery shops of Tsuboya, then spend a morning in Shuri for the castle, the royal mausoleum and Shikinaen Garden.",
+"checked": "2026-11-28",
+"facts": [
+    ("Time needed", "1 to 2 days"),
+    ("Getting around", "Yui Rail, walking, buses"),
+    ("Royal sites", "Shuri Castle, Tamaudun, Shikinaen"),
+    ("Car needed?", "No"),
+],
+"body": """
+<h2 id="kokusai">Kokusai-dori and the market streets</h2>
+<p>Kokusai-dori (&ldquo;International Street&rdquo;) is Naha's main shopping street, about a 5-minute walk from Kencho-mae Station. It's lined with souvenir shops, restaurants and bars. The covered arcades that branch off it, such as Heiwa-dori, lead into the older market area.</p>
+
+<h2 id="makishi">Makishi Public Market</h2>
+<p>Naha City First Makishi Public Market is Okinawa's largest market. It was rebuilt and reopened in March 2023. The ground floor sells fish, meat and local produce, and the restaurants upstairs will cook what you buy for a small fee, usually around &yen;500 for up to three items. Pay the stall for the ingredients and the restaurant for the cooking.</p>
+<ul>
+  <li><strong>Hours:</strong> roughly 8:00 to 22:00, varying by shop; last orders upstairs around 20:00</li>
+  <li><strong>Tip:</strong> pick your restaurant first and check its cooking fee before you buy, and bring cash</li>
+</ul>
+
+<h2 id="tsuboya">Tsuboya pottery street</h2>
+<p>Tsuboya is the home of Okinawan pottery (<em>yachimun</em>). Its stone-paved main street has kilns, workshops and shops selling everything from cups to <em>shisa</em> lion-dogs. The Naha Municipal Tsuboya Pottery Museum (&yen;350, 10:00&ndash;18:00, closed Mondays) explains the history. It's about a 10-minute walk from Makishi Station.</p>
+
+<h2 id="shuri">Shuri: castle, mausoleum and garden</h2>
+<p>Shuri, at the eastern end of the monorail, was the royal capital of the Ryukyu Kingdom. Three of its sites are part of a UNESCO World Heritage listing.</p>
+<div class="table-wrap"><table>
+  <caption>Royal sites in Shuri</caption>
+  <thead><tr><th scope="col">Site</th><th scope="col">Adult entry</th><th scope="col">Hours</th><th scope="col">Closed</th></tr></thead>
+  <tbody>
+    <tr><th scope="row"><a href="/naha/shuri-castle/">Shuri Castle</a></th><td>&yen;1,000 (paid area)</td><td>See our guide</td><td>&ndash;</td></tr>
+    <tr><th scope="row">Tamaudun Royal Mausoleum</th><td>&yen;300</td><td>9:00&ndash;18:00 (last entry 17:30)</td><td>Open daily</td></tr>
+    <tr><th scope="row">Shikinaen Garden</th><td>&yen;400</td><td>9:00&ndash;18:00 Apr&ndash;Sep; 9:00&ndash;17:30 Oct&ndash;Mar</td><td>Wednesdays</td></tr>
+  </tbody>
+</table></div>
+<p>Tamaudun, built in 1501, is a short walk from the castle. Shikinaen, the royal family's former villa and garden, isn't on the monorail: take a taxi or a bus (lines 2, 3, 5 or 14) to the Shikinaen-mae stop. Shuri Castle's main hall reopened in November 2026 with timed reservations, so read our <a href="/naha/shuri-castle/">Shuri Castle guide</a> before you go.</p>
+
+<h2 id="more">More to see</h2>
+<ul>
+  <li><strong>Naminoue Shrine and beach:</strong> a shrine on a cliff above the city's own small beach.</li>
+  <li><strong>Okinawa Prefectural Museum and Art Museum</strong> in Omoromachi, for Ryukyu history and culture.</li>
+  <li><strong>Tomari Port,</strong> where boats leave for the Kerama Islands. See our <a href="/things-to-do/beaches/">beaches guide</a>.</li>
+</ul>
+<div class="book">
+  <h3>Naha tours and experiences</h3>
+  <p><a href="https://www.getyourguide.com/s/?q=Naha&partner_id=FSCTQJQ&utm_medium=online_publisher&cmp=okinawaislandguide" {AFF}>Naha tours on GetYourGuide</a> &middot; <a href="https://www.viator.com/searchResults/all?text=Naha&pid=P00334768&mcid=42383&medium=link&campaign=okinawaislandguide" {AFF}>on Viator</a></p>
+</div>
+
+<h2 id="stay">Staying in Naha</h2>
+<p>Naha is the best base if you don't have a car. Hotels near Kencho-mae, Asahibashi or Makishi stations put you within walking distance of Kokusai-dori. See <a href="/where-to-stay/">where to stay</a> for other areas.</p>
+""".replace("{AFF}", AFF),
+"faq": [
+    ("How many days do you need in Naha?", "One full day covers Kokusai-dori, the market and Tsuboya; add a morning for Shuri Castle, Tamaudun and Shikinaen."),
+    ("Is Shikinaen Garden open every day?", "No. It closes on Wednesdays (or the next day if Wednesday is a public holiday)."),
+    ("How does the Makishi Public Market cooking work?", "Buy seafood or meat downstairs, then take it to a restaurant upstairs, which cooks it for a fee of around &yen;500 for up to three items."),
+],
+"sources": [
+    ("Government of Japan: Makishi Public Market (Nov 2025)", "https://www.gov-online.go.jp/hlj/en/november_2025/november_2025-07.html"),
+    ("Enjoy Okinawa: Makishi Public Market hours", "https://enjoyokinawa.cerulean-blue.co.jp/en/tourism/81"),
+    ("Yui Rail: Tsuboya Pottery Museum", "https://www.yui-rail.co.jp/navi/en/?p=1483"),
+    ("GLT Japan: Tamaudun", "https://www.gltjp.com/en/directory/item/13319/"),
+    ("GLT Japan: Shikinaen Royal Garden", "https://www.gltjp.com/en/directory/item/13316/"),
+    ("Navitime: Shikinaen hours and fees", "https://travel.navitime.com/en/area/jp/spot/02301-1300669/"),
+],
+"related": ["/naha/shuri-castle/", "/where-to-stay/", "/plan/getting-around/"],
+},
+
+# --------------------------------------------------------------------- ISHIGAKI
+{
+"path": "/islands/ishigaki/",
+"title": "Ishigaki Island Guide: Kabira Bay, Taketomi and Iriomote | Okinawa Island Guide",
+"h1": "Ishigaki Island and the Yaeyama Islands",
+"kicker": "Islands",
+"description": "How to visit Ishigaki: flights, Kabira Bay's glass-bottom boats (no swimming), snorkelling, and day trips by fast ferry to Taketomi and Iriomote.",
+"lead": "Ishigaki is the gateway to the Yaeyama Islands, about 400 km south-west of Okinawa's main island and an hour's flight from Naha. Its best-known sight, Kabira Bay, is for looking rather than swimming: you see the coral from a glass-bottom boat. Ishigaki Port is the hub for fast ferries to Taketomi, Iriomote and the smaller islands, so plan at least three nights to make the most of it.",
+"checked": "2026-11-28",
+"facts": [
+    ("Flight from Naha", "About 1 hour"),
+    ("Kabira Bay", "No swimming; glass-bottom boats"),
+    ("To Taketomi", "15 min by fast ferry"),
+    ("To Iriomote", "40 to 50 min by fast ferry"),
+],
+"body": """
+<h2 id="getting-there">Getting there</h2>
+<p>Ishigaki is reached by air. Flights from Naha take about an hour, and there are direct flights from Tokyo (about 3 to 3.5 hours), Osaka (about 2.5 hours), Nagoya and Fukuoka. The airport is on the east coast; most hotels are in the town near the port or along the coast. A rental car is the easiest way to get around the island itself.</p>
+
+<h2 id="kabira">Kabira Bay</h2>
+<p>Kabira Bay's turquoise water and small islets are Ishigaki's postcard view. Swimming and snorkelling from the beach aren't allowed, because of strong currents and boat traffic. Instead, take a glass-bottom boat: trips last about 30 minutes and cost roughly &yen;1,300 to &yen;2,000 depending on the operator. Looking at the bay from the shore and the Kabira Park lookout is free.</p>
+
+<h2 id="sea">Snorkelling and diving</h2>
+<p>Swimming, snorkelling and diving are among the island's most popular activities elsewhere around the coast. Shiraho Reef on the south-east shore has the largest community of blue coral in the Northern Hemisphere, with glass-bottom boat tours of its own. Boat snorkel tours also go out to sandbars and reefs off the island.</p>
+
+<h2 id="islands">Day trips to the Yaeyama islands</h2>
+<div class="table-wrap"><table>
+  <caption>Fast ferries from Ishigaki Port</caption>
+  <thead><tr><th scope="col">Island</th><th scope="col">Time</th><th scope="col">Known for</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Taketomi</th><td>15 min</td><td>Traditional village of red-tiled houses and white sand lanes</td></tr>
+    <tr><th scope="row">Kohama</th><td>30 min</td><td>Quiet island with resorts and views</td></tr>
+    <tr><th scope="row">Kuroshima</th><td>30 min</td><td>Flat cattle-farming island, good by bicycle</td></tr>
+    <tr><th scope="row">Iriomote (Ohara / Uehara)</th><td>40 / 50 min</td><td>Jungle, mangrove rivers and waterfalls</td></tr>
+    <tr><th scope="row">Hateruma</th><td>1 h</td><td>Japan's southernmost inhabited island</td></tr>
+  </tbody>
+</table></div>
+<p>Ferries can be cancelled in rough seas, especially on the longer routes to Hateruma. Iriomote is big enough to deserve a night or two; a guided kayak or mangrove tour is the easiest way to see it.</p>
+<div class="book">
+  <h3>Ishigaki tours</h3>
+  <p><!-- TP sub-IDs oig-ishigaki-* --><a href="https://klook.tpx.lu/ijGYzNZm" {AFF}>Ishigaki tours on Klook</a> &middot; <a href="https://kkday.tpx.lu/WZwRDx2S" {AFF}>on KKday</a> &middot; <a href="https://www.getyourguide.com/s/?q=Ishigaki&partner_id=FSCTQJQ&utm_medium=online_publisher&cmp=okinawaislandguide" {AFF}>on GetYourGuide</a></p>
+</div>
+
+<h2 id="when">When to go</h2>
+<p>The Yaeyama Islands are warm all year. Summer brings the calmest, clearest water but also typhoon risk; see <a href="/plan/best-time-to-visit/">the best time to visit</a> and leave a spare day in case flights or ferries are cancelled.</p>
+""".replace("{AFF}", AFF),
+"faq": [
+    ("Can you swim at Kabira Bay?", "No. Swimming and snorkelling from the beach aren't permitted. Take a glass-bottom boat to see the coral instead."),
+    ("How long is the flight from Naha to Ishigaki?", "About an hour."),
+    ("Can you visit Taketomi as a day trip from Ishigaki?", "Yes. The fast ferry takes about 15 minutes, so a half or full day is plenty."),
+    ("How many days do you need on Ishigaki?", "At least three nights to see Ishigaki itself and take a day trip to Taketomi or Iriomote."),
+],
+"sources": [
+    ("Visit Okinawa Japan: Ishigaki Island (official)", "https://visitokinawajapan.com/?p=1720"),
+    ("Visit Okinawa Japan: ferries between islands (official)", "https://visitokinawajapan.com/plan-your-trip/getting-around-okinawa/ferries-between-islands/"),
+    ("ANA: Kabira Bay glass-bottom boats", "https://www.ana.co.jp/en/us/japan-travel-planner/okinawa/0000007.html"),
+    ("Watabi: Ishigaki and Yaeyama guide (glass boat fares)", "https://watabi.org/en/articles/ishigaki-yaeyama-guide"),
+    ("Jeepe: Ishigaki travel guide (flight times)", "https://www.jeepe.jp/en/articles/ishigaki-island-travel-guide-1480"),
+],
+"related": ["/islands/miyako/", "/things-to-do/beaches/", "/plan/getting-around/"],
+},
+
+# ----------------------------------------------------------------------- MIYAKO
+{
+"path": "/islands/miyako/",
+"title": "Miyako Island Guide: Yonaha Maehama, Irabu Bridge and Beaches | Okinawa Island Guide",
+"h1": "Miyako Island: beaches and bridges",
+"kicker": "Islands",
+"description": "How to visit Miyako Island: flights from Naha and mainland Japan, Yonaha Maehama Beach, the Irabu Bridge and bridge-linked islands, Cape Higashi-Hennazaki and 17END.",
+"lead": "Miyako Island is a beach island about 45 to 50 minutes by air from Naha, with some of Japan's clearest water. Its best-known beach, Yonaha Maehama, has about 7 km of white sand. Bridges link Miyako to Irabu, Shimoji, Kurima and Ikema islands, so with a rental car you can drive across several islands in a day, including the 3.5 km Irabu Bridge, Japan's longest toll-free bridge.",
+"checked": "2026-11-28",
+"facts": [
+    ("Flight from Naha", "About 45 to 50 minutes"),
+    ("Best beach", "Yonaha Maehama (about 7 km)"),
+    ("Irabu Bridge", "3,540 m, toll-free"),
+    ("Getting around", "Rental car"),
+],
+"body": """
+<h2 id="getting-there">Getting there</h2>
+<p>Miyako is only reachable by plane. Flights from Naha take about 45 to 50 minutes, and there are direct flights from Tokyo Haneda, Osaka Kansai, Nagoya and Fukuoka. The island has two airports: Miyako Airport, near the main town of Hirara, and Shimojishima Airport on Shimoji Island, handy for Irabu and 17END.</p>
+<p>The island is compact: driving between its two furthest capes takes about 45 minutes. A rental car is by far the easiest way to see it.</p>
+
+<h2 id="beaches">Beaches</h2>
+<ul>
+  <li><strong>Yonaha Maehama:</strong> about 7 km of white sand and shallow water, regularly named one of Japan's best beaches, and a good sunset spot.</li>
+  <li><strong>Sunayama Beach:</strong> reached over a sand hill, with a natural rock arch.</li>
+  <li><strong>Yoshino Beach:</strong> known for snorkelling close to shore.</li>
+</ul>
+<p>As on the main island, swim at beaches with set swimming areas in season and follow local signs. See our <a href="/things-to-do/beaches/#safety">beach safety tips</a>.</p>
+
+<h2 id="bridges">The bridges and outer islands</h2>
+<ul>
+  <li><strong>Irabu Bridge</strong> (3,540 m) to Irabu and Shimoji islands, about 15 to 20 minutes' drive from Hirara.</li>
+  <li><strong>17END,</strong> at the north end of Shimojishima Airport's runway, is famous for its clear water and for the white sandbars that appear at low tide. Whether they show depends on the tide and the weather; keep to the marked areas.</li>
+  <li><strong>Kurima Bridge</strong> to Kurima Island, opposite Yonaha Maehama.</li>
+  <li><strong>Ikema Bridge</strong> to Ikema Island at the northern tip.</li>
+</ul>
+
+<h2 id="cape">Cape Higashi-Hennazaki</h2>
+<p>This long, thin cape at the island's eastern tip has cliffs, a lighthouse and wide-open sea views. It's also one of the island's best spots for stargazing.</p>
+<div class="book">
+  <h3>Miyako tours</h3>
+  <p><!-- TP sub-ID oig-miyako-klook --><a href="https://klook.tpx.lu/nVDWcWjt" {AFF}>Miyako tours on Klook</a> &middot; <a href="https://www.getyourguide.com/s/?q=Miyakojima&partner_id=FSCTQJQ&utm_medium=online_publisher&cmp=okinawaislandguide" {AFF}>on GetYourGuide</a></p>
+</div>
+
+<h2 id="food">Food</h2>
+<p>Try Miyako soba, local mangoes in early summer, and <em>yukishio</em>, a fine &ldquo;snow salt&rdquo; made on the island.</p>
+""".replace("{AFF}", AFF),
+"faq": [
+    ("How do you get to Miyako Island?", "By plane: about 45 to 50 minutes from Naha, or direct from Tokyo, Osaka, Nagoya or Fukuoka."),
+    ("Do I need a car on Miyako?", "It's strongly recommended. The beaches, capes and bridge-linked islands are spread out and buses are limited."),
+    ("What is the longest bridge on Miyako?", "The Irabu Bridge, 3,540 m, Japan's longest toll-free bridge."),
+],
+"sources": [
+    ("Visit Okinawa Japan: Miyako Island (official)", "https://visitokinawajapan.com/destinations/miyako-islands/miyako-island/"),
+    ("japan-guide.com: Miyako Island", "https://www.japan-guide.com/e/e7300.html"),
+    ("Watabi: Miyakojima guide", "https://watabi.org/en/articles/miyakojima-guide"),
+    ("Veltra: Miyako sightseeing guide", "https://cruise.veltra.com/magazine/articles/miyako-port-sightseeing-guide"),
+    ("JAL: Miyakojima beaches", "https://www.jal.co.jp/br/en/guide-to-japan/destinations/articles/okinawa/miyakojima-island-best-bearches-of-okinawa.html"),
+],
+"related": ["/islands/ishigaki/", "/things-to-do/beaches/", "/plan/best-time-to-visit/"],
+},
+
+# ------------------------------------------------------------------ ITINERARY
+{
+"path": "/plan/okinawa-itinerary-5-days/",
+"title": "5 Days in Okinawa: A Practical Itinerary | Okinawa Island Guide",
+"h1": "5 days in Okinawa: an itinerary",
+"kicker": "Plan your trip",
+"description": "A practical 5-day Okinawa itinerary: Naha and Shuri, the Kerama Islands by boat, the Onna coast, Churaumi Aquarium and the north, with a rental car for days 3 to 5.",
+"lead": "Five days is enough to see the best of Okinawa's main island and one outer island. Spend two days in Naha (including a boat day to the Kerama Islands) without a car, then pick up a rental car and spend three days heading north via the Onna coast, Churaumi Aquarium and the Motobu Peninsula. Stay two nights in Naha and three in the north.",
+"checked": "2026-11-28",
+"facts": [
+    ("Bases", "Naha (2 nights), north (3 nights)"),
+    ("Car", "Days 3 to 5 only"),
+    ("Book ahead", "Shuri Castle, Kerama boat, car"),
+    ("Swap", "Junglia for a beach day"),
+],
+"body": """
+<h2 id="day1">Day 1: Naha and Shuri</h2>
+<ul>
+  <li><strong>Morning:</strong> take the Yui Rail to Shuri. Visit <a href="/naha/shuri-castle/">Shuri Castle</a> (book a timed Seiden slot) and Tamaudun.</li>
+  <li><strong>Afternoon:</strong> Shikinaen Garden (closed Wednesdays), then Tsuboya pottery street.</li>
+  <li><strong>Evening:</strong> dinner at <a href="/naha/#makishi">Makishi Public Market</a> and a walk along Kokusai-dori.</li>
+</ul>
+
+<h2 id="day2">Day 2: the Kerama Islands</h2>
+<p>Take an early express boat from Tomari Port to Zamami (50 minutes to 1 hour 10 minutes) for Furuzamami Beach, or join a snorkel tour. Book the boat ahead in summer, and keep a backup plan in Naha in case rough seas cancel sailings.</p>
+
+<h2 id="day3">Day 3: Onna coast</h2>
+<p>Pick up your <a href="/plan/car-rental/">rental car</a> and drive north. Stop at American Village in Chatan, then Cape Maeda for snorkelling or a Blue Cave tour, and Cape Manzamo at sunset. Stay on the Onna coast or continue to Nago.</p>
+
+<h2 id="day4">Day 4: Churaumi Aquarium and Motobu</h2>
+<p>Arrive at <a href="/north/churaumi-aquarium/">Churaumi Aquarium</a> when it opens to beat the crowds. Afterwards, swim at Emerald Beach next door, then drive over the bridge to Kouri Island. Stay in Motobu or Nago.</p>
+
+<h2 id="day5">Day 5: the north, then back to Naha</h2>
+<p>Choose between <a href="/north/junglia/">Junglia</a>, the new theme park near Nago, or a quieter morning in the Yanbaru forest. Allow about 2 hours to drive back to Naha Airport, and longer at rush hour.</p>
+
+<h2 id="tweaks">Ways to change it</h2>
+<ul>
+  <li><strong>No car?</strong> Stay in Naha all five nights and replace days 3 to 5 with a northern <a href="/plan/getting-around/#tours">day tour</a>, a second island day and a beach day in Chatan.</li>
+  <li><strong>More beach time?</strong> Swap the Kerama day for a flight to <a href="/islands/miyako/">Miyako</a> or <a href="/islands/ishigaki/">Ishigaki</a> and add two nights there.</li>
+  <li><strong>Winter (January to March)?</strong> Add a <a href="/plan/best-time-to-visit/">whale-watching</a> trip from Naha.</li>
+</ul>
+<div class="book">
+  <h3>Book the key pieces</h3>
+  <p><a href="https://klook.tpx.lu/iv1iawWK" {AFF}>Churaumi tickets on Klook</a> &middot; <a href="https://klook.tpx.lu/7laDG8K6" {AFF}>Kerama trips on Klook</a> &middot; <a href="https://klook.tpx.lu/0RicyoIW" {AFF}>Car rental on Klook</a></p>
+</div>
+""".replace("{AFF}", AFF),
+"faq": [
+    ("Is 5 days enough for Okinawa?", "Yes for the main island and one boat trip. For Ishigaki or Miyako as well, plan a week or more."),
+    ("Do I need a car for 5 days in Okinawa?", "Not for Naha. For the north and the aquarium, a car for the last three days saves a lot of time."),
+    ("Where should I stay on a 5-day trip?", "Two nights in Naha, then three in Onna, Nago or Motobu."),
+],
+"sources": [
+    ("Visit Okinawa Japan: ferries between islands (official)", "https://visitokinawajapan.com/plan-your-trip/getting-around-okinawa/ferries-between-islands/"),
+    ("Avygeo: driving times from Naha", "https://www.avygeo.com/en/guide/asia/japan/r-792-okinawa/where-to-stay"),
+],
+"related": ["/where-to-stay/", "/plan/car-rental/", "/plan/getting-around/"],
+},
+
 ]
