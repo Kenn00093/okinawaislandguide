@@ -1170,4 +1170,260 @@ PAGES = [
 "related": ["/north/churaumi-aquarium/", "/north/junglia/", "/plan/okinawa-itinerary-5-days/"],
 },
 
+# ----------------------------------------------------------- BATTLE OF OKINAWA
+{
+"path": "/south/battle-of-okinawa-peace-memorials/",
+"title": "Battle of Okinawa Sites and Peace Memorials: A Visitor's Guide | Okinawa Island Guide",
+"h1": "Battle of Okinawa: peace memorials and museums",
+"kicker": "History",
+"description": "A respectful guide to visiting Okinawa's Second World War sites: Peace Memorial Park and the Cornerstone of Peace, the Prefectural Peace Memorial Museum, the Himeyuri Peace Museum and the former Navy Underground Headquarters.",
+"lead": "The Battle of Okinawa in 1945 was one of the deadliest of the Second World War, and it killed a large share of Okinawa's civilians. The main memorials are in the south of the main island, within about 30 minutes of Naha by car. Peace Memorial Park in Itoman, with the Cornerstone of Peace and the Prefectural Peace Memorial Museum, is the most important. The Himeyuri Peace Museum and the former Navy Underground Headquarters are nearby, so the sites fit into one day.",
+"checked": "2026-11-28",
+"facts": [
+    ("Where", "Southern main island (Itoman, Tomigusuku)"),
+    ("Time needed", "Half a day to a full day"),
+    ("Memorial Day", "23 June (Okinawa Irei no Hi)"),
+    ("Getting there", "Car recommended; some buses"),
+],
+"body": """
+<h2 id="history">Why these sites matter</h2>
+<p>American forces landed on Okinawa's main island on 1 April 1945. The fighting lasted almost three months and ended in the south of the island, around Mabuni in present-day Itoman, where Peace Memorial Park now stands. Soldiers from both sides died, and so did a very large number of Okinawan civilians, many of them caught between the armies in caves and villages in the south. Every year on 23 June, Okinawa Memorial Day, a ceremony is held at the park.</p>
+<p>These are places of mourning for many local families. Visit quietly, dress respectfully, and follow any request not to take photos.</p>
+
+<h2 id="sites">The main sites</h2>
+<div class="table-wrap"><table>
+  <caption>War memorials and museums in southern Okinawa</caption>
+  <thead><tr><th scope="col">Site</th><th scope="col">Adult entry</th><th scope="col">Hours</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Peace Memorial Park and Cornerstone of Peace (Itoman)</th><td>Free</td><td>Park open daily</td></tr>
+    <tr><th scope="row">Okinawa Prefectural Peace Memorial Museum (in the park)</th><td>&yen;300 for the permanent exhibition</td><td>9:00&ndash;17:00 (exhibition entry until 16:30); closed 29 Dec&ndash;3 Jan</td></tr>
+    <tr><th scope="row">Himeyuri Peace Museum (Itoman)</th><td>&yen;450</td><td>9:00&ndash;17:25 (last entry 17:00); open daily</td></tr>
+    <tr><th scope="row">Former Japanese Navy Underground Headquarters (Tomigusuku)</th><td>&yen;600</td><td>9:00&ndash;17:00 (last entry 16:30)</td></tr>
+  </tbody>
+</table></div>
+
+<h3 id="peace-park">Peace Memorial Park and the Cornerstone of Peace</h3>
+<p>The park sits on the cliffs at Mabuni, overlooking the sea. The Cornerstone of Peace is a set of black granite walls carved with the names of those who died in the battle, regardless of nationality or whether they were soldiers or civilians. It's free to visit. The National Okinawa War Cemetery and a Peace Statue are also in the park.</p>
+
+<h3 id="museum">Okinawa Prefectural Peace Memorial Museum</h3>
+<p>The museum tells the story of the battle from the point of view of Okinawa's people, including testimonies from survivors. The building is free to enter; only the permanent exhibition rooms charge admission. Allow at least an hour and a half.</p>
+
+<h3 id="himeyuri">Himeyuri Peace Museum</h3>
+<p>This museum remembers the Himeyuri student corps, schoolgirls and teachers mobilised as nurses, most of whom died in the final weeks of the battle. It's about 10 minutes by car from Peace Memorial Park. The Himeyuri Cenotaph outside can be visited even when the museum is closed. Online tickets are sold at a discount.</p>
+
+<h3 id="navy-hq">Former Japanese Navy Underground Headquarters</h3>
+<p>Dug by hand in 1944, this tunnel complex was the Japanese navy's command centre. Of about 450 m of tunnels, around 300 m are open to visitors. It's in Tomigusuku, between Naha and the southern sites, and has a lookout over Naha.</p>
+
+<h2 id="visiting">Planning your visit</h2>
+<ul>
+  <li><strong>By car</strong> the three southern sites fit into one day from Naha. Start at the Navy Headquarters, then Himeyuri, then Peace Memorial Park.</li>
+  <li><strong>By bus,</strong> route 82 links Himeyuri and the Heiwa-kinendo-iriguchi stop by Peace Memorial Park (about 15 minutes).</li>
+  <li>These sites are emotionally heavy. Many visitors pair them with a quieter afternoon on the southern coast rather than a theme park.</li>
+</ul>
+""".replace("{AFF}", AFF),
+"faq": [
+    ("Where is the Okinawa Peace Memorial Park?", "In Mabuni, Itoman, in the south of the main island, about 30 minutes or more by car from Naha."),
+    ("Is the Cornerstone of Peace free to visit?", "Yes. The park and the Cornerstone of Peace are free; the Prefectural Peace Memorial Museum charges &yen;300 for its permanent exhibition."),
+    ("What is Okinawa Memorial Day?", "23 June, when Okinawa remembers those who died in the Battle of Okinawa, with a ceremony at Peace Memorial Park."),
+    ("Can you visit the Battle of Okinawa sites without a car?", "Yes, by bus, though it's slower. Route 82 connects the Himeyuri Peace Museum with Peace Memorial Park."),
+],
+"sources": [
+    ("Himeyuri Peace Museum: visitor information (official)", "https://www.himeyuri.or.jp/?p=2384"),
+    ("Himeyuri Peace Museum: access (official)", "https://www.himeyuri.or.jp/info-2/"),
+    ("Okinawa Peace Memorial Museum: hours and fees", "https://okinawa-tourism.pages.dev/en/spots/okinawa-peace-memorial-museum/"),
+    ("Navitime: former Navy Underground Headquarters", "https://travel.navitime.com/en/area/jp/spot/02301-1800233/"),
+    ("Okinawa Prefectural Peace Memorial Museum (official)", "https://peace-museum.okinawa.jp/"),
+],
+"related": ["/naha/", "/naha/shuri-castle/", "/plan/okinawa-itinerary-5-days/"],
+},
+
+# ------------------------------------------------------------- KERAMA ISLANDS
+{
+"path": "/islands/kerama/",
+"title": "Kerama Islands Guide: Zamami, Aka and Tokashiki from Naha | Okinawa Island Guide",
+"h1": "The Kerama Islands: Zamami, Aka and Tokashiki",
+"kicker": "Islands",
+"description": "How to visit the Kerama Islands from Naha: express boats and ferries from Tomari Port, fares, which island to choose, Furuzamami Beach, snorkelling and winter whale watching.",
+"lead": "The Kerama Islands are the easiest outer islands to reach from Naha: express boats from Tomari Port take 40 minutes to Tokashiki and 50 minutes to just over an hour to Aka and Zamami. They're part of Keramashoto National Park, known for very clear water, coral and sea turtles. Go for a day trip, but a night or two lets you enjoy the islands after the day visitors leave.",
+"checked": "2026-11-28",
+"facts": [
+    ("From", "Tomari Port, Naha"),
+    ("Express boat", "40 min (Tokashiki) to about 1 h (Zamami)"),
+    ("Best beach", "Furuzamami (Zamami)"),
+    ("Book ahead", "Express boats, especially in summer"),
+],
+"body": """
+<h2 id="which">Which island?</h2>
+<div class="table-wrap"><table>
+  <caption>The main Kerama islands</caption>
+  <thead><tr><th scope="col">Island</th><th scope="col">Express boat</th><th scope="col">Regular ferry</th><th scope="col">Best for</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Tokashiki</th><td>40 min (Marine Liner)</td><td>1 h 10 min</td><td>The quickest trip; Aharen and Tokashiku beaches</td></tr>
+    <tr><th scope="row">Aka</th><td>50 min</td><td>1 h 30 min</td><td>Small and quiet, with diving shops; bridges to Geruma and Fukaji</td></tr>
+    <tr><th scope="row">Zamami</th><td>50 min to 1 h 10 min</td><td>2 h</td><td>Furuzamami Beach, viewpoints, whale watching in winter</td></tr>
+  </tbody>
+</table></div>
+
+<h2 id="boats">Boats and fares</h2>
+<ul>
+  <li><strong>Zamami and Aka</strong> are served by the village-run express boat Queen Zamami and the slower Ferry Zamami. The Queen has cost about &yen;3,140 one way for adults and the ferry about &yen;2,120, with children half price. Fares have risen slightly in recent seasons, so check the village website.</li>
+  <li><strong>Tokashiki</strong> is served by the Marine Liner Tokashiki express (about &yen;2,490 one way) and the Ferry Tokashiki (about &yen;1,660), plus a small environmental tax.</li>
+  <li><strong>Departures</strong> are from Tomari Port (&ldquo;Tomarin&rdquo;) in Naha, but the express boats and ferries leave from different piers, so check which one your ticket is for.</li>
+  <li><strong>Booking</strong> opens two months ahead. Timetables change month by month and boats are cancelled in rough seas.</li>
+</ul>
+
+<h2 id="zamami">Zamami</h2>
+<p>Furuzamami Beach, about 20 minutes' walk or a short bus ride from the port, has white sand, shallow water and coral close to shore. The island's lookouts give views over the whole Kerama chain. From late December to early April, Zamami is one of Okinawa's main bases for whale watching, as humpback whales visit to breed.</p>
+
+<h2 id="aka">Aka</h2>
+<p>Aka is tiny and relaxed, with Nishihama Beach and dive shops that take you to some of the islands' best reefs. Bridges link it to the smaller islands of Geruma and Fukaji.</p>
+
+<h2 id="tokashiki">Tokashiki</h2>
+<p>The largest of the islands and the closest to Naha. Aharen Beach, on the far side from the port, is the main beach for swimming and snorkelling, reached by bus from the port.</p>
+<div class="book">
+  <h3>Kerama trips and snorkel tours</h3>
+  <p>A tour from Naha takes care of boats, gear and timing, which is easiest on a day trip.</p>
+  <p><a href="https://klook.tpx.lu/7laDG8K6" {AFF}>Kerama Islands trips on Klook</a> &middot; <a href="https://www.getyourguide.com/s/?q=Kerama%20Islands&partner_id=FSCTQJQ&utm_medium=online_publisher&cmp=okinawaislandguide" {AFF}>on GetYourGuide</a></p>
+</div>
+<p>See our <a href="/things-to-do/beaches/#safety">beach safety tips</a> before you swim.</p>
+""".replace("{AFF}", AFF),
+"faq": [
+    ("How do you get to the Kerama Islands?", "By express boat or ferry from Tomari Port in Naha: 40 minutes to Tokashiki and about an hour to Zamami on the fastest boats."),
+    ("Can you do the Kerama Islands as a day trip?", "Yes. Take a morning express boat out and an afternoon boat back, or join a day tour from Naha."),
+    ("Which Kerama island is best?", "Zamami for Furuzamami Beach and whale watching, Aka for diving and quiet, Tokashiki for the shortest trip."),
+],
+"sources": [
+    ("Visit Okinawa Japan: ferries between islands (official)", "https://visitokinawajapan.com/plan-your-trip/getting-around-okinawa/ferries-between-islands/"),
+    ("Zamami English Guide: ferry fares", "https://zamamienglishguide.com/ferries"),
+    ("Okinawa Island Guide (oki-islandguide.com): Tomari to Zamami and Aka", "https://www.oki-islandguide.com/getting-here-and-around/from-tomari-port-naha-city-to-zamami-aka-port"),
+    ("Activity Japan: getting to Tokashiki", "https://en.activityjapan.com/feature/tokashikijima_access"),
+    ("Rakuten Travel: best beaches in Okinawa", "https://travel.rakuten.com/contents/usa/en-us/guide/best-beaches-okinawa/"),
+],
+"related": ["/things-to-do/beaches/", "/islands/", "/plan/getting-around/"],
+},
+
+# --------------------------------------------------------------------- FOOD
+{
+"path": "/things-to-do/okinawan-food/",
+"title": "Okinawan Food: 10 Dishes to Try and Where to Eat Them | Okinawa Island Guide",
+"h1": "Okinawan food: what to eat",
+"kicker": "Things to do",
+"description": "A guide to Okinawan food: Okinawa soba, goya champuru, rafute, taco rice, sea grapes, sata andagi, awamori and more, with tips on where to try them.",
+"lead": "Okinawan food is different from the rest of Japan's, shaped by the Ryukyu Kingdom's trade with China and South-East Asia and, more recently, by American influence. Start with three everyday dishes you'll find everywhere: Okinawa soba noodles, goya champuru stir-fry and taco rice. Then try rafute (slow-braised pork belly), sea grapes and a glass of awamori, the local spirit.",
+"checked": "2026-11-28",
+"facts": [
+    ("Must-try", "Okinawa soba, goya champuru, taco rice"),
+    ("Local drink", "Awamori, Orion beer"),
+    ("Sweet", "Sata andagi doughnuts"),
+    ("Where", "Shokudo diners, izakaya, markets"),
+],
+"body": """
+<h2 id="dishes">Dishes to try</h2>
+<div class="table-wrap"><table>
+  <caption>Okinawan dishes</caption>
+  <thead><tr><th scope="col">Dish</th><th scope="col">What it is</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Okinawa soba</th><td>Thick wheat noodles (not buckwheat) in a pork and bonito broth, topped with pork, fish cake, green onion and pickled ginger. With stewed pork ribs it's called soki soba.</td></tr>
+    <tr><th scope="row">Goya champuru</th><td>A stir-fry of bitter melon with tofu, egg and pork or Spam. &ldquo;Champuru&rdquo; means &ldquo;mixed&rdquo;; tofu and fu (wheat gluten) versions are common too.</td></tr>
+    <tr><th scope="row">Rafute</th><td>Pork belly simmered for hours in soy sauce, sugar and awamori until it's meltingly tender. Once a royal-court dish.</td></tr>
+    <tr><th scope="row">Taco rice</th><td>Taco filling, lettuce, tomato and cheese on rice. Created in Okinawa from Mexican-American tacos, and now a local comfort food.</td></tr>
+    <tr><th scope="row">Umibudo (sea grapes)</th><td>Small, salty, popping seaweed, eaten with a dipping sauce.</td></tr>
+    <tr><th scope="row">Tebichi and mimiga</th><td>Braised pig's trotters and sliced pig's ear, both popular izakaya dishes.</td></tr>
+    <tr><th scope="row">Okinawan tempura</th><td>Thick, fluffy batter, eaten as a snack rather than with a dipping sauce.</td></tr>
+    <tr><th scope="row">Sata andagi</th><td>Dense, round Okinawan doughnuts.</td></tr>
+    <tr><th scope="row">Beni imo</th><td>Purple sweet potato, in tarts, ice cream and sweets.</td></tr>
+    <tr><th scope="row">Shikuwasa</th><td>A small, sour local citrus, drunk as juice or squeezed over food.</td></tr>
+  </tbody>
+</table></div>
+
+<h2 id="drinks">Drinks</h2>
+<p><strong>Awamori</strong> is Okinawa's own distilled spirit, made from long-grain rice with black koji mould and often aged in clay pots. It's strong, so drink it with water or on the rocks. <strong>Orion</strong> is the local beer. Chilli-infused awamori (<em>koregusu</em>) is the table condiment for Okinawa soba.</p>
+
+<h2 id="where">Where to eat</h2>
+<ul>
+  <li><strong>Shokudo</strong> (local diners) for cheap set meals of soba and champuru.</li>
+  <li><strong>Izakaya</strong> for rafute, tebichi, sea grapes and awamori in the evening.</li>
+  <li><a href="/naha/#makishi"><strong>Makishi Public Market</strong></a> in Naha, where you buy seafood downstairs and have it cooked upstairs.</li>
+  <li><strong>Motobu</strong> has a cluster of long-running soba shops; see our <a href="/north/motobu/">Motobu guide</a>.</li>
+</ul>
+<div class="book">
+  <h3>Food tours and cooking classes</h3>
+  <p><a href="https://www.getyourguide.com/s/?q=Okinawa%20food%20tour&partner_id=FSCTQJQ&utm_medium=online_publisher&cmp=okinawaislandguide" {AFF}>Food tours on GetYourGuide</a> &middot; <a href="https://www.viator.com/searchResults/all?text=Okinawa%20food&pid=P00334768&mcid=42383&medium=link&campaign=okinawaislandguide" {AFF}>on Viator</a></p>
+</div>
+""".replace("{AFF}", AFF),
+"faq": [
+    ("What is Okinawa's most famous food?", "Okinawa soba and goya champuru are the dishes you'll find everywhere, followed by taco rice and rafute."),
+    ("Is Okinawa soba made from buckwheat?", "No. Despite the name, it's made from wheat flour, more like a thick ramen or udon."),
+    ("What is awamori?", "Okinawa's traditional distilled spirit, made from long-grain rice with black koji mould and often aged in clay pots."),
+],
+"sources": [
+    ("japan-guide.com: Okinawa food guide", "https://www.japan-guide.com/e/e7128.html"),
+    ("JNTO: Okinawa cuisine (official)", "https://www.japan.travel/en/ca/cuisine/okinawa/"),
+    ("JETRO: Okinawa gourmet", "https://japan-food.jetro.go.jp/campaign2023/en/gourmet/okinawa"),
+    ("OIST: Okinawan food", "https://groups.oist.jp/node/34227"),
+],
+"related": ["/naha/", "/north/motobu/", "/plan/okinawa-itinerary-5-days/"],
+},
+
+# --------------------------------------------------------------------- YANBARU
+{
+"path": "/north/yanbaru/",
+"title": "Yanbaru National Park Guide: Okinawa's Northern Forest | Okinawa Island Guide",
+"h1": "Yanbaru: Okinawa's northern forest",
+"kicker": "Main island",
+"description": "A guide to Yanbaru National Park, the UNESCO-listed subtropical forest of northern Okinawa: Hiji Falls, Cape Hedo, Daisekirinzan, the Okinawa rail and the Gesashi mangroves.",
+"lead": "Yanbaru is the forested north of Okinawa's main island, a national park since 2016 and part of a UNESCO World Natural Heritage site since July 2021. It's home to rare wildlife found nowhere else, including the flightless Okinawa rail. The easiest highlights are the 1.5 km walk to Hiji Falls, the cliffs of Cape Hedo at the island's northern tip, and the rock trails of Daisekirinzan. A car is essential.",
+"checked": "2026-11-28",
+"facts": [
+    ("Status", "National park (2016), UNESCO (2021)"),
+    ("From Naha", "About 2.5 hours to Cape Hedo"),
+    ("Easy walk", "Hiji Falls, about 1.5 km"),
+    ("Car needed?", "Yes, or a guided tour"),
+],
+"body": """
+<h2 id="about">About Yanbaru</h2>
+<p>Yanbaru National Park covers the mountainous northern end of the main island, with some of Japan's largest evergreen broad-leaved forests, rugged cliffs, karst rock near Cape Hedo and a mangrove forest at Gesashi Bay. In 2021 it was inscribed by UNESCO together with Amami-Oshima, Tokunoshima and Iriomote for its biodiversity. Rare species include the Okinawa rail (<em>yanbaru kuina</em>), the Okinawa woodpecker and the Yanbaru long-armed scarab beetle.</p>
+
+<h2 id="highlights">Highlights</h2>
+<div class="table-wrap"><table>
+  <caption>Main sights in Yanbaru</caption>
+  <thead><tr><th scope="col">Sight</th><th scope="col">What to expect</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Hiji Falls</th><td>The main island's tallest waterfall (about 26 m), at the end of an easy, well-kept 1.5 km riverside path. There's a campsite and an entry fee.</td></tr>
+    <tr><th scope="row">Cape Hedo</th><td>The northernmost point of the main island, with cliffs and sea views. On clear days you can see Yoron Island in Kagoshima Prefecture.</td></tr>
+    <tr><th scope="row">Daisekirinzan</th><td>Karst rock formations with four walking trails and a lookout towards Cape Hedo. Paid entry.</td></tr>
+    <tr><th scope="row">Okinawa Rail Ecology Center</th><td>The best place to learn about, and sometimes see, the rare flightless rail.</td></tr>
+    <tr><th scope="row">Gesashi Bay</th><td>Mangrove forest on the east coast, explored by canoe or kayak tour.</td></tr>
+    <tr><th scope="row">Mt Yonaha</th><td>The highest peak on the main island; walking with a guide is recommended.</td></tr>
+  </tbody>
+</table></div>
+
+<h2 id="visiting">Visiting tips</h2>
+<ul>
+  <li><strong>Drive carefully.</strong> Okinawa rails and other wildlife are killed by cars every year. Keep to the speed limits on forest roads, and report injured rails.</li>
+  <li><strong>Start early.</strong> Cape Hedo is about 2.5 hours from Naha Airport. Stay in Nago or Motobu to make it an easier day.</li>
+  <li><strong>Wear proper shoes</strong> and bring water and insect repellent; trails can be muddy.</li>
+  <li><strong>Consider a guide</strong> for night wildlife walks, mangrove kayaking or Mt Yonaha.</li>
+</ul>
+<div class="book">
+  <h3>Yanbaru tours</h3>
+  <p><!-- TP sub-ID oig-yanbaru-klook --><a href="https://klook.tpx.lu/G11ArYvV" {AFF}>Yanbaru tours on Klook</a> &middot; <a href="https://www.getyourguide.com/s/?q=Yanbaru&partner_id=FSCTQJQ&utm_medium=online_publisher&cmp=okinawaislandguide" {AFF}>on GetYourGuide</a></p>
+</div>
+<p>Combine Yanbaru with <a href="/north/junglia/">Junglia</a>, the new theme park on its edge, or the <a href="/north/motobu/">Motobu Peninsula</a>.</p>
+""".replace("{AFF}", AFF),
+"faq": [
+    ("Is Yanbaru a World Heritage Site?", "Yes. Since July 2021 it has been part of the UNESCO World Natural Heritage site 'Amami-Oshima Island, Tokunoshima Island, Northern part of Okinawa Island, and Iriomote Island'."),
+    ("How long is the walk to Hiji Falls?", "About 1.5 km each way on a well-maintained path."),
+    ("Can you see the Okinawa rail?", "It's shy and rare. The Okinawa Rail Ecology Center is the best place to learn about it; drivers sometimes see one crossing forest roads."),
+],
+"sources": [
+    ("Ministry of the Environment: Yambaru National Park highlights (official)", "https://www.env.go.jp/en/nature/nps/park/yambaru/guide/view.html"),
+    ("JNTO National Parks: Yambaru", "https://www.japan.travel/national-parks/parks/yambaru/explore/"),
+    ("nippon.com: Yanbaru, northern Okinawa's natural heritage", "https://nippon.com/en/guide-to-japan/gu900206"),
+    ("Ministry of the Environment: Amami-Okinawa World Heritage (PDF)", "https://kyushu.env.go.jp/okinawa/amami-okinawa/en/plans/area/pdf/a-5-e.pdf"),
+    ("Jeepe: Churaumi and Yanbaru guide (drive times)", "https://www.jeepe.jp/en/articles/okinawa-churaumi-yanbaru-guide-2157"),
+],
+"related": ["/north/junglia/", "/north/motobu/", "/plan/car-rental/"],
+},
+
 ]

@@ -261,12 +261,12 @@ HUBS = {
         "<ul><li><strong>Kerama Islands</strong> (Tokashiki, Zamami, Aka): the closest, 40 minutes to 2 hours by boat from Tomari Port in Naha. Good for a day trip or a night or two.</li>"
         "<li><strong>Miyako Islands:</strong> a short flight from Naha, known for long white beaches such as Yonaha Maehama.</li>"
         "<li><strong>Yaeyama Islands</strong> (Ishigaki, Taketomi, Iriomote and others): fly to Ishigaki, then take express boats to the smaller islands, 15 minutes to Taketomi and 40 to 50 minutes to Iriomote.</li></ul>"
-        "<p>See <a href=\"/plan/getting-around/#islands\">getting around</a> for ferry times and <a href=\"/things-to-do/beaches/\">beaches</a> for the best island beaches. Island guides: <a href=\"/islands/ishigaki/\">Ishigaki and the Yaeyama Islands</a> and <a href=\"/islands/miyako/\">Miyako</a>.</p>",
+        "<p>See <a href=\"/plan/getting-around/#islands\">getting around</a> for ferry times and <a href=\"/things-to-do/beaches/\">beaches</a> for the best island beaches. Island guides: <a href=\"/islands/kerama/\">the Kerama Islands</a>, <a href=\"/islands/ishigaki/\">Ishigaki and the Yaeyama Islands</a> and <a href=\"/islands/miyako/\">Miyako</a>.</p>",
         ("islands",)),
     "/things-to-do/": ("Things to do", "Things to Do in Okinawa: Beaches, Attractions and Tours | " + SITE_NAME,
         "The best things to do in Okinawa: beaches and snorkelling, Churaumi Aquarium, Shuri Castle, Junglia and tours.",
         "<p>From beaches and snorkelling to the aquarium, castles and theme parks, these guides cover what's worth your time in Okinawa.</p>",
-        ("things-to-do", "naha", "north")),
+        ("things-to-do", "naha", "north", "south")),
 }
 
 
