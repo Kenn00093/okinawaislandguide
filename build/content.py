@@ -1426,4 +1426,1048 @@ PAGES = [
 "related": ["/north/junglia/", "/north/motobu/", "/plan/car-rental/"],
 },
 
+# ------------------------------------------------------------ WHALE WATCHING
+{
+"path": "/things-to-do/whale-watching/",
+"title": "Whale Watching in Okinawa 2027: Season, Tours and Prices | Okinawa Island Guide",
+"h1": "Whale watching in Okinawa",
+"kicker": "Things to do",
+"description": "When and where to see humpback whales in Okinawa: the December to April season, tours from Naha, Chatan and Motobu, Zamami's whale-watching association, prices and tips.",
+"lead": "Humpback whales come to the warm waters around Okinawa's Kerama Islands from December to April to breed and raise their calves, and the peak is February to March. You can join a tour from Naha, Chatan or Motobu on the main island, or base yourself on Zamami, where the village whale-watching association runs trips at a standard price of &yen;6,600 for adults. Many operators offer a refund or a free retry if you don't see a whale during the peak weeks.",
+"checked": "2026-11-28",
+"facts": [
+    ("Season", "Late December to early April"),
+    ("Peak", "February to mid-March"),
+    ("Where", "Kerama Islands, off Naha and Motobu"),
+    ("Zamami tour", "&yen;6,600 adults, &yen;3,300 children"),
+],
+"body": """
+<h2 id="season">When to go</h2>
+<p>Humpback whales arrive in Okinawan waters around December and stay until about April. Zamami's whale-watching season runs from late December to early April. Sightings are most reliable from February to mid-March, which is when many tour companies offer a sighting guarantee (a refund or a free second trip if you don't see a whale).</p>
+
+<h2 id="where">Where to go from</h2>
+<div class="table-wrap"><table>
+  <caption>Whale-watching departure points</caption>
+  <thead><tr><th scope="col">Departure</th><th scope="col">Good for</th><th scope="col">Notes</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Naha</th><td>The easiest option; many tours include hotel pick-up</td><td>Usually about 3 hours; several sailings a day</td></tr>
+    <tr><th scope="row">Chatan</th><td>Staying in central Okinawa or Chatan</td><td>English-language tours leave from Hamagawa fishing port</td></tr>
+    <tr><th scope="row">Motobu</th><td>Staying in the north, near Churaumi</td><td>Whales seen near Ie Island; fewer boats</td></tr>
+    <tr><th scope="row">Zamami (Kerama Islands)</th><td>The closest to the whales</td><td>About 2-hour trips run by local shops; standard price &yen;6,600 adults</td></tr>
+  </tbody>
+</table></div>
+<p>If you go to Zamami, take the morning express boat from Tomari Port in Naha (see our <a href="/islands/kerama/">Kerama Islands guide</a>), join a trip, and return on an afternoon boat, or stay the night.</p>
+<div class="book">
+  <h3>Book a whale-watching tour</h3>
+  <p>Tours sell out on weekends in February. Book early and choose one with a sighting guarantee.</p>
+  <p><!-- TP oig-whales-* --><a href="https://klook.tpx.lu/LXPNdYeP" {AFF}>Whale watching on Klook</a> &middot; <a href="https://kkday.tpx.lu/gHVBjNXB" {AFF}>on KKday</a> &middot; <a href="https://www.getyourguide.com/s/?q=Okinawa%20whale%20watching&partner_id=FSCTQJQ&utm_medium=online_publisher&cmp=okinawaislandguide" {AFF}>on GetYourGuide</a></p>
+</div>
+
+<h2 id="tips">Tips</h2>
+<ul>
+  <li><strong>Seasickness:</strong> winter seas can be rough. Take medication beforehand if you're prone to it, and choose a larger boat if offered.</li>
+  <li><strong>Dress warmly:</strong> it's windy at sea in winter, even when it's mild on land. Bring a jacket and something waterproof.</li>
+  <li><strong>Weather:</strong> trips are cancelled in strong winds, so don't leave it to your last day.</li>
+  <li><strong>Morning or afternoon:</strong> both work; whales are there all day, and operators share sightings by radio.</li>
+</ul>
+""".replace("{AFF}", AFF),
+"faq": [
+    ("When is whale watching season in Okinawa?", "From late December to early April, with the best chances from February to mid-March."),
+    ("How much does whale watching cost in Okinawa?", "The Zamami whale-watching association's standard price is &yen;6,600 for adults and &yen;3,300 for children. Tours from Naha vary by operator."),
+    ("Is whale watching in Okinawa guaranteed?", "Not always, but many operators offer a refund or free retry if you don't see a whale during the peak weeks."),
+],
+"sources": [
+    ("Navitime: Zamami Island Whale Watching Association", "https://japantravel.navitime.com/en/area/jp/spot/02301-1300682/"),
+    ("Kerama Kayak Center: Zamami whale-watching tours", "https://keramakayak-drifter-okinawa.book.ntmg.com/products/eb931590-c75d-5c85-83e3-eefbbf28afc8?lng=en-US"),
+    ("Klook: Okinawa whale watching from Naha, Chatan and Motobu", "https://www.klook.com/activity/132053-okinawa-whale-watching-tour-from-naha/"),
+    ("Expedia: whale-watching tour from Naha or Chatan", "https://www.expedia.com/es/things-to-do/null.a571162.detalles-actividades"),
+],
+"related": ["/islands/kerama/", "/plan/okinawa-in-winter/", "/plan/best-time-to-visit/"],
+},
+
+# ------------------------------------------------------------ CHERRY BLOSSOMS
+{
+"path": "/things-to-do/cherry-blossoms/",
+"title": "Okinawa Cherry Blossoms 2027: When and Where to See Them | Okinawa Island Guide",
+"h1": "Cherry blossoms in Okinawa",
+"kicker": "Things to do",
+"description": "Okinawa has Japan's earliest cherry blossoms, blooming from mid-January to early February. The best spots (Yaedake, Nago Castle Park, Nakijin Castle) and the 2027 festival dates.",
+"lead": "Okinawa's cherry blossoms bloom earlier than anywhere else in Japan, from mid-to-late January into early February. The local variety, kanhizakura, has deep pink, bell-shaped flowers rather than the pale blossoms of mainland Japan. The three best-known spots are all on or near the Motobu Peninsula: Mount Yaedake, Nago Castle Park and the Nakijin Castle ruins. For 2027, the Nago festival is on 30 and 31 January and the Nakijin Castle festival runs from 30 January to 7 February.",
+"checked": "2026-11-28",
+"facts": [
+    ("Bloom", "Mid-January to early February"),
+    ("Variety", "Kanhizakura (deep pink)"),
+    ("Best spots", "Yaedake, Nago Castle Park, Nakijin"),
+    ("2027 festivals", "Nago 30&ndash;31 Jan; Nakijin 30 Jan&ndash;7 Feb"),
+],
+"body": """
+<h2 id="when">When they bloom</h2>
+<p>Kanhizakura bloom from the north of the island southwards, starting in January. Most festivals fall in the last weeks of January and the first week of February, which is the safest time to plan around.</p>
+
+<h2 id="spots">The best spots</h2>
+<div class="table-wrap"><table>
+  <caption>Cherry blossom spots in northern Okinawa</caption>
+  <thead><tr><th scope="col">Spot</th><th scope="col">Why go</th><th scope="col">2027 festival</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Mount Yaedake (Motobu)</th><td>About 7,000 trees line a road of over 4 km up the mountain; billed as Japan's earliest cherry blossom festival</td><td>Usually late January to early February; 2027 dates not yet announced</td></tr>
+    <tr><th scope="row">Nago Castle Park (Nago)</th><td>About 2,000 trees on the hillside above Nago Bay; one of Japan's &ldquo;100 best&rdquo; cherry blossom spots</td><td>30&ndash;31 January 2027</td></tr>
+    <tr><th scope="row">Nakijin Castle ruins (Nakijin)</th><td>Blossoms against UNESCO-listed castle walls, lit up in the evening</td><td>30 January&ndash;7 February 2027</td></tr>
+  </tbody>
+</table></div>
+<p>Nakijin Castle charges admission; Yaedake and Nago Castle Park are free. Yaedake is about 25 minutes by car from central Nago.</p>
+
+<h2 id="getting-there">Getting there</h2>
+<p>All three are about 2 hours' drive from Naha, so a <a href="/plan/car-rental/">rental car</a> makes it easy to see them in a day. Without a car, Yaedake has a free festival shuttle and Nakijin Castle is on the Yanbaru Express bus route. Festival car parks fill up, so arrive early or late in the day.</p>
+<p>Combine the blossoms with <a href="/north/churaumi-aquarium/">Churaumi Aquarium</a>, the <a href="/north/motobu/">Motobu Peninsula</a> or a <a href="/things-to-do/whale-watching/">whale-watching trip</a>, which is in season at the same time.</p>
+""".replace("{AFF}", AFF),
+"faq": [
+    ("When do cherry blossoms bloom in Okinawa?", "From mid-to-late January to early February, the earliest in Japan."),
+    ("Where is the best place to see cherry blossoms in Okinawa?", "Mount Yaedake in Motobu, Nago Castle Park and the Nakijin Castle ruins, all in the north of the main island."),
+    ("Are Okinawa's cherry blossoms different?", "Yes. The local kanhizakura have deep pink, bell-shaped flowers that hang downwards."),
+],
+"sources": [
+    ("Watabi: Okinawa sakura 2027 (festival dates)", "https://watabi.org/en/articles/okinawa-sakura-2027"),
+    ("Government of Japan: Ryukyu kanhizakura and the Yaedake festival", "https://gov-online.go.jp/eng/publicity/book/hlj/html/202404/202404_06_en.html"),
+    ("Japan Experience: cherry blossoms in Okinawa", "https://www.japan-experience.com/all-about-japan/okinawa/attractions-excursions/cherry-blossoms-in-okinawa"),
+    ("JAL Japan Travel: Motobu Yaedake festival", "https://jal.japantravel.com/okinawa/motobu-yaedake-cherry-blossom-festival-2027/69484"),
+],
+"related": ["/north/motobu/", "/plan/okinawa-in-winter/", "/things-to-do/whale-watching/"],
+},
+
+# ------------------------------------------------------------ WINTER
+{
+"path": "/plan/okinawa-in-winter/",
+"title": "Okinawa in Winter (December to February): Weather and What to Do | Okinawa Island Guide",
+"h1": "Okinawa in winter",
+"kicker": "Plan your trip",
+"description": "What Okinawa is like from December to February: weather, sea temperature, whale watching, cherry blossoms, what's open and what to pack.",
+"lead": "Okinawa's winter is mild: daytime highs are around 19 to 21&deg;C from December to February, with lows of about 13 to 15&deg;C. It's often cloudy and windy, so it's not beach weather for most people, but it's one of the best times for sightseeing, with fewer crowds and lower prices. Winter is also the season for humpback whale watching and Japan's earliest cherry blossoms.",
+"checked": "2026-11-28",
+"facts": [
+    ("Daytime highs", "About 19&ndash;21&deg;C"),
+    ("Sea", "About 22&ndash;24&deg;C"),
+    ("Highlights", "Whales, cherry blossoms"),
+    ("Pack", "Light jacket, layers"),
+],
+"body": """
+<h2 id="weather">Winter weather in Naha</h2>
+<div class="table-wrap"><table>
+  <caption>Average winter weather in Naha</caption>
+  <thead><tr><th scope="col">Month</th><th scope="col">High</th><th scope="col">Low</th><th scope="col">Sea</th><th scope="col">Rain</th><th scope="col">Sun per day</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">December</th><td>21&deg;C</td><td>15&deg;C</td><td>24&deg;C</td><td>116 mm</td><td>4 h</td></tr>
+    <tr><th scope="row">January</th><td>19&deg;C</td><td>13&deg;C</td><td>22&deg;C</td><td>120 mm</td><td>3 h</td></tr>
+    <tr><th scope="row">February</th><td>19&deg;C</td><td>14&deg;C</td><td>22&deg;C</td><td>117 mm</td><td>3 h</td></tr>
+  </tbody>
+</table></div>
+<p>Expect grey skies and a cool wind off the sea on many days, with sunny breaks. Rain usually comes as drizzle or showers rather than downpours.</p>
+
+<h2 id="do">What to do</h2>
+<ul>
+  <li><strong><a href="/things-to-do/whale-watching/">Whale watching</a></strong> from late December to early April, best in February and March.</li>
+  <li><strong><a href="/things-to-do/cherry-blossoms/">Cherry blossoms</a></strong> from mid-January to early February in the north.</li>
+  <li><strong>Sightseeing without the heat:</strong> <a href="/naha/shuri-castle/">Shuri Castle</a>, the <a href="/south/battle-of-okinawa-peace-memorials/">peace memorials</a>, <a href="/north/yanbaru/">Yanbaru</a> hikes and castle ruins are far more comfortable than in summer.</li>
+  <li><strong>Indoor favourites:</strong> <a href="/north/churaumi-aquarium/">Churaumi Aquarium</a> and <a href="/south/okinawa-world/">Okinawa World's cave</a>.</li>
+  <li><strong>Diving</strong> continues all year; most divers wear thicker wetsuits in winter.</li>
+</ul>
+
+<h2 id="beaches">Can you swim in winter?</h2>
+<p>The sea is around 22&deg;C, warmer than the air on some days, but most beaches don't have lifeguards or nets outside the season, which generally runs from spring to October. Hotel pools (some heated) and snorkel tours are the easier options.</p>
+
+<h2 id="pack">What to pack</h2>
+<ul>
+  <li>A light jacket or fleece and a windproof layer, especially for boat trips</li>
+  <li>Long trousers and short-sleeved tops for layering</li>
+  <li>A small umbrella</li>
+</ul>
+<p>Prices rise again over New Year, so book flights and hotels early if you're travelling then.</p>
+""".replace("{AFF}", AFF),
+"faq": [
+    ("Is Okinawa warm in winter?", "Mild rather than warm: daytime highs of about 19 to 21&deg;C, often cloudy and windy."),
+    ("Can you go to the beach in Okinawa in December?", "You can walk on the beaches, but most aren't staffed for swimming outside the season. Most visitors swim in hotel pools instead."),
+    ("Is winter a good time to visit Okinawa?", "Yes, for sightseeing, whale watching and cherry blossoms, with fewer crowds and lower prices than summer."),
+],
+"sources": [
+    ("weather2travel: Naha monthly climate", "https://www.weather2travel.com/climate-guides/japan/naha.php"),
+    ("Japan Meteorological Agency: climate of Okinawa", "https://www.data.jma.go.jp/gmd/cpd/longfcst/en/tourist/file/Okinawa.html"),
+    ("Navitime: Zamami Whale Watching Association", "https://japantravel.navitime.com/en/area/jp/spot/02301-1300682/"),
+],
+"related": ["/plan/okinawa-weather-by-month/", "/things-to-do/whale-watching/", "/things-to-do/cherry-blossoms/"],
+},
+
+# ------------------------------------------------------------ SNORKELLING & DIVING
+{
+"path": "/things-to-do/snorkelling-and-diving/",
+"title": "Snorkelling and Diving in Okinawa: Blue Cave, Kerama and Beginner Dives | Okinawa Island Guide",
+"h1": "Snorkelling and diving in Okinawa",
+"kicker": "Things to do",
+"description": "Where to snorkel and dive in Okinawa: the Blue Cave at Cape Maeda, the Kerama Islands, Ishigaki and Miyako, plus how beginner (no-licence) dives work and how to choose a tour.",
+"lead": "Okinawa is one of Japan's best places to snorkel and dive, and you don't need experience or a licence to try either. The most popular trip is the Blue Cave at Cape Maeda in Onna, about an hour from Naha, where light glows blue inside a sea cave. For the clearest water and the best chance of turtles, head to the Kerama Islands. Guided snorkel tours to the Blue Cave cost from around &yen;7,700 with pick-up from Naha.",
+"checked": "2026-11-28",
+"facts": [
+    ("Most popular", "Blue Cave, Cape Maeda (Onna)"),
+    ("Clearest water", "Kerama Islands"),
+    ("Licence needed?", "No, for snorkel tours and trial dives"),
+    ("Season", "All year (best Apr&ndash;Oct)"),
+],
+"body": """
+<h2 id="blue-cave">The Blue Cave (Cape Maeda)</h2>
+<p>The Blue Cave is a sea cave at Cape Maeda in Onna, about 40 to 50 minutes' drive from Naha Airport. Sunlight bounces off the white sand floor and lights the water inside a vivid blue. Tours reach it either from the shore at Cape Maeda (a walk down steps and a short swim) or by boat, which is easier for weaker swimmers and when the sea is rough.</p>
+<ul>
+  <li><strong>Go early:</strong> the 7 am tours usually have clearer water and fewer people.</li>
+  <li><strong>Parking</strong> at Cape Maeda is small and fills quickly in peak season; tours with pick-up avoid this.</li>
+  <li><strong>Showers</strong> at Cape Maeda are coin-operated.</li>
+</ul>
+
+<h2 id="where">Other places to snorkel and dive</h2>
+<div class="table-wrap"><table>
+  <caption>Okinawa's top underwater spots</caption>
+  <thead><tr><th scope="col">Area</th><th scope="col">Highlights</th><th scope="col">Guide</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Kerama Islands</th><td>Very clear water, coral, sea turtles</td><td><a href="/islands/kerama/">Kerama Islands</a></td></tr>
+    <tr><th scope="row">Ishigaki</th><td>Manta rays, Shiraho blue coral reef</td><td><a href="/islands/ishigaki/">Ishigaki</a></td></tr>
+    <tr><th scope="row">Miyako</th><td>Snorkelling close to shore at Yoshino Beach; caves for divers</td><td><a href="/islands/miyako/">Miyako</a></td></tr>
+    <tr><th scope="row">Onna coast</th><td>Blue Cave, reef dives for beginners</td><td><a href="/central/onna/">Onna and Cape Manzamo</a></td></tr>
+  </tbody>
+</table></div>
+
+<h2 id="beginners">Trying diving without a licence</h2>
+<p>An introductory (&ldquo;experience&rdquo;) dive lets you scuba dive without a certificate, under an instructor's close supervision. Most include a short briefing, all equipment and photos. You'll need to fill in a medical form; some conditions mean a doctor must sign it, and you shouldn't fly within the next day after diving.</p>
+
+<h2 id="choose">Choosing a tour</h2>
+<ul>
+  <li>Small groups and a stated maximum per guide</li>
+  <li>Boat entry if you're not a confident swimmer</li>
+  <li>Wetsuit, mask and photos included</li>
+  <li>A clear cancellation policy for bad weather</li>
+</ul>
+<div class="book">
+  <h3>Book a snorkel or dive tour</h3>
+  <p><!-- TP oig-snorkel/diving-* --><a href="https://klook.tpx.lu/qSckODoc" {AFF}>Snorkel tours on Klook</a> &middot; <a href="https://klook.tpx.lu/tBYD2i19" {AFF}>Diving on Klook</a> &middot; <a href="https://kkday.tpx.lu/qJJ6zPvL" {AFF}>Diving on KKday</a> &middot; <a href="https://www.getyourguide.com/s/?q=Okinawa%20Blue%20Cave&partner_id=FSCTQJQ&utm_medium=online_publisher&cmp=okinawaislandguide" {AFF}>Blue Cave on GetYourGuide</a> &middot; <a href="https://www.viator.com/searchResults/all?text=Okinawa%20snorkeling&pid=P00334768&mcid=42383&medium=link&campaign=okinawaislandguide" {AFF}>on Viator</a></p>
+</div>
+<p>Box jellyfish are a summer risk; see our <a href="/things-to-do/beaches/#safety">beach safety tips</a>.</p>
+""".replace("{AFF}", AFF),
+"faq": [
+    ("Do I need a licence to dive in Okinawa?", "Not for an introductory dive with an instructor. You need a certificate to join regular fun dives."),
+    ("How do you get to the Blue Cave?", "Join a tour from Cape Maeda in Onna, about an hour north of Naha; tours enter from the shore or by boat."),
+    ("Can you snorkel in Okinawa in winter?", "Yes, tours run all year, though most people wear a thicker wetsuit from December to March."),
+],
+"sources": [
+    ("Veltra: Blue Cave snorkelling from Cape Maeda", "https://www.veltra.com/en/a_8y6dsa65n9ww-blue-cave-snorkeling-adventure-from-cape-maeda-beach-entry"),
+    ("Veltra: Blue Cave snorkelling with Naha pick-up (price)", "https://www.veltra.com/en/a_q7wtfabjcwac-blue-cave-snorkeling"),
+    ("KKday: Blue Cave introductory diving (access and parking)", "https://www.kkday.com/en/product/604858"),
+    ("japan-guide.com: Okinawa Honto snorkelling spots", "https://www.japan-guide.com/e/e7119.html"),
+    ("Visit Okinawa Japan: Ishigaki Island (official)", "https://visitokinawajapan.com/?p=1720"),
+],
+"related": ["/things-to-do/beaches/", "/islands/kerama/", "/central/onna/"],
+},
+
+# ------------------------------------------------------------ DAY TRIPS
+{
+"path": "/plan/day-trips-from-naha/",
+"title": "Best Day Trips from Naha, Okinawa (With or Without a Car) | Okinawa Island Guide",
+"h1": "Day trips from Naha",
+"kicker": "Plan your trip",
+"description": "The best day trips from Naha: Churaumi Aquarium and the north, the Kerama Islands by boat, the Blue Cave, the southern peace memorials and Okinawa World, Chatan, and whale watching in winter.",
+"lead": "Naha makes a good base even without a car, because most of Okinawa's highlights work as day trips. The most popular is a bus tour north to Churaumi Aquarium, Cape Manzamo and Kouri Island. For sea and sand, take the express boat to the Kerama Islands. The south, with the peace memorials and Okinawa World, is closer and works well by car or tour.",
+"checked": "2026-11-28",
+"facts": [
+    ("Most popular", "Churaumi and the north (tour)"),
+    ("Best island trip", "Kerama Islands by boat"),
+    ("Closest", "Chatan, the south"),
+    ("Winter extra", "Whale watching"),
+],
+"body": """
+<h2 id="list">Day trips at a glance</h2>
+<div class="table-wrap"><table>
+  <caption>Day trips from Naha</caption>
+  <thead><tr><th scope="col">Trip</th><th scope="col">Time each way</th><th scope="col">Without a car</th><th scope="col">Guide</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Churaumi Aquarium, Cape Manzamo, Kouri Island</th><td>About 2 h</td><td>Bus tour (easiest) or express bus</td><td><a href="/north/motobu/">Motobu</a></td></tr>
+    <tr><th scope="row">Kerama Islands</th><td>40 min to 1 h 10 min by express boat</td><td>Yes, boat from Tomari Port</td><td><a href="/islands/kerama/">Kerama</a></td></tr>
+    <tr><th scope="row">Blue Cave snorkelling (Onna)</th><td>About 1 h</td><td>Tours with Naha pick-up</td><td><a href="/things-to-do/snorkelling-and-diving/">Snorkelling</a></td></tr>
+    <tr><th scope="row">Peace memorials (south)</th><td>About 30 to 45 min</td><td>Possible by bus, easier by car</td><td><a href="/south/battle-of-okinawa-peace-memorials/">Memorials</a></td></tr>
+    <tr><th scope="row">Okinawa World and Gyokusendo Cave</th><td>About 30 to 40 min</td><td>Bus or tour</td><td><a href="/south/okinawa-world/">Okinawa World</a></td></tr>
+    <tr><th scope="row">Chatan and American Village</th><td>About 30 min</td><td>Local bus along Route 58</td><td><a href="/central/chatan/">Chatan</a></td></tr>
+    <tr><th scope="row">Whale watching (Dec&ndash;Apr)</th><td>Leaves from Naha</td><td>Yes, many include pick-up</td><td><a href="/things-to-do/whale-watching/">Whale watching</a></td></tr>
+  </tbody>
+</table></div>
+
+<h2 id="north">The north by bus tour</h2>
+<p>Northern day tours are the simplest way to see Churaumi Aquarium without driving. Most combine it with Cape Manzamo, Kouri Island, the Bise fukugi lanes or Nakijin Castle, and return to Naha in the evening (about 10 hours). Check whether aquarium tickets are included.</p>
+
+<h2 id="islands">The Kerama Islands</h2>
+<p>An early express boat gets you to Zamami or Aka in about an hour, with time for a beach and snorkelling before the afternoon boat back. Book ahead in summer and watch the weather.</p>
+
+<h2 id="south">The south</h2>
+<p>Pair the Himeyuri Peace Museum and Peace Memorial Park with Okinawa World and its cave, all within about an hour of Naha. A car makes this easy; tours also run.</p>
+<div class="book">
+  <h3>Day tours from Naha</h3>
+  <p><!-- TP oig-daytrips-klook --><a href="https://klook.tpx.lu/F8BKF7M2" {AFF}>Day tours on Klook</a> &middot; <a href="https://kkday.tpx.lu/wySVf3US" {AFF}>Churaumi tours on KKday</a> &middot; <a href="https://www.getyourguide.com/s/?q=Okinawa%20day%20trip&partner_id=FSCTQJQ&utm_medium=online_publisher&cmp=okinawaislandguide" {AFF}>on GetYourGuide</a> &middot; <a href="https://www.viator.com/searchResults/all?text=Okinawa%20day%20trip&pid=P00334768&mcid=42383&medium=link&campaign=okinawaislandguide" {AFF}>on Viator</a></p>
+</div>
+""".replace("{AFF}", AFF),
+"faq": [
+    ("What is the best day trip from Naha?", "A tour to Churaumi Aquarium and the north is the most popular; for beaches, the Kerama Islands by boat."),
+    ("Can you see Okinawa without a car?", "Yes, by basing yourself in Naha and using day tours, buses and the boats to the Kerama Islands."),
+],
+"sources": [
+    ("Visit Okinawa Japan: ferries between islands (official)", "https://visitokinawajapan.com/plan-your-trip/getting-around-okinawa/ferries-between-islands/"),
+    ("Trip.com: northern Okinawa day tour (duration)", "https://sg.trip.com/things-to-do/detail/104433128/"),
+    ("Tokyo Weekender: Okinawa World", "https://www.tokyoweekender.com/location/okinawa-world/"),
+],
+"related": ["/plan/getting-around/", "/plan/okinawa-itinerary-5-days/", "/naha/"],
+},
+
+# ------------------------------------------------------------ ISLAND COMPARISON
+{
+"path": "/islands/which-okinawa-island/",
+"title": "Okinawa Main Island vs Ishigaki vs Miyako: Which Island Should You Choose? | Okinawa Island Guide",
+"h1": "Which Okinawa island should you visit?",
+"kicker": "Islands",
+"description": "Okinawa's main island, Ishigaki, Miyako and the Kerama Islands compared: getting there, beaches, sights, getting around and who each suits best.",
+"lead": "Choose Okinawa's main island for the widest mix of history, food, sights and easy flights, especially on a first trip. Choose Miyako for the best beaches and a relaxed, drive-yourself holiday. Choose Ishigaki for island-hopping to Taketomi and Iriomote and for diving. The Kerama Islands are a short boat ride from Naha and can be added to a main-island trip.",
+"checked": "2026-11-28",
+"facts": [
+    ("First trip", "Main island (plus Kerama)"),
+    ("Best beaches", "Miyako"),
+    ("Island-hopping", "Ishigaki"),
+    ("No car", "Main island (Naha base)"),
+],
+"body": """
+<h2 id="compare">Side by side</h2>
+<div class="table-wrap"><table>
+  <caption>Okinawa's main destinations compared</caption>
+  <thead><tr><th scope="col"></th><th scope="col">Main island</th><th scope="col">Miyako</th><th scope="col">Ishigaki</th><th scope="col">Kerama Islands</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">From Naha</th><td>&ndash;</td><td>45&ndash;50 min flight</td><td>About 1 h flight</td><td>40 min&ndash;2 h by boat</td></tr>
+    <tr><th scope="row">Direct from Tokyo</th><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td></tr>
+    <tr><th scope="row">Beaches</th><td>Good, best in the north and on nearby islands</td><td>Excellent (Yonaha Maehama)</td><td>Very good; Kabira Bay is no-swim</td><td>Excellent (Furuzamami)</td></tr>
+    <tr><th scope="row">Sights and culture</th><td>Most: Shuri Castle, aquarium, memorials, Junglia</td><td>Bridges, capes</td><td>Taketomi village, Iriomote jungle</td><td>Viewpoints, whales in winter</td></tr>
+    <tr><th scope="row">Without a car</th><td>Easy in Naha; tours elsewhere</td><td>Hard</td><td>Possible with tours and ferries</td><td>Easy on foot and by bus</td></tr>
+    <tr><th scope="row">Best for</th><td>First-timers, families, history</td><td>Beach holidays, couples</td><td>Island-hopping, diving, nature</td><td>Day trips, snorkelling</td></tr>
+  </tbody>
+</table></div>
+
+<h2 id="main">Choose the main island if&hellip;</h2>
+<p>it's your first visit, you have less than a week, or you want variety: Naha's food and markets, <a href="/naha/shuri-castle/">Shuri Castle</a>, <a href="/north/churaumi-aquarium/">Churaumi Aquarium</a>, the <a href="/south/battle-of-okinawa-peace-memorials/">peace memorials</a> and beaches. It also has the most flights and the most hotels at every price.</p>
+
+<h2 id="miyako">Choose Miyako if&hellip;</h2>
+<p>beaches are the point of your trip. <a href="/islands/miyako/">Miyako</a> has some of Japan's clearest water and long white beaches, linked by bridges to smaller islands. You'll need a rental car.</p>
+
+<h2 id="ishigaki">Choose Ishigaki if&hellip;</h2>
+<p>you want to hop between islands: <a href="/islands/ishigaki/">Ishigaki</a> is the hub for fast ferries to <a href="/islands/taketomi/">Taketomi</a> and <a href="/islands/iriomote/">Iriomote</a>, and it's known for diving with manta rays.</p>
+
+<h2 id="combine">Combining islands</h2>
+<p>With a week or more, many people spend three or four nights on the main island (including a <a href="/islands/kerama/">Kerama</a> day trip) and the rest on Miyako or Ishigaki. Miyako and Ishigaki are about 30 minutes apart by air, so you can visit both on a longer trip.</p>
+""".replace("{AFF}", AFF),
+"faq": [
+    ("Is Ishigaki or Miyako better?", "Miyako for beaches and a relaxed drive-around holiday; Ishigaki for island-hopping, diving and jungle on Iriomote."),
+    ("Which Okinawa island is best for a first trip?", "The main island, for its mix of sights, food, history and easy access, ideally with a day trip to the Kerama Islands."),
+    ("Can you visit Miyako and Ishigaki on the same trip?", "Yes, they're about 30 minutes apart by air."),
+],
+"sources": [
+    ("Visit Okinawa Japan: Miyako Island (official)", "https://visitokinawajapan.com/destinations/miyako-islands/miyako-island/"),
+    ("japan-guide.com: Miyako Island (flight times)", "https://www.japan-guide.com/e/e7300.html"),
+    ("Visit Okinawa Japan: Ishigaki Island (official)", "https://visitokinawajapan.com/?p=1720"),
+    ("Visit Okinawa Japan: ferries between islands (official)", "https://visitokinawajapan.com/plan-your-trip/getting-around-okinawa/ferries-between-islands/"),
+],
+"related": ["/islands/miyako/", "/islands/ishigaki/", "/islands/kerama/"],
+},
+
+# ------------------------------------------------------------ KIDS
+{
+"path": "/plan/okinawa-with-kids/",
+"title": "Okinawa with Kids: Family Guide to Beaches, Aquarium and More | Okinawa Island Guide",
+"h1": "Okinawa with kids",
+"kicker": "Plan your trip",
+"description": "A family guide to Okinawa: the best things to do with children, calm netted beaches, Churaumi Aquarium, Junglia, Okinawa World, rainy-day ideas, where to stay and tips for getting around.",
+"lead": "Okinawa is one of the easiest places in Japan to travel with children: short distances, calm netted beaches in season, and big family attractions such as Churaumi Aquarium, Junglia and Okinawa World. Under-6s go free at many sights and on the monorail. A rental car makes life much easier with young children, and a base on the Onna coast or in Motobu puts you near the beaches and the aquarium.",
+"checked": "2026-11-28",
+"facts": [
+    ("Top pick", "Churaumi Aquarium"),
+    ("Calm beaches", "Emerald, Sunset, Araha"),
+    ("Rainy day", "Aquarium, Okinawa World cave"),
+    ("Getting around", "Rental car recommended"),
+],
+"body": """
+<h2 id="top">The best things to do with kids</h2>
+<div class="table-wrap"><table>
+  <caption>Family favourites in Okinawa</caption>
+  <thead><tr><th scope="col">Attraction</th><th scope="col">Ages</th><th scope="col">Why kids love it</th></tr></thead>
+  <tbody>
+    <tr><th scope="row"><a href="/north/churaumi-aquarium/">Churaumi Aquarium</a></th><td>All</td><td>Whale sharks and manta rays in a giant tank; under-6s free</td></tr>
+    <tr><th scope="row"><a href="/north/junglia/">Junglia</a></th><td>Older kids and teens</td><td>Dinosaur safari, rides and big jungle views; under-3s free</td></tr>
+    <tr><th scope="row"><a href="/south/okinawa-world/">Okinawa World</a></th><td>All</td><td>A walk-through limestone cave, Eisa drum shows and crafts</td></tr>
+    <tr><th scope="row"><a href="/things-to-do/beaches/">Netted beaches</a></th><td>All</td><td>Emerald, Sunset and Araha beaches have calm, netted swimming in season</td></tr>
+    <tr><th scope="row">Glass-bottom boats</th><td>All</td><td>See coral without swimming, at Kabira Bay on Ishigaki and elsewhere</td></tr>
+    <tr><th scope="row"><a href="/things-to-do/whale-watching/">Whale watching</a></th><td>School age</td><td>Humpbacks from December to April (check age limits)</td></tr>
+  </tbody>
+</table></div>
+
+<h2 id="beaches">Beaches for families</h2>
+<p>Stick to managed beaches with lifeguards and jellyfish nets during the season. Emerald Beach next to the aquarium and Sunset and Araha beaches in <a href="/central/chatan/">Chatan</a> are calm, free and have facilities. Pack rash guards for everyone, and keep children inside the nets.</p>
+
+<h2 id="rain">Rainy-day ideas</h2>
+<ul>
+  <li>Churaumi Aquarium (allow half a day)</li>
+  <li>Okinawa World's Gyokusendo Cave, which stays the same temperature all year</li>
+  <li>Makishi Public Market in Naha for an interactive lunch</li>
+  <li>Craft workshops, such as shisa painting or glassblowing; see <a href="/things-to-do/ryukyu-culture-experiences/">culture experiences</a></li>
+</ul>
+
+<h2 id="practical">Practical tips</h2>
+<ul>
+  <li><strong>Car seats:</strong> Japanese law requires child seats for children under 6. Rental companies supply them; request them when you book.</li>
+  <li><strong>Monorail:</strong> up to two children under 6 ride free with each adult on the Yui Rail.</li>
+  <li><strong>Where to stay:</strong> Onna and Motobu for beach resorts; Naha if you won't drive. See <a href="/where-to-stay/">where to stay</a>.</li>
+  <li><strong>Sun and heat:</strong> plan outdoor time for mornings and late afternoons from June to September.</li>
+</ul>
+<div class="book">
+  <h3>Family tickets and tours</h3>
+  <p><a href="https://klook.tpx.lu/iv1iawWK" {AFF}>Churaumi tickets on Klook</a> &middot; <a href="https://klook.tpx.lu/xDiNkqQW" {AFF}>Junglia on Klook</a> &middot; <a href="https://klook.tpx.lu/SUboHzz2" {AFF}>Okinawa World on Klook</a></p>
+</div>
+""".replace("{AFF}", AFF),
+"faq": [
+    ("Is Okinawa good for kids?", "Yes. Distances are short, beaches are calm in season, and there are big family attractions such as Churaumi Aquarium and Junglia."),
+    ("Do kids need car seats in Okinawa?", "Yes, children under 6 must use a child seat. Rental companies provide them on request."),
+    ("What can kids do in Okinawa when it rains?", "Churaumi Aquarium, Okinawa World's cave and craft workshops are good indoor options."),
+],
+"sources": [
+    ("Okinawa Churaumi Aquarium: prices (official)", "https://churaumi.okinawa/en/"),
+    ("Yui Rail: tickets (children's fares)", "https://yui-rail.co.jp/en/guide/"),
+    ("japan-guide.com: Okinawa Honto beaches", "https://www.japan-guide.com/e/e7119.html"),
+    ("GLT Japan: Okinawa World", "https://www.gltjp.com/en/directory/item/13967/"),
+],
+"related": ["/north/churaumi-aquarium/", "/north/junglia/", "/where-to-stay/"],
+},
+
+# ------------------------------------------------------------ OKINAWA WORLD
+{
+"path": "/south/okinawa-world/",
+"title": "Okinawa World and Gyokusendo Cave: Tickets, Shows and Tips | Okinawa Island Guide",
+"h1": "Okinawa World and Gyokusendo Cave",
+"kicker": "Main island",
+"description": "Okinawa World in Nanjo: the 5 km Gyokusendo limestone cave, the Ryukyu Kingdom village, Super Eisa shows, crafts, tickets (&yen;2,000 adults), hours and how to get there from Naha.",
+"lead": "Okinawa World is a theme park in Nanjo, about 30 km south of Naha, built around Gyokusendo, Okinawa's largest limestone cave. A walkway takes you through part of the 5 km cave, past countless stalactites formed over some 300,000 years. Above ground there's a recreated Ryukyu village with craft workshops and Super Eisa drum-dance shows. Adult tickets cost &yen;2,000 (children &yen;1,000) and it's open daily from 9:00 to 17:30.",
+"checked": "2026-11-28",
+"facts": [
+    ("Adults", "&yen;2,000 (ages 15+)"),
+    ("Children", "&yen;1,000 (ages 4&ndash;14)"),
+    ("Hours", "9:00&ndash;17:30 (last entry 16:00)"),
+    ("Allow", "2.5 to 3.5 hours"),
+],
+"body": """
+<h2 id="cave">Gyokusendo Cave</h2>
+<p>Gyokusendo is Okinawa's largest limestone cave, about 5 km long and formed over roughly 300,000 years. A section is open to visitors, with lit walkways past stalactites, underground pools and rock formations. It stays a similar temperature all year, so it's a good choice on a hot or rainy day. See it first, before the tour groups arrive.</p>
+
+<h2 id="village">Kingdom Village and shows</h2>
+<p>The Ryukyu Kingdom village has traditional houses where you can try crafts such as bingata dyeing, glassblowing and pottery (extra charges apply). The park's Super Eisa drum-dance show is a highlight; when we checked, it ran at 10:30, 12:30 and 14:30. There's also a habu (snake) museum.</p>
+
+<h2 id="tickets">Tickets and hours</h2>
+<ul>
+  <li><strong>Adults (15+):</strong> &yen;2,000; <strong>children (4&ndash;14):</strong> &yen;1,000; under-4s free</li>
+  <li><strong>Hours:</strong> 9:00 to 17:30, last admission 16:00, open daily</li>
+  <li>Online tickets are often a little cheaper</li>
+</ul>
+<div class="book">
+  <h3>Okinawa World tickets</h3>
+  <p><!-- TP oig-okinawaworld-klook --><a href="https://klook.tpx.lu/SUboHzz2" {AFF}>Okinawa World on Klook</a> &middot; <a href="https://www.getyourguide.com/s/?q=Okinawa%20World&partner_id=FSCTQJQ&utm_medium=online_publisher&cmp=okinawaislandguide" {AFF}>on GetYourGuide</a></p>
+</div>
+
+<h2 id="getting-there">Getting there</h2>
+<p>Okinawa World is in Tamagusuku, Nanjo, about 30 km south of Naha, and easiest by car. Buses stop at Gyokusendo-mae, and several sightseeing tours from Naha include it. Combine it with the <a href="/south/battle-of-okinawa-peace-memorials/">peace memorials</a> in Itoman for a full day in the south.</p>
+""".replace("{AFF}", AFF),
+"faq": [
+    ("How much is Okinawa World?", "&yen;2,000 for adults (15 and over) and &yen;1,000 for children aged 4 to 14."),
+    ("How long do you need at Okinawa World?", "About 2.5 to 3.5 hours to see the cave, the village and a show."),
+    ("How far is Okinawa World from Naha?", "About 30 km south, in Nanjo."),
+],
+"sources": [
+    ("GLT Japan: Okinawa World (hours and prices)", "https://www.gltjp.com/en/directory/item/13967/"),
+    ("Okinawa World: Gyokusendo ticket (official booking)", "https://okinawaworld.book.ntmg.com/products/13a9defd-0aeb-52fb-91b3-209e39af0f9e?lng=en-US"),
+    ("Veltra: Okinawa World show times", "https://www.veltra.com/en/a_a0tc6n4fmz6a-explore-okinawa-world-with-optional-craft-experience-from-4"),
+    ("Tokyo Weekender: Okinawa World", "https://www.tokyoweekender.com/location/okinawa-world/"),
+],
+"related": ["/south/battle-of-okinawa-peace-memorials/", "/plan/okinawa-with-kids/", "/plan/day-trips-from-naha/"],
+},
+
+# ------------------------------------------------------------ WEATHER BY MONTH
+{
+"path": "/plan/okinawa-weather-by-month/",
+"title": "Okinawa Weather by Month: Temperatures, Rain and Sea | Okinawa Island Guide",
+"h1": "Okinawa weather by month",
+"kicker": "Plan your trip",
+"description": "Average temperatures, sea temperatures, rainfall and sunshine in Naha for every month, with what each month is like for beaches, sightseeing, typhoons and events.",
+"lead": "Okinawa is subtropical: daytime highs range from about 19&deg;C in January and February to 31&deg;C in July and August, and the sea stays between about 22 and 29&deg;C all year. The wettest months are May and June (the rainy season) and August, when typhoons peak. For beaches with less rain, aim for late June to early July or September to early October.",
+"checked": "2026-11-28",
+"facts": [
+    ("Warmest", "July and August (31&deg;C)"),
+    ("Coolest", "January and February (19&deg;C)"),
+    ("Wettest", "June (about 273 mm)"),
+    ("Sea", "22&deg;C to 29&deg;C"),
+],
+"body": """
+<h2 id="table">Naha weather by month</h2>
+<div class="table-wrap"><table>
+  <caption>Average weather in Naha</caption>
+  <thead><tr><th scope="col">Month</th><th scope="col">High</th><th scope="col">Low</th><th scope="col">Sea</th><th scope="col">Rain</th><th scope="col">Sun/day</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Jan</th><td>19&deg;C</td><td>13&deg;C</td><td>22&deg;C</td><td>120 mm</td><td>3 h</td></tr>
+    <tr><th scope="row">Feb</th><td>19&deg;C</td><td>14&deg;C</td><td>22&deg;C</td><td>117 mm</td><td>3 h</td></tr>
+    <tr><th scope="row">Mar</th><td>21&deg;C</td><td>16&deg;C</td><td>22&deg;C</td><td>153 mm</td><td>4 h</td></tr>
+    <tr><th scope="row">Apr</th><td>24&deg;C</td><td>18&deg;C</td><td>23&deg;C</td><td>166 mm</td><td>5 h</td></tr>
+    <tr><th scope="row">May</th><td>27&deg;C</td><td>21&deg;C</td><td>25&deg;C</td><td>251 mm</td><td>5 h</td></tr>
+    <tr><th scope="row">Jun</th><td>29&deg;C</td><td>24&deg;C</td><td>27&deg;C</td><td>273 mm</td><td>6 h</td></tr>
+    <tr><th scope="row">Jul</th><td>31&deg;C</td><td>26&deg;C</td><td>29&deg;C</td><td>183 mm</td><td>8 h</td></tr>
+    <tr><th scope="row">Aug</th><td>31&deg;C</td><td>26&deg;C</td><td>29&deg;C</td><td>268 mm</td><td>7 h</td></tr>
+    <tr><th scope="row">Sep</th><td>30&deg;C</td><td>25&deg;C</td><td>28&deg;C</td><td>168 mm</td><td>7 h</td></tr>
+    <tr><th scope="row">Oct</th><td>27&deg;C</td><td>22&deg;C</td><td>27&deg;C</td><td>159 mm</td><td>6 h</td></tr>
+    <tr><th scope="row">Nov</th><td>24&deg;C</td><td>19&deg;C</td><td>25&deg;C</td><td>128 mm</td><td>4 h</td></tr>
+    <tr><th scope="row">Dec</th><td>21&deg;C</td><td>15&deg;C</td><td>24&deg;C</td><td>116 mm</td><td>4 h</td></tr>
+  </tbody>
+</table></div>
+<p>Rain figures are monthly averages; Okinawa's rain usually comes in short, heavy showers rather than all-day downpours.</p>
+
+<h2 id="months">Month by month</h2>
+<ul>
+  <li><strong>January&ndash;February:</strong> mild, cloudy and windy. <a href="/things-to-do/cherry-blossoms/">Cherry blossoms</a> and <a href="/things-to-do/whale-watching/">whale watching</a>. See <a href="/plan/okinawa-in-winter/">Okinawa in winter</a>.</li>
+  <li><strong>March&ndash;April:</strong> warming up; many beaches open for the season. Golden Week (late April to early May) is busy and expensive.</li>
+  <li><strong>May&ndash;June:</strong> the rainy season, usually from mid-May to late June. Lower prices and greener landscapes.</li>
+  <li><strong>July&ndash;August:</strong> hot, sunny and the best sea, but typhoon season and summer holiday crowds.</li>
+  <li><strong>September&ndash;October:</strong> still hot with warm sea, fewer crowds, some typhoon risk; festivals such as the Naha Great Tug-of-War. See <a href="/things-to-do/festivals-and-events/">festivals</a>.</li>
+  <li><strong>November&ndash;December:</strong> comfortable for sightseeing; beaches close for swimming.</li>
+</ul>
+<p>For typhoons, see <a href="/plan/typhoons/">what to do if a typhoon hits</a>, and for an overview, <a href="/plan/best-time-to-visit/">the best time to visit</a>.</p>
+""".replace("{AFF}", AFF),
+"faq": [
+    ("What is the hottest month in Okinawa?", "July and August, with average highs of about 31&deg;C."),
+    ("What is the rainiest month in Okinawa?", "June, during the rainy season, followed by August and May."),
+    ("How warm is the sea in Okinawa?", "From about 22&deg;C in winter to 29&deg;C in July and August."),
+],
+"sources": [
+    ("weather2travel: Naha monthly climate", "https://www.weather2travel.com/climate-guides/japan/naha.php"),
+    ("Japan Meteorological Agency: climate of Okinawa", "https://www.data.jma.go.jp/gmd/cpd/longfcst/en/tourist/file/Okinawa.html"),
+],
+"related": ["/plan/best-time-to-visit/", "/plan/okinawa-in-winter/", "/plan/typhoons/"],
+},
+
+# ------------------------------------------------------------ TYPHOONS
+{
+"path": "/plan/typhoons/",
+"title": "Typhoons in Okinawa: What to Do If One Hits Your Trip | Okinawa Island Guide",
+"h1": "Typhoons in Okinawa: what to do",
+"kicker": "Plan your trip",
+"description": "What happens when a typhoon hits Okinawa: flights and ferries cancelled, shops closed, how to prepare, where to get updates in English, and how insurance and rebooking work.",
+"lead": "Typhoons can reach Okinawa from June to October, most often in August and September. When one approaches, flights and ferries are cancelled, buses and the monorail may stop, and most shops and attractions close, often for one to three days. The safest plan is to stay in your hotel, stock up early at a convenience store, follow official updates, and have travel insurance that covers delays.",
+"checked": "2026-11-28",
+"facts": [
+    ("Season", "June to October (peak Aug&ndash;Sep)"),
+    ("Typical disruption", "1 to 3 days"),
+    ("Updates", "JMA, Visit Okinawa, airline apps"),
+    ("Multilingual help", "Okinawa Multilingual Contact Center"),
+],
+"body": """
+<h2 id="what-happens">What happens during a typhoon</h2>
+<ul>
+  <li><strong>Flights and ferries</strong> to and from Okinawa may be cancelled; Naha Airport has closed completely during strong typhoons.</li>
+  <li><strong>Buses and the monorail</strong> can stop running, and power cuts may stop traffic lights. Bridges and expressways may close.</li>
+  <li><strong>Shops, restaurants and attractions</strong> close so staff can get home safely. Convenience stores are usually the last to close and the first to reopen.</li>
+  <li><strong>Afterwards</strong> things reopen quickly, and the day after a typhoon is often clear and calm.</li>
+</ul>
+
+<h2 id="prepare">How to prepare</h2>
+<ol>
+  <li>Watch the forecast from a few days out; typhoon paths are tracked well in advance.</li>
+  <li>Get back to your hotel early, before the winds pick up. Don't plan to drive or be on a ferry.</li>
+  <li>Buy water, food and any medicines at a convenience store before they close.</li>
+  <li>Charge your phone and a power bank.</li>
+  <li>Ask the front desk about the hotel's typhoon plan, and follow staff instructions.</li>
+  <li>Once the storm arrives, stay indoors, away from windows, even if it seems to calm down.</li>
+</ol>
+
+<h2 id="info">Where to get information</h2>
+<ul>
+  <li>The Japan Meteorological Agency's English warnings and typhoon tracker</li>
+  <li>Visit Okinawa Japan's typhoon page and the Japan Safe Travel app</li>
+  <li>Your airline's app for cancellations and rebooking</li>
+  <li>The Okinawa Multilingual Contact Center, for help in English and other languages, including with ferries that only offer support in Japanese</li>
+</ul>
+
+<h2 id="insurance">Flights, rebooking and insurance</h2>
+<p>Airlines normally let you change or refund tickets free of charge when a typhoon cancels flights, but extra hotel nights are usually your own cost. <a href="/plan/travel-insurance/">Travel insurance</a> with trip-delay cover can pay for these. If you travel in summer, leave a spare day before an international connection.</p>
+""".replace("{AFF}", AFF),
+"faq": [
+    ("When is typhoon season in Okinawa?", "From June to October, with the peak in August and September."),
+    ("What should I do if a typhoon hits Okinawa during my trip?", "Return to your hotel early, stock up at a convenience store, stay indoors and follow official updates."),
+    ("Do flights get cancelled for typhoons in Okinawa?", "Yes. Naha Airport can close completely during strong typhoons, cancelling all flights."),
+],
+"sources": [
+    ("Visit Okinawa Japan: typhoon precautions (official)", "https://visitokinawajapan.com/?p=1871"),
+    ("Japan Uncharted: Okinawa typhoon guide", "https://japanuncharted.com/okinawa/weather/okinawa-typhoon-guide"),
+    ("Japan Uncharted: storm preparedness", "https://japanuncharted.com/okinawa/weather/okinawa-storm-preparedness"),
+    ("Irish News: Naha Airport closes for Typhoon Dolphin (2026)", "https://www.irishnews.com/news/world/airport-closes-in-okinawa-as-typhoon-dolphin-hits-parts-of-southern-japan-IPOB2R6U7VJAJBXUUMXHBB7Z3I/"),
+],
+"related": ["/plan/travel-insurance/", "/plan/best-time-to-visit/", "/plan/okinawa-weather-by-month/"],
+},
+
+# ------------------------------------------------------------ MONEY
+{
+"path": "/plan/money-and-payments/",
+"title": "Money in Okinawa: Cash, Cards, IC Cards and ATMs | Okinawa Island Guide",
+"h1": "Money and payments in Okinawa",
+"kicker": "Plan your trip",
+"description": "How to pay in Okinawa: where cards are accepted, why you still need cash, the OKICA transport card, ATMs that take foreign cards, tipping, and why the Japan Rail Pass doesn't work here.",
+"lead": "Bring a mix of cash and cards. Credit cards and contactless payment are widely accepted in Naha, at hotels and at big attractions, but many small restaurants, markets, rural shops and the smaller islands are cash only. Local buses take only cash or OKICA, Okinawa's prepaid transport card. For cash, use the ATMs at 7-Eleven stores and post offices, which accept most foreign cards. There's no tipping in Japan, and the Japan Rail Pass can't be used in Okinawa.",
+"checked": "2026-11-28",
+"facts": [
+    ("Currency", "Japanese yen (&yen;)"),
+    ("Cash needed for", "Buses, markets, small shops, islands"),
+    ("ATMs", "7-Eleven, Japan Post"),
+    ("JR Pass", "Not valid (no JR lines)"),
+],
+"body": """
+<h2 id="cards">Cards and contactless</h2>
+<p>Visa and Mastercard are accepted at most hotels, larger restaurants, shopping centres, convenience stores and major attractions, and contactless payment is increasingly common. Many small shops, family-run diners, markets and businesses on small islands still take cash only, so carry yen.</p>
+
+<h2 id="transport">Paying for transport</h2>
+<ul>
+  <li><strong>Yui Rail monorail:</strong> tickets from machines, 1- and 2-day passes, or the OKICA card.</li>
+  <li><strong>Local buses:</strong> cash or OKICA only. Have small change; drivers can't break &yen;5,000 or &yen;10,000 notes.</li>
+  <li><strong>OKICA</strong> is sold at bus terminals and monorail stations and topped up with cash. It works on the monorail and main-island buses but not outside Okinawa.</li>
+  <li><strong>Suica and other mainland IC cards:</strong> don't rely on them for buses; check before using them on the monorail.</li>
+</ul>
+
+<h2 id="atm">ATMs and exchange</h2>
+<p>ATMs at 7-Eleven stores and Japan Post (post offices) accept most international Visa and Mastercard cards. A limited number of Bank of the Ryukyus ATMs, including at Naha Airport, also take foreign cards. Naha Airport's international terminal has a currency exchange counter. If you're heading to the Kerama Islands or other small islands, take enough cash before you go.</p>
+
+<h2 id="tipping">Tipping</h2>
+<p>Japan has no tipping culture. Service is included, and leaving money on the table may cause confusion.</p>
+
+<h2 id="jr-pass">The Japan Rail Pass doesn't cover Okinawa</h2>
+<p>There are no JR train lines in Okinawa, so the Japan Rail Pass isn't valid for getting there or getting around. Fly to Naha (see <a href="/plan/getting-there/">getting there</a>) and use the monorail, buses or a car (see <a href="/plan/getting-around/">getting around</a>).</p>
+""".replace("{AFF}", AFF),
+"faq": [
+    ("Do I need cash in Okinawa?", "Yes. Cards work in many places, but buses, markets, small restaurants and the smaller islands often take cash only."),
+    ("Can I use the Japan Rail Pass in Okinawa?", "No. There are no JR lines in Okinawa, so the pass isn't valid there."),
+    ("Where can I withdraw yen in Okinawa?", "At 7-Eleven and Japan Post ATMs, which accept most foreign cards."),
+],
+"sources": [
+    ("Visit Okinawa Japan: Okinawa 101 (official)", "https://visitokinawajapan.com/?p=1859"),
+    ("Visit Okinawa Japan: local buses and OKICA (official)", "https://visitokinawajapan.com/plan-your-trip/getting-around-okinawa/okinawa-by-bus/local-buses/"),
+    ("Hoshino Resorts: using local buses in Okinawa", "https://hoshinoresorts.com/en/guide/area/okinawa-area/okinawa/okinawa-island/howtoride_bus/"),
+    ("Japan Travel: Bank of the Ryukyus ATMs", "https://fr.japantravel.com/news/atm-upgrade-in-okinawa/28722"),
+    ("JRPass.com: JR Pass and Okinawa", "https://www.jrpass.com/forum/using-the-japan-rail-pass/posts/how-to-get-to-okinawa?l=en"),
+],
+"related": ["/plan/getting-around/", "/plan/okinawa-on-a-budget/", "/plan/esim/"],
+},
+
+# ------------------------------------------------------------ BUDGET
+{
+"path": "/plan/okinawa-on-a-budget/",
+"title": "Okinawa on a Budget: Daily Costs and Money-Saving Tips | Okinawa Island Guide",
+"h1": "Okinawa on a budget: what things cost",
+"kicker": "Plan your trip",
+"description": "How much a trip to Okinawa costs: typical daily budgets, hotel, food, transport and attraction prices, the accommodation tax from February 2027, and practical ways to save.",
+"lead": "Okinawa can be done fairly cheaply if you base yourself in Naha and use the monorail and buses: budget travellers spend roughly &yen;6,000 to &yen;10,000 a day. The biggest extra cost is getting around beyond Naha. A rental car typically costs about &yen;5,000 to &yen;8,000 a day before fuel and tolls, and a day out to the north can cost &yen;15,000 to &yen;30,000 or more per person once transport and tickets are added. Local meals are good value, with Okinawa soba usually under &yen;1,100.",
+"checked": "2026-11-28",
+"facts": [
+    ("Budget day (Naha)", "About &yen;6,000&ndash;10,000"),
+    ("Rental car", "About &yen;5,000&ndash;8,000/day"),
+    ("Okinawa soba", "About &yen;750&ndash;1,100"),
+    ("Hotel tax", "2% (capped), from 1 Feb 2027"),
+],
+"body": """
+<h2 id="costs">Typical prices</h2>
+<div class="table-wrap"><table>
+  <caption>What things cost in Okinawa</caption>
+  <thead><tr><th scope="col">Item</th><th scope="col">Typical price</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Business hotel room in Naha</th><td>About &yen;5,000&ndash;8,000 a night</td></tr>
+    <tr><th scope="row">Okinawa soba</th><td>About &yen;750&ndash;1,100</td></tr>
+    <tr><th scope="row">Taco rice</th><td>About &yen;650&ndash;950</td></tr>
+    <tr><th scope="row">Goya champuru set meal</th><td>About &yen;850&ndash;1,300</td></tr>
+    <tr><th scope="row">Yui Rail, airport to Kencho-mae</th><td>About &yen;290</td></tr>
+    <tr><th scope="row">Yui Rail 1-day pass</th><td>&yen;1,000</td></tr>
+    <tr><th scope="row">Rental car</th><td>About &yen;5,000&ndash;8,000 a day, plus fuel and tolls</td></tr>
+    <tr><th scope="row"><a href="/north/churaumi-aquarium/">Churaumi Aquarium</a></th><td>&yen;2,180</td></tr>
+    <tr><th scope="row"><a href="/naha/shuri-castle/">Shuri Castle</a> (paid area)</th><td>&yen;1,000</td></tr>
+    <tr><th scope="row">Express boat to Zamami (one way)</th><td>From about &yen;3,140</td></tr>
+  </tbody>
+</table></div>
+<p>Prices are typical ranges; hotel prices in particular rise sharply in peak seasons.</p>
+
+<h2 id="tax">Accommodation tax</h2>
+<p>From 1 February 2027, Okinawa Prefecture charges a 2% accommodation tax on hotel, inn and holiday rental stays, capped at &yen;2,000 per person per night. Some hotels collect it separately at check-in, as it may not be included in online booking prices. School trips are exempt.</p>
+
+<h2 id="save">Ways to save</h2>
+<ul>
+  <li><strong>Travel off-peak:</strong> avoid Golden Week, July&ndash;August and New Year. Winter and the rainy season are cheapest.</li>
+  <li><strong>Stay in Naha</strong> and skip the car on city days; rent one only for the days you go north.</li>
+  <li><strong>Use day passes</strong> on the monorail if you'll make several trips.</li>
+  <li><strong>Eat at shokudo</strong> (local diners) and convenience stores for cheap, good meals.</li>
+  <li><strong>Free sights:</strong> Kokusai-dori, Tsuboya pottery street, the Cornerstone of Peace, Shuri Castle's free areas, the Kouri Bridge and most public beaches.</li>
+  <li><strong>Compare car rental</strong> prices; see our <a href="/plan/car-rental/">car rental guide</a>.</li>
+</ul>
+""".replace("{AFF}", AFF),
+"faq": [
+    ("How much does a day in Okinawa cost?", "Budget travellers based in Naha spend roughly &yen;6,000 to &yen;10,000 a day; days with a car or tours cost more."),
+    ("Is Okinawa expensive?", "Less than Tokyo or Kyoto for food and hotels, but transport beyond Naha adds up because you usually need a car or tours."),
+    ("Is there a hotel tax in Okinawa?", "Yes, from 1 February 2027: 2% of the room charge, capped at &yen;2,000 per person per night."),
+],
+"sources": [
+    ("One Day Away Travel: Okinawa trip cost 2026", "https://onedayawaytravel.com/?p=1630"),
+    ("Radical Storage: is Okinawa expensive?", "https://radicalstorage.com/travel/is-okinawa-expensive/"),
+    ("Okinawa Prefecture: accommodation tax notice (official, PDF)", "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/038/948/syukuhakuzei_en_poster.pdf"),
+    ("Evertrail: Okinawa budget breakdown (food prices)", "https://evertrail-tours-website.vercel.app/blog/how-much-does-a-trip-to-okinawa-actually-cost-a-realistic-budget-breakdown"),
+    ("Yui Rail: tickets and passes (official)", "https://yui-rail.co.jp/en/guide/"),
+],
+"related": ["/plan/money-and-payments/", "/plan/car-rental/", "/where-to-stay/"],
+},
+
+# ------------------------------------------------------------ ONNA
+{
+"path": "/central/onna/",
+"title": "Onna Village and Cape Manzamo: Okinawa's Resort Coast | Okinawa Island Guide",
+"h1": "Onna Village and Cape Manzamo",
+"kicker": "Main island",
+"description": "A guide to Onna on Okinawa's west coast: Cape Manzamo's elephant-trunk cliffs (&yen;100), the Blue Cave at Cape Maeda, resort beaches, and nearby Yomitan's Zakimi Castle and pottery village.",
+"lead": "Onna is the stretch of Okinawa's west coast where most of the big beach resorts are, about an hour's drive north of Naha Airport. Its landmark is Cape Manzamo, a grassy clifftop with a rock shaped like an elephant's trunk (entry &yen;100). Cape Maeda, at the southern end, is the starting point for snorkelling and diving trips to the Blue Cave. Nearby Yomitan adds the UNESCO-listed Zakimi Castle ruins and a pottery village.",
+"checked": "2026-11-28",
+"facts": [
+    ("From Naha Airport", "About 1 hour by car"),
+    ("Cape Manzamo", "&yen;100 adults; children free"),
+    ("Blue Cave", "Cape Maeda"),
+    ("Best for", "Beach resorts, sunsets"),
+],
+"body": """
+<h2 id="manzamo">Cape Manzamo</h2>
+<p>Cape Manzamo's limestone cliffs drop straight into clear water, and the elephant's-trunk rock at the end is one of Okinawa's most photographed views. A short loop path runs along the clifftop. Adults pay &yen;100; children of elementary-school age and younger are free. It's at its best in the late afternoon and at sunset, when the car park can get busy.</p>
+
+<h2 id="maeda">Cape Maeda and the Blue Cave</h2>
+<p>Cape Maeda is Okinawa's best-known snorkelling and diving spot. Tours lead you down to the water and along to the Blue Cave, or approach it by boat. See our <a href="/things-to-do/snorkelling-and-diving/">snorkelling and diving guide</a> for how tours work.</p>
+
+<h2 id="beaches">Beaches</h2>
+<p>Many of Onna's beaches belong to resort hotels, such as Manza Beach and Moon Beach, and some charge non-guests for entry or facilities. See the <a href="/things-to-do/beaches/">beaches guide</a> for prices and seasons.</p>
+
+<h2 id="yomitan">Nearby: Yomitan</h2>
+<ul>
+  <li><strong>Zakimi Castle ruins:</strong> a UNESCO-listed castle with curving stone walls and sea views.</li>
+  <li><strong>Yachimun no Sato:</strong> a pottery village with kilns and studios.</li>
+  <li><strong>Cape Zanpa:</strong> a lighthouse and cliffs, good at sunset.</li>
+</ul>
+
+<h2 id="stay">Staying in Onna</h2>
+<p>Onna is the place for a resort beach holiday, but restaurants are spread out, so plan on a car. See <a href="/where-to-stay/#onna">where to stay</a>.</p>
+<div class="book">
+  <h3>Onna tours</h3>
+  <p><a href="https://klook.tpx.lu/xg6zwA8D" {AFF}>Blue Cave snorkelling on Klook</a> &middot; <a href="https://www.getyourguide.com/s/?q=Onna%20Okinawa&partner_id=FSCTQJQ&utm_medium=online_publisher&cmp=okinawaislandguide" {AFF}>Onna tours on GetYourGuide</a></p>
+</div>
+""".replace("{AFF}", AFF),
+"faq": [
+    ("How much is Cape Manzamo?", "&yen;100 for adults; children of elementary-school age and younger are free."),
+    ("How far is Onna from Naha?", "About an hour by car from Naha Airport, along the west coast."),
+    ("When is the best time to visit Cape Manzamo?", "Late afternoon and sunset, when the light on the cliffs is best."),
+],
+"sources": [
+    ("Todolist Japan: Cape Manzamo guide 2026", "https://todolist-japan.com/en/cape-manzamo-guide-en/"),
+    ("Jeepe: central Okinawa, Onna to Chatan", "https://www.jeepe.jp/en/articles/okinawa-central-onna-yomitan-chatan-2159"),
+    ("japan-guide.com: Okinawa Honto beaches", "https://www.japan-guide.com/e/e7119.html"),
+],
+"related": ["/things-to-do/snorkelling-and-diving/", "/where-to-stay/", "/central/chatan/"],
+},
+
+# ------------------------------------------------------------ IRIOMOTE
+{
+"path": "/islands/iriomote/",
+"title": "Iriomote Island Guide: Jungle, Mangroves and Waterfalls | Okinawa Island Guide",
+"h1": "Iriomote Island",
+"kicker": "Islands",
+"description": "How to visit Iriomote, Okinawa's jungle island: fast ferries from Ishigaki, mangrove cruises on the Nakama River, Pinaisara Falls, the water buffalo cart to Yubu Island and the Iriomote wildcat.",
+"lead": "Iriomote is Okinawa's wild island: most of it is subtropical jungle and Japan's largest mangrove forests, and it's part of the UNESCO World Natural Heritage site inscribed in 2021. Fast ferries from Ishigaki take 40 to 50 minutes. Most visitors take a Nakama River mangrove cruise, ride a water buffalo cart across the shallows to Yubu Island, or paddle and hike to Pinaisara Falls. A day trip is possible, but a night or two is better.",
+"checked": "2026-11-28",
+"facts": [
+    ("From Ishigaki", "40 to 50 min by fast ferry"),
+    ("Ports", "Ohara (south), Uehara (north)"),
+    ("Status", "UNESCO World Natural Heritage"),
+    ("Best with", "A guide or tour"),
+],
+"body": """
+<h2 id="getting-there">Getting there</h2>
+<p>Fast ferries leave Ishigaki Port for Ohara Port (about 40 minutes) and Uehara Port (about 50 minutes). The Uehara route is more often cancelled in rough seas, when boats may divert to Ohara. See our <a href="/islands/ishigaki/">Ishigaki guide</a>.</p>
+
+<h2 id="do">What to do</h2>
+<ul>
+  <li><strong>Nakama River mangrove cruise:</strong> a boat trip through Japan's largest mangrove area, from near Ohara Port.</li>
+  <li><strong>Water buffalo cart to Yubu Island:</strong> a slow, sanshin-accompanied ride across the shallow water to a small botanical-garden island.</li>
+  <li><strong>Pinaisara Falls:</strong> Okinawa's tallest waterfall, reached by canoe and a jungle walk on a guided tour.</li>
+  <li><strong>Snorkelling and diving</strong> on the island's reefs.</li>
+</ul>
+<p>Iriomote is home to the endangered Iriomote wildcat. You're very unlikely to see one, but drive slowly and watch for wildlife signs.</p>
+<div class="book">
+  <h3>Iriomote tours</h3>
+  <p>Island-hopping tours from Ishigaki combine Iriomote, Yubu and Taketomi in one day.</p>
+  <p><!-- TP oig-iriomote-klook --><a href="https://klook.tpx.lu/dc4ns1eX" {AFF}>Iriomote tours on Klook</a> &middot; <a href="https://www.getyourguide.com/s/?q=Iriomote&partner_id=FSCTQJQ&utm_medium=online_publisher&cmp=okinawaislandguide" {AFF}>on GetYourGuide</a></p>
+</div>
+""".replace("{AFF}", AFF),
+"faq": [
+    ("How do you get to Iriomote?", "By fast ferry from Ishigaki Port: about 40 minutes to Ohara or 50 minutes to Uehara."),
+    ("Can you visit Iriomote as a day trip?", "Yes, many island-hopping tours from Ishigaki include Iriomote, Yubu and Taketomi in a day."),
+    ("Can you see the Iriomote wildcat?", "Sightings are very rare; it's an endangered, nocturnal animal."),
+],
+"sources": [
+    ("Visit Okinawa Japan: ferries between islands (official)", "https://visitokinawajapan.com/plan-your-trip/getting-around-okinawa/ferries-between-islands/"),
+    ("Veltra: Iriomote and Yubu day tour (mangrove cruise)", "https://www.veltra.com/en/a_9rmhcrcjf2jf-best-price-iriomote-and-yubu-islands-day-tour-with-lunch"),
+    ("JNTO: Okinawa's World Natural Heritage sites", "https://www.japan.travel/en/japan-magazine/2110_get-back-to-nature-in-okinawa-exploring-the-regions-natural-sple/"),
+],
+"related": ["/islands/ishigaki/", "/islands/taketomi/", "/north/yanbaru/"],
+},
+
+# ------------------------------------------------------------ TAKETOMI
+{
+"path": "/islands/taketomi/",
+"title": "Taketomi Island Guide: Day Trip from Ishigaki | Okinawa Island Guide",
+"h1": "Taketomi Island",
+"kicker": "Islands",
+"description": "How to visit Taketomi from Ishigaki: the 15-minute ferry, the traditional village of red-tiled houses, water buffalo cart rides, bicycle rental, Kaiji star-sand beach and Kondoi Beach.",
+"lead": "Taketomi is a tiny island just 15 minutes by fast ferry from Ishigaki, with one of Okinawa's best-preserved traditional villages: red-tiled houses, coral-stone walls and white sand lanes. Ride a water buffalo cart through the village, or rent a bicycle to reach Kaiji Beach, famous for star-shaped sand, and the shallow, turquoise Kondoi Beach. It's an easy half-day or full-day trip.",
+"checked": "2026-11-28",
+"facts": [
+    ("From Ishigaki", "15 min by fast ferry"),
+    ("Time needed", "Half a day to a full day"),
+    ("Getting around", "Bicycle, buffalo cart, on foot"),
+    ("Beaches", "Kondoi, Kaiji (star sand)"),
+],
+"body": """
+<h2 id="village">The village</h2>
+<p>Taketomi's village is small enough to walk, but most visitors either rent a bicycle near the port or take a water buffalo cart, a slow ride through the lanes with the driver singing to the sanshin. Please respect residents' homes and stay on the lanes.</p>
+
+<h2 id="beaches">Beaches</h2>
+<ul>
+  <li><strong>Kondoi Beach:</strong> shallow, calm turquoise water, the island's best for paddling and swimming.</li>
+  <li><strong>Kaiji Beach (Star Sand Beach):</strong> search the sand for tiny star-shaped grains (the shells of tiny sea creatures). Not a swimming beach.</li>
+  <li><strong>Nishi Pier:</strong> a long pier popular at sunset.</li>
+</ul>
+
+<h2 id="tips">Tips</h2>
+<ul>
+  <li>Combined tours from Ishigaki often include Taketomi with Iriomote and Yubu, but leave little time on the island; for a relaxed visit, go on your own or choose a longer &ldquo;free time&rdquo; plan.</li>
+  <li>Bring water and sun protection; there's little shade.</li>
+</ul>
+<div class="book">
+  <h3>Taketomi and island-hopping tours</h3>
+  <p><a href="https://klook.tpx.lu/ijGYzNZm" {AFF}>Ishigaki and Taketomi tours on Klook</a> &middot; <a href="https://www.getyourguide.com/s/?q=Taketomi&partner_id=FSCTQJQ&utm_medium=online_publisher&cmp=okinawaislandguide" {AFF}>on GetYourGuide</a></p>
+</div>
+""".replace("{AFF}", AFF),
+"faq": [
+    ("How long is the ferry to Taketomi?", "About 15 minutes by fast ferry from Ishigaki Port."),
+    ("How long do you need on Taketomi?", "Half a day is enough to see the village and a beach; a full day lets you relax."),
+    ("Where is the star sand on Taketomi?", "At Kaiji Beach, on the island's south-west coast."),
+],
+"sources": [
+    ("Visit Okinawa Japan: ferries between islands (official)", "https://visitokinawajapan.com/plan-your-trip/getting-around-okinawa/ferries-between-islands/"),
+    ("Veltra: Taketomi tour reviews (star sand, Kondoi)", "https://www.veltra.com/en/asia/japan/okinawa/ishigaki_yaeyama/ctg/203704:TW_bus_tour/reviews/page:9"),
+    ("Veltra: Ishigaki islands tour reviews", "https://www.veltra.com/en/asia/japan/okinawa/ishigaki_yaeyama/ctg/197348:sightseeing_tours/reviews/page:2"),
+],
+"related": ["/islands/ishigaki/", "/islands/iriomote/", "/islands/which-okinawa-island/"],
+},
+
+# ------------------------------------------------------------ KUME
+{
+"path": "/islands/kume/",
+"title": "Kume Island (Kumejima) Guide: Hatenohama Sandbar and Beaches | Okinawa Island Guide",
+"h1": "Kume Island (Kumejima)",
+"kicker": "Islands",
+"description": "How to visit Kume Island: 35-minute flights or the ferry from Naha, the 7 km Hatenohama sandbar, Eef Beach, diving and where to stay.",
+"lead": "Kume Island, about 100 km west of the main island, is a quiet island once called the most beautiful in the Ryukyu Kingdom. It's a 30 to 35-minute flight from Naha (six to eight flights a day) or about 3 to 3.5 hours by ferry. The highlight is Hatenohama, a 7 km white sandbar off the east coast that you reach by boat tour. Most hotels are around Eef Beach.",
+"checked": "2026-11-28",
+"facts": [
+    ("By air from Naha", "30&ndash;35 min, 6&ndash;8 flights a day"),
+    ("By ferry", "About 3 to 3.5 hours"),
+    ("Highlight", "Hatenohama sandbar (by boat)"),
+    ("Getting around", "Rental car or scooter"),
+],
+"body": """
+<h2 id="getting-there">Getting there</h2>
+<p>JAL group flights from Naha take about 35 minutes, with six to eight flights a day; in summer there's also a direct flight from Tokyo Haneda. Kume Shosen ferries from Tomari Port in Naha take about 3 to 3.5 hours, with some sailings calling at Tonaki Island. Public transport on the island is limited, so rent a car, scooter or bicycle.</p>
+
+<h2 id="hatenohama">Hatenohama sandbar</h2>
+<p>Hatenohama is a 7 km strip of pure white sand off Kume's east coast, with nothing on it but sea views. It's only reachable by boat; tours take about 15 to 20 minutes each way and include time for snorkelling and swimming.</p>
+
+<h2 id="more">More to do</h2>
+<ul>
+  <li><strong>Eef Beach:</strong> about 2 km of white sand on the east coast, where most hotels are.</li>
+  <li><strong>Diving and snorkelling,</strong> including sea turtles and manta rays.</li>
+  <li><strong>Uegusuku Castle ruins,</strong> on the island's highest point, with views over the island and Hatenohama.</li>
+</ul>
+<div class="book">
+  <h3>Getting to Kume</h3>
+  <p><a href="https://aviasales.tpx.lu/EGnmnwOw" {AFF}>Compare flights to Okinawa on Aviasales</a></p>
+</div>
+""".replace("{AFF}", AFF),
+"faq": [
+    ("How do you get to Kume Island?", "By a 30 to 35-minute flight from Naha or a ferry of about 3 to 3.5 hours from Tomari Port."),
+    ("How do you get to Hatenohama?", "By boat tour from Kume Island, about 15 to 20 minutes each way."),
+],
+"sources": [
+    ("japan-guide.com: Kumejima (flights and ferries)", "https://www.japan-guide.com/e/e7175.html"),
+    ("JNTO: Kume Island", "https://www.japan.travel/en/spot/558/"),
+    ("Visit Okinawa Japan: Kume Island (official)", "https://visitokinawajapan.com/?p=1685"),
+    ("GLT Japan: Kume Island", "https://www.gltjp.com/en/directory/item/17432/"),
+    ("Wikivoyage: Kume", "https://en.wikivoyage.org/wiki/Kume"),
+],
+"related": ["/islands/kerama/", "/islands/which-okinawa-island/", "/islands/"],
+},
+
+# ------------------------------------------------------------ IE
+{
+"path": "/islands/ie/",
+"title": "Ie Island (Iejima) Day Trip from Motobu | Okinawa Island Guide",
+"h1": "Ie Island (Iejima)",
+"kicker": "Islands",
+"description": "How to visit Ie Island from Motobu: the 30-minute ferry and fares, climbing Gusukuyama (Tacchu), the Lily Festival from late April, and getting around by bicycle.",
+"lead": "Ie Island is a small, flat island 30 minutes by ferry from Motobu Port, ideal for a day trip from the north of the main island. Its landmark is Gusukuyama, also called Tacchu, a 172 m peak you can climb for views over the island and the sea. From late April into Golden Week, the island's Lily Festival fills a park with about a million lilies. The ferry costs &yen;1,390 return for adults.",
+"checked": "2026-11-28",
+"facts": [
+    ("Ferry", "30 min from Motobu Port"),
+    ("Return fare", "&yen;1,390 adults, &yen;710 children"),
+    ("Landmark", "Gusukuyama (Tacchu), 172 m"),
+    ("Lily Festival", "Late April to early May"),
+],
+"body": """
+<h2 id="ferry">The ferry</h2>
+<p>Ferries run four times a day from Motobu Port, near Churaumi Aquarium, and take about 30 minutes. When we checked, departures from Motobu were at 9:00, 11:00, 15:00 and 17:00, and from Ie at 8:00, 10:00, 13:00 and 16:00. A return ticket costs &yen;1,390 for adults and &yen;710 for children. Sailings can be cancelled in bad weather.</p>
+
+<h2 id="do">What to do</h2>
+<ul>
+  <li><strong>Climb Gusukuyama (Tacchu):</strong> steps lead to the top of the 172 m peak, one of the &ldquo;Eight Views of Okinawa&rdquo; and a landmark for sailors.</li>
+  <li><strong>Wajee:</strong> sea cliffs where spring water rises along the shoreline.</li>
+  <li><strong>Ie Beach</strong> for swimming in season.</li>
+  <li><strong>Lily Festival:</strong> from mid-to-late April through Golden Week, with a free shuttle bus from the port.</li>
+</ul>
+<p>The island is about 22 km around, so a rental bicycle or scooter from the port is the easiest way to get around.</p>
+<p>Combine Ie with <a href="/north/motobu/">the Motobu Peninsula</a> and <a href="/north/churaumi-aquarium/">Churaumi Aquarium</a>.</p>
+""".replace("{AFF}", AFF),
+"faq": [
+    ("How do you get to Ie Island?", "By ferry from Motobu Port, about 30 minutes, four times a day."),
+    ("How much is the ferry to Ie Island?", "&yen;1,390 return for adults and &yen;710 for children."),
+    ("When is the Iejima Lily Festival?", "From mid-to-late April through Golden Week in early May."),
+],
+"sources": [
+    ("ANA: Ie Island (ferry fares and times)", "https://www.ana.co.jp/en/es/japan-travel-planner/okinawa/0000011.html"),
+    ("GLT Japan: Iejima Island", "https://www.gltjp.com/en/directory/item/17486/"),
+    ("Activity Japan: Ie Island guide", "https://en.activityjapan.com/feature/iejima"),
+    ("Visit Okinawa Japan: ferries between islands (official)", "https://visitokinawajapan.com/plan-your-trip/getting-around-okinawa/ferries-between-islands/"),
+],
+"related": ["/north/motobu/", "/north/churaumi-aquarium/", "/islands/"],
+},
+
+# ------------------------------------------------------------ FESTIVALS
+{
+"path": "/things-to-do/festivals-and-events/",
+"title": "Okinawa Festivals and Events: Calendar by Month | Okinawa Island Guide",
+"h1": "Okinawa festivals and events",
+"kicker": "Things to do",
+"description": "A month-by-month guide to Okinawa's festivals: cherry blossom festivals, the Iejima Lily Festival, Eisa drum dances, the Naha Great Tug-of-War and the Shuri Castle festival.",
+"lead": "Okinawa's festival season peaks from late summer to autumn. The biggest events are the Okinawa Zento Eisa Festival in Okinawa City in September, the Naha Great Tug-of-War in October, with a rope recognised by Guinness World Records, and the Shuri Castle festival in early November. In winter and spring there are cherry blossom festivals in the north and the Iejima Lily Festival. Many dates follow the lunar calendar, so check each year.",
+"checked": "2026-11-28",
+"facts": [
+    ("Peak season", "Late July to early November"),
+    ("Biggest", "Naha Great Tug-of-War (October)"),
+    ("Eisa", "Zento Eisa Festival (September)"),
+    ("Winter", "Cherry blossom festivals"),
+],
+"body": """
+<h2 id="calendar">Festival calendar</h2>
+<div class="table-wrap"><table>
+  <caption>Major Okinawa festivals</caption>
+  <thead><tr><th scope="col">When</th><th scope="col">Festival</th><th scope="col">Where</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Late Jan&ndash;early Feb</th><td><a href="/things-to-do/cherry-blossoms/">Cherry blossom festivals</a> (Yaedake, Nago, Nakijin)</td><td>Northern main island</td></tr>
+    <tr><th scope="row">Mid-April&ndash;early May</th><td>Iejima Lily Festival</td><td><a href="/islands/ie/">Ie Island</a></td></tr>
+    <tr><th scope="row">May</th><td>Naha Hari dragon-boat races</td><td>Naha</td></tr>
+    <tr><th scope="row">Late August</th><td>10,000 Eisa Dance Parade</td><td>Kokusai-dori, Naha</td></tr>
+    <tr><th scope="row">Mid-September</th><td>Okinawa Zento Eisa Festival</td><td>Okinawa City (Koza)</td></tr>
+    <tr><th scope="row">October</th><td>Naha Great Tug-of-War</td><td>Route 58, Naha</td></tr>
+    <tr><th scope="row">Late Oct&ndash;early Nov</th><td>Shuri Castle festival, with an ancient-style procession</td><td><a href="/naha/shuri-castle/">Shuri Castle</a></td></tr>
+  </tbody>
+</table></div>
+
+<h2 id="tug">Naha Great Tug-of-War</h2>
+<p>Held over three days in mid-October, this is Okinawa's biggest festival. Two huge straw ropes, each about 100 m long, are joined on Route 58 in central Naha, and thousands of people pull. The rope is recognised by Guinness World Records as the world's largest of its kind. Entry is free, and you can take home a strand of rope for luck.</p>
+
+<h2 id="eisa">Eisa</h2>
+<p>Eisa is a drum dance performed around Obon to welcome and send off ancestral spirits. The Okinawa Zento Eisa Festival, held since 1956 on the weekend after Obon, gathers groups from across the island. You can also see Eisa at shows such as <a href="/south/okinawa-world/">Okinawa World's Super Eisa</a> all year round.</p>
+
+<h2 id="shuri">Shuri Castle festival</h2>
+<p>Over three days around the start of November, the Shuri Castle festival celebrates Ryukyu Kingdom culture, ending on 3 November with an ancient-style procession through the Shuri area.</p>
+<p>Exact dates change every year; check before you book. See <a href="/plan/okinawa-weather-by-month/">weather by month</a> to plan around the season.</p>
+""".replace("{AFF}", AFF),
+"faq": [
+    ("What is the biggest festival in Okinawa?", "The Naha Great Tug-of-War in October, which draws tens of thousands of people."),
+    ("When is Eisa season in Okinawa?", "Around Obon in late summer; the Okinawa Zento Eisa Festival is usually in mid-September."),
+],
+"sources": [
+    ("Visit Okinawa Japan: Naha Tug-of-War (official)", "https://visitokinawajapan.com/discover/events/naha-tug-of-war-festival/"),
+    ("Breaking Travel News: Okinawa autumn events", "https://www.breakingtravelnews.com/news/article/autumn-and-winter-events-in-okinawa-2025/"),
+    ("Japan Travel: Okinawa events calendar", "https://en.jt2.japantravel.com/events/okinawa"),
+    ("Japan Travel: Shuri Castle festival", "https://vi.japantravel.com/okinawa/shuri-castle-reconstruction-festival/71940"),
+    ("Japan Activity: Naha festivals and events 2026", "https://japanactivity.com/naha-festivals-and-events"),
+    ("GLT Japan: Iejima Lily Festival", "https://www.gltjp.com/en/directory/item/17486/"),
+],
+"related": ["/plan/okinawa-weather-by-month/", "/things-to-do/cherry-blossoms/", "/naha/"],
+},
+
+# ------------------------------------------------------------ CULTURE
+{
+"path": "/things-to-do/ryukyu-culture-experiences/",
+"title": "Ryukyu Culture Experiences in Okinawa: Karate, Bingata and Crafts | Okinawa Island Guide",
+"h1": "Ryukyu culture experiences",
+"kicker": "Things to do",
+"description": "Hands-on ways to experience Okinawan culture: karate at the Okinawa Karate Kaikan, bingata dyeing in Shuri, pottery in Tsuboya and Yomitan, Ryukyu glass, shisa painting and Eisa.",
+"lead": "Okinawa is the birthplace of karate and has its own crafts, music and dance from the days of the Ryukyu Kingdom. The easiest hands-on experiences are a karate session or tile-breaking at the Okinawa Karate Kaikan near Naha, a bingata dyeing workshop in Shuri, and pottery, Ryukyu glass or shisa-painting classes. Okinawa World in the south brings several crafts together in one place.",
+"checked": "2026-11-28",
+"facts": [
+    ("Karate", "Okinawa Karate Kaikan (Tomigusuku)"),
+    ("Dyeing", "Bingata workshops in Shuri"),
+    ("Pottery", "Tsuboya (Naha), Yomitan"),
+    ("All in one", "Okinawa World"),
+],
+"body": """
+<h2 id="karate">Karate</h2>
+<p>The Okinawa Karate Kaikan in Tomigusuku, about 14 minutes by car from Naha Airport, is the prefecture's karate centre, with an exhibition and resource room and an information centre for visitors who want to train. Short beginner experiences, including tile-breaking with a karate uniform, can be booked there. Experienced karateka who want to train at a traditional dojo should contact it well in advance; some ask for an introduction from your own instructor.</p>
+
+<h2 id="crafts">Crafts</h2>
+<div class="table-wrap"><table>
+  <caption>Okinawan crafts to try</caption>
+  <thead><tr><th scope="col">Craft</th><th scope="col">What it is</th><th scope="col">Where to try it</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Bingata</th><td>Brightly coloured stencil-dyed cloth, once made for the royal court</td><td>Workshops in Shuri, Naha; Okinawa World</td></tr>
+    <tr><th scope="row">Yachimun (pottery)</th><td>Okinawan earthenware and glazed pottery</td><td><a href="/naha/#tsuboya">Tsuboya</a>; Yachimun no Sato in Yomitan</td></tr>
+    <tr><th scope="row">Ryukyu glass</th><td>Thick, colourful glass, first made from recycled bottles after the war</td><td>Glass studios across the main island; Okinawa World</td></tr>
+    <tr><th scope="row">Shisa</th><td>Lion-dog guardians placed on roofs and gateposts</td><td>Painting and clay classes in Naha and Yomitan</td></tr>
+  </tbody>
+</table></div>
+
+<h2 id="music">Music and dance</h2>
+<p>Look out for the sanshin, Okinawa's three-stringed instrument, at live-music bars in Naha, and Eisa drum dancing at festivals and at <a href="/south/okinawa-world/">Okinawa World</a>. Some tours combine a bingata workshop visit with a Ryukyuan dance performance.</p>
+<div class="book">
+  <h3>Book a culture experience</h3>
+  <p><!-- TP oig-culture-klook --><a href="https://klook.tpx.lu/44J7QPFl" {AFF}>Karate experiences on Klook</a> &middot; <a href="https://www.getyourguide.com/s/?q=Okinawa%20karate&partner_id=FSCTQJQ&utm_medium=online_publisher&cmp=okinawaislandguide" {AFF}>on GetYourGuide</a> &middot; <a href="https://www.viator.com/searchResults/all?text=Okinawa%20culture&pid=P00334768&mcid=42383&medium=link&campaign=okinawaislandguide" {AFF}>Culture experiences on Viator</a></p>
+</div>
+""".replace("{AFF}", AFF),
+"faq": [
+    ("Is Okinawa the birthplace of karate?", "Yes. Karate developed in Okinawa during the Ryukyu Kingdom era."),
+    ("Where can I try karate in Okinawa?", "The Okinawa Karate Kaikan in Tomigusuku offers beginner experiences and helps visitors find dojos."),
+    ("What is bingata?", "A traditional Okinawan stencil-dyeing technique producing brightly coloured cloth, once worn by royalty."),
+],
+"sources": [
+    ("Veltra: tile-breaking at Okinawa Karate Kaikan", "https://www.veltra.com/en/a_4sstj33n7e5d-break-a-tile-experience-in-okinawa-with-expert-guidance"),
+    ("Trip to Japan: karate in Okinawa (dojo etiquette)", "https://www.triptojapan.com/blog/karate-in-okinawa"),
+    ("Veltra: bingata workshop and Ryukyuan dance", "https://www.veltra.com/en/a_fdjhtnnn330a-okinawa-cultural-experience-with-bingata-workshop-and"),
+    ("Royal Park Hotels: Ryukyu bingata", "https://www.royalparkhotels.co.jp/en/ic/naha/news/k17p6d4cd48l/index.html"),
+    ("Jeepe: central Okinawa (Yachimun no Sato)", "https://www.jeepe.jp/en/articles/okinawa-central-onna-yomitan-chatan-2159"),
+],
+"related": ["/naha/", "/south/okinawa-world/", "/things-to-do/festivals-and-events/"],
+},
+
 ]
