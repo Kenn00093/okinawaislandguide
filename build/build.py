@@ -299,7 +299,9 @@ ABOUT = """
 """
 
 PRIVACY = """
-<p>This site does not use cookies, tracking scripts or advertising networks.</p>
+<p>This site does not use cookies or advertising networks.</p>
+<h2 id="analytics">Visitor statistics</h2>
+<p>We use Cloudflare Web Analytics to count page views and see which guides are read. It does not use cookies and does not track you across other sites.</p>
 <h2 id="logs">Server logs</h2>
 <p>Our hosting provider, Cloudflare, may keep standard technical logs (such as IP addresses) for security and performance.</p>
 <h2 id="links">Links to other sites</h2>
@@ -359,7 +361,7 @@ def main():
           "Who publishes Okinawa Island Guide, how we keep facts current, and our affiliate disclosure.",
           "About", f"About {SITE_NAME}", ABOUT)); paths.append("/about/")
     write("privacy/index.html", simple_page("/privacy/", f"Privacy Policy | {SITE_NAME}",
-          "How Okinawa Island Guide handles your information: no cookies or tracking.", "Privacy", "Privacy policy", PRIVACY)); paths.append("/privacy/")
+          "How Okinawa Island Guide handles your information: no cookies, and cookie-free visitor statistics.", "Privacy", "Privacy policy", PRIVACY)); paths.append("/privacy/")
     write("404.html", layout(path="/404.html", title=f"Page not found | {SITE_NAME}", description="Page not found.",
           body='<section class="wrap article-head notfound"><h1>We couldn\'t find that page</h1><p class="lead">It may have moved, or it\'s still being written. <a href="/">Go to the home page</a>.</p></section>',
           noindex=True))

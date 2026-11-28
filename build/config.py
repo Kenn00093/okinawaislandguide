@@ -7,7 +7,7 @@ LANG = "en-CA"
 
 # While False, every page is noindex and the home page says the full guide is coming.
 # Flip to True at launch (and resubmit the sitemap in Search Console).
-SITE_LIVE = False
+SITE_LIVE = True
 
 # Main navigation, in reading order: (path, label)
 NAV = [
