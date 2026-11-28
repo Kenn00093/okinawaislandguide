@@ -242,6 +242,12 @@ def article_page(p):
                   og_image=IMAGES[path]["src"] if path in IMAGES else None)
 
 
+HOME_IMG = {"title": "Furuzamami beach Okinawa Zamami.jpg", "license": "CC BY 3.0", "artist": "Hashi photo", "w": 1280, "h": 857,
+            "alt": "White sand and turquoise water at Furuzamami Beach on Zamami Island, Okinawa"}
+HOME_IMG["src"] = commons_thumb(HOME_IMG["title"])
+HOME_IMG["page"] = "https://commons.wikimedia.org/wiki/File:" + urllib.parse.quote(HOME_IMG["title"].replace(" ", "_"))
+
+
 def home_page():
     cards = "".join(
         f'<li><a class="card-link" href="{p["path"]}"><span class="card-kicker">{p["kicker"]}</span>'
@@ -253,6 +259,7 @@ def home_page():
     <p class="kicker">Okinawa travel guide</p>
     <h1>Okinawa and its islands, planned properly</h1>
     <p class="lead">Beaches, islands, Shuri Castle, the aquarium, festivals and food, from Naha to Ishigaki and Miyako. Every price, opening time and booking rule is checked against official sources and dated, so you can plan with confidence.</p>
+    {figure_html(HOME_IMG)}
   </div>
 </section>
 <section class="wrap answer" aria-labelledby="quick-title">
@@ -268,7 +275,7 @@ def home_page():
                "isPartOf": {"@id": SITE_URL + "/#website"}}]
     return layout(path="/", title="Okinawa Island Guide: Practical Travel Guide to Okinawa and Its Islands",
                   description="A practical, up-to-date travel guide to Okinawa: Shuri Castle, Churaumi Aquarium, beaches, islands, getting around and where to stay.",
-                  body=body, schema=schema)
+                  body=body, schema=schema, og_image=HOME_IMG["src"])
 
 
 def simple_page(path, title, description, kicker, h1, inner):
