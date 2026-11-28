@@ -5,6 +5,7 @@ download. Run:  python3 build/build.py
 """
 
 import hashlib
+import os
 import html
 import json
 import re
@@ -31,6 +32,36 @@ def human_date(iso):
     return f"{d.day} {d.strftime('%B %Y')}"
 
 
+import hashlib, urllib.parse
+LIC_URL = {"CC BY 2.0": "https://creativecommons.org/licenses/by/2.0/", "CC BY 2.5": "https://creativecommons.org/licenses/by/2.5/",
+    "CC BY 3.0": "https://creativecommons.org/licenses/by/3.0/", "CC BY 4.0": "https://creativecommons.org/licenses/by/4.0/",
+    "CC BY-SA 2.0": "https://creativecommons.org/licenses/by-sa/2.0/", "CC BY-SA 3.0": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "CC BY-SA 4.0": "https://creativecommons.org/licenses/by-sa/4.0/", "CC0": "https://creativecommons.org/publicdomain/zero/1.0/"}
+
+
+def commons_thumb(title, width=1280):
+    name = title.replace(" ", "_")
+    h = hashlib.md5(name.encode("utf-8")).hexdigest()
+    q = urllib.parse.quote(name)
+    return f"https://upload.wikimedia.org/wikipedia/commons/thumb/{h[0]}/{h[:2]}/{q}/{width}px-{q}"
+
+
+IMAGES = {}
+for _line in open(os.path.join(os.path.dirname(__file__), "images.tsv"), encoding="utf-8"):
+    _p = _line.rstrip("\n").split("\t")
+    if len(_p) == 7:
+        IMAGES[_p[0]] = {"title": _p[1], "license": _p[2], "artist": _p[3], "w": int(_p[4]), "h": int(_p[5]), "alt": _p[6],
+                         "src": commons_thumb(_p[1]), "page": "https://commons.wikimedia.org/wiki/File:" + urllib.parse.quote(_p[1].replace(" ", "_"))}
+
+
+def figure_html(img):
+    lic = img["license"]
+    lic_html = f'<a href="{LIC_URL[lic]}" rel="license noopener" target="_blank">{lic}</a>' if lic in LIC_URL else lic
+    return (f'<figure class="hero-img"><img src="{img["src"]}" width="{img["w"]}" height="{img["h"]}" alt="{html.escape(img["alt"])}" '
+            f'fetchpriority="high" decoding="async">'
+            f'<figcaption>Photo: <a href="{img["page"]}" rel="noopener" target="_blank">{html.escape(img["artist"])}</a>, {lic_html}, via Wikimedia Commons</figcaption></figure>')
+
+
 def ld(obj):
     return ('<script type="application/ld+json">'
             + json.dumps(obj, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
@@ -51,7 +82,7 @@ def nav_html(current):
     return "\n        ".join(out)
 
 
-def layout(*, path, title, description, body, current="", schema=None, og_type="website", noindex=False):
+def layout(*, path, title, description, body, current="", schema=None, og_type="website", noindex=False, og_image=None):
     url = SITE_URL + path
     robots = ('<meta name="robots" content="noindex">' if (noindex or not SITE_LIVE) else
               '<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">')
@@ -71,7 +102,7 @@ def layout(*, path, title, description, body, current="", schema=None, og_type="
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{description}">
 <meta property="og:url" content="{url}">
-<meta property="og:image" content="{SITE_URL}/assets/logo-512.png">
+<meta property="og:image" content="{og_image or SITE_URL + '/assets/logo-512.png'}">
 <meta name="theme-color" content="#1F3A68">
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
@@ -168,6 +199,7 @@ def article_page(p):
     <p class="kicker">{p['kicker']}</p>
     <h1>{p['h1']}</h1>
     <p class="lead">{p['lead']}</p>
+    {figure_html(IMAGES[path]) if path in IMAGES else ''}
     <ul class="facts">{facts}</ul>
     <p class="meta">By the {SITE_NAME} team &middot; Facts checked <time datetime="{p['checked']}">{human_date(p['checked'])}</time></p>
     {affiliate_note}
@@ -198,14 +230,16 @@ def article_page(p):
          "description": text(p["description"]), "inLanguage": LANG,
          "dateModified": p["checked"], "datePublished": p["checked"],
          "mainEntityOfPage": SITE_URL + path, "author": {"@id": SITE_URL + "/#organization"},
-         "publisher": {"@id": SITE_URL + "/#organization"}},
+         "publisher": {"@id": SITE_URL + "/#organization"},
+         **({"image": IMAGES[path]["src"]} if path in IMAGES else {})},
         breadcrumb(trail),
         {"@type": "FAQPage", "@id": SITE_URL + path + "#faq", "mainEntity": [
             {"@type": "Question", "name": text(q), "acceptedAnswer": {"@type": "Answer", "text": text(a)}}
             for q, a in p["faq"]]},
     ]
     return layout(path=path, title=p["title"], description=p["description"], body=body,
-                  current=trail[1][1] if len(trail) > 2 else "", schema=schema, og_type="article")
+                  current=trail[1][1] if len(trail) > 2 else "", schema=schema, og_type="article",
+                  og_image=IMAGES[path]["src"] if path in IMAGES else None)
 
 
 def home_page():
@@ -304,6 +338,8 @@ PRIVACY = """
 <p>We use Cloudflare Web Analytics to count page views and see which guides are read. It does not use cookies and does not track you across other sites.</p>
 <h2 id="logs">Server logs</h2>
 <p>Our hosting provider, Cloudflare, may keep standard technical logs (such as IP addresses) for security and performance.</p>
+<h2 id="photos">Photos</h2>
+<p>Photos on our guides are freely licensed images from Wikimedia Commons, credited under each photo. They load from Wikimedia's servers, which may log standard technical data such as your IP address under the <a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy" rel="noopener" target="_blank">Wikimedia privacy policy</a>.</p>
 <h2 id="links">Links to other sites</h2>
 <p>Booking partners and other external sites have their own privacy policies.</p>
 """

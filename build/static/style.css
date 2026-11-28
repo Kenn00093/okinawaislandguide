@@ -135,3 +135,10 @@ tbody th { font-weight: 600; color: var(--ink); }
 .disclosure { border-top: 1px solid rgba(255,255,255,0.2); margin-top: 32px; padding: 20px 0 28px; font-size: 0.88rem; color: #c9d2e4; }
 .disclosure p { margin: 0 0 6px; }
 .notfound { padding-bottom: 48px; }
+
+/* hero photos */
+.hero-img { margin: 22px 0 6px; }
+.hero-img img { display: block; width: 100%; height: auto; max-height: 520px; object-fit: cover; border-radius: 14px; background: var(--card); }
+.hero-img figcaption { font-size: 0.78rem; color: var(--ink-soft); margin-top: 6px; }
+.hero-img figcaption a { color: inherit; }
+.see-also { margin-top: 1.6em; padding: 14px 18px; background: var(--card); border: 1px solid var(--line); border-radius: 12px; }

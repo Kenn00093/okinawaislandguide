@@ -95,6 +95,7 @@ PAGES = [
   <li>Go early or late to avoid tour groups, and save the lookouts at Ky&#333;-no-uchi for the end of the day.</li>
   <li>Combine the castle with Tamaudun and the stone-paved Kinjo-ch&#333; lane, which runs downhill from the castle through old Shuri.</li>
 </ul>
+<p class="see-also">Nearby: <a href="/things-to-do/awamori/">Zuisen awamori distillery</a> is a short walk away, and the castle is one of Okinawa's <a href="/things-to-do/ryukyu-castles/">UNESCO-listed gusuku</a>. Back in town, explore <a href="/naha/kokusai-dori/">Kokusai-dori</a> and <a href="/naha/makishi-market/">Makishi Market</a>, or try <a href="/things-to-do/karate/">karate</a> at the Karate Kaikan, the art's birthplace.</p>
 """.replace("{AFF}", AFF),
 "faq": [
     ("Is Shuri Castle open now?", "Yes. The grounds stayed open during the rebuild, and the rebuilt main hall (Seiden) reopened on 23 November 2026."),
@@ -182,6 +183,7 @@ PAGES = [
   <li><strong>Add nearby sights.</strong> Kouri Island, reached by a long bridge, is about 30 minutes' drive away. The fukugi tree-lined lanes of Bise village are next to the park.</li>
   <li><strong>Make it a two-day trip.</strong> Staying in Motobu or Nago saves four hours of driving and lets you add <a href="/north/junglia/">Junglia</a>, the theme park that opened nearby in 2025.</li>
 </ul>
+<p class="see-also">Make a day of it: <a href="/north/kouri-island/">Kouri Island</a> is about 20 minutes away, <a href="/islands/minna/">Minna Island</a> is a 15-minute boat ride from Toguchi Port, and Motobu is famous for <a href="/things-to-do/okinawa-soba/">Okinawa soba</a>. Staying nearby? See <a href="/north/nago/">Nago</a>.</p>
 """.replace("{AFF}", AFF),
 "faq": [
     ("How much is Churaumi Aquarium?", "Adult tickets cost &yen;2,180, high school students &yen;1,440 and elementary or junior high students &yen;710. Children under 6 get in free."),
@@ -394,6 +396,7 @@ PAGES = [
 
 <h2 id="crowds">Crowds and prices</h2>
 <p>Prices and crowds peak during Japan's holidays: Golden Week (late April to early May), the summer school holidays (late July and August) and New Year. January and February, and the weeks after the summer holidays, are usually the cheapest times to book hotels and flights.</p>
+<p class="see-also">Season by season: <a href="/plan/okinawa-in-spring/">spring</a>, <a href="/plan/rainy-season/">the rainy season</a>, <a href="/plan/okinawa-in-summer/">summer</a>, <a href="/plan/okinawa-in-autumn/">autumn</a> and <a href="/plan/okinawa-in-winter/">winter</a>.</p>
 """.replace("{AFF}", AFF),
 "faq": [
     ("What is the best month to visit Okinawa?", "For beaches with less rain, late June to early July (after the rainy season) or September to early October. For comfortable sightseeing, April and November."),
@@ -524,6 +527,7 @@ PAGES = [
   <li><strong>Watch for currents</strong> at reef edges and channels, which can pull swimmers out to sea. Most natural beaches have no lifeguard.</li>
   <li><strong>Don't touch</strong> unfamiliar sea creatures, including cone shells and sea snakes, and don't stand on coral.</li>
 </ul>
+<p class="see-also">More beach guides: <a href="/central/blue-cave/">the Blue Cave</a>, <a href="/islands/zamami/">Zamami</a>, <a href="/islands/tokashiki/">Tokashiki</a>, <a href="/islands/yonaha-maehama/">Yonaha Maehama</a> and <a href="/islands/kabira-bay/">Kabira Bay</a>. Before you swim, read <a href="/plan/dangerous-sea-life/">box jellyfish and staying safe</a>.</p>
 """.replace("{AFF}", AFF),
 "faq": [
     ("When can you swim in Okinawa?", "Managed beaches open from spring (usually April) to October. The sea stays above 20&deg;C all year, but lifeguards and nets are only in place during the season."),
@@ -596,6 +600,7 @@ PAGES = [
   <p><a href="https://tpx.lu/lAsj8Poc" {AFF}>Welcome Pickups</a> &middot; <a href="https://kiwitaxi.tpx.lu/kXYNijvJ" {AFF}>Kiwitaxi</a> &middot; <a href="https://klook.tpx.lu/tZBUoYXt" {AFF}>Klook airport transfers</a></p>
 </div>
 <p>If you're renting a car, rental companies collect you from the airport by shuttle bus. See our <a href="/plan/car-rental/">car rental guide</a> for the wait times and the licence you'll need.</p>
+<p class="see-also">Arriving from Asia? See <a href="/plan/okinawa-from-taiwan-korea-hong-kong/">Taiwan, Korea and Hong Kong</a>. Also check <a href="/plan/entry-requirements/">entry requirements</a>, the <a href="/plan/naha-airport/">Naha Airport guide</a> and, by sea, the <a href="/plan/naha-cruise-port/">cruise port</a>.</p>
 """.replace("{AFF}", AFF),
 "faq": [
     ("Can you fly direct to Okinawa from the US, Canada or Europe?", "Not usually. Most travellers connect through Tokyo, Osaka, Seoul, Taipei or Hong Kong, then take a short flight to Naha."),
@@ -663,6 +668,7 @@ PAGES = [
 </ul>
 <p>Hotel prices rise sharply in Golden Week, July and August, and New Year, so book those dates early.</p>
 <!-- AFFILIATE: hotel links (Rakuten Travel pending; Booking.com/Agoda locked on Travelpayouts until traffic) -->
+<p class="see-also">Planning a special trip? See <a href="/plan/okinawa-honeymoon/">an Okinawa honeymoon</a> and <a href="/plan/okinawa-with-kids/">Okinawa with kids</a>. Arriving late or leaving early? See <a href="/plan/naha-layover/">a layover in Naha</a> and <a href="/plan/luggage-storage/">luggage storage</a>.</p>
 """.replace("{AFF}", AFF),
 "faq": [
     ("Where should I stay in Okinawa without a car?", "Naha. It has the airport monorail, buses, tour pick-ups and the ferry port. Chatan also works if you mostly stay local."),
@@ -739,6 +745,7 @@ PAGES = [
   </tbody>
 </table></div>
 <p>Smaller ferries leave from other ports: Motobu to Ie Island (30 minutes) and Azama in Nanjo to Kudaka Island (15 minutes by express boat). For Miyako, Ishigaki and the Yaeyama islands, fly from Naha. From Ishigaki Port, express boats reach Taketomi in 15 minutes and Iriomote in 40 to 50 minutes. Weather can cancel sailings, so leave slack in your plans.</p>
+<p class="see-also">More detail: <a href="/plan/buses/">buses</a>, <a href="/plan/driving-in-okinawa/">driving</a>, <a href="/plan/okinawa-without-a-car/">Okinawa without a car</a> and <a href="/islands/island-hopping/">island hopping</a>.</p>
 """.replace("{AFF}", AFF),
 "faq": [
     ("Do I need a car in Okinawa?", "Not in Naha. To see the north and the beaches in a short trip, a car is much easier, though buses and day tours work if you don't drive."),
@@ -859,6 +866,7 @@ PAGES = [
 
 <h2 id="stay">Staying in Naha</h2>
 <p>Naha is the best base if you don't have a car. Hotels near Kencho-mae, Asahibashi or Makishi stations put you within walking distance of Kokusai-dori. See <a href="/where-to-stay/">where to stay</a> for other areas.</p>
+<p class="see-also">In-depth guides: <a href="/naha/kokusai-dori/">Kokusai-dori</a>, <a href="/naha/makishi-market/">Makishi Public Market</a>, <a href="/naha/nightlife/">Naha nightlife</a>, <a href="/where-to-stay/naha/">where to stay in Naha</a> and <a href="/plan/naha-cruise-port/">the cruise port</a>.</p>
 """.replace("{AFF}", AFF),
 "faq": [
     ("How many days do you need in Naha?", "One full day covers Kokusai-dori, the market and Tsuboya; add a morning for Shuri Castle, Tamaudun and Shikinaen."),
@@ -921,6 +929,7 @@ PAGES = [
 
 <h2 id="when">When to go</h2>
 <p>The Yaeyama Islands are warm all year. Summer brings the calmest, clearest water but also typhoon risk; see <a href="/plan/best-time-to-visit/">the best time to visit</a> and leave a spare day in case flights or ferries are cancelled.</p>
+<p class="see-also">More on Ishigaki: <a href="/islands/kabira-bay/">Kabira Bay</a>, <a href="/islands/ishigaki-itinerary-3-days/">a 3-day itinerary</a>, <a href="/where-to-stay/ishigaki/">where to stay</a>, the <a href="/islands/small-yaeyama-islands/">smaller Yaeyama islands</a> and the <a href="/plan/okinawa-from-taiwan-korea-hong-kong/">ferry from Taiwan</a>.</p>
 """.replace("{AFF}", AFF),
 "faq": [
     ("Can you swim at Kabira Bay?", "No. Swimming and snorkelling from the beach aren't permitted. Take a glass-bottom boat to see the coral instead."),
@@ -983,6 +992,7 @@ PAGES = [
 
 <h2 id="food">Food</h2>
 <p>Try Miyako soba, local mangoes in early summer, and <em>yukishio</em>, a fine &ldquo;snow salt&rdquo; made on the island.</p>
+<p class="see-also">More on Miyako: <a href="/islands/yonaha-maehama/">Yonaha Maehama</a>, <a href="/islands/kurima-and-ikema/">Kurima and Ikema</a>, <a href="/islands/irabu-and-shimoji/">Irabu and Shimoji</a>, <a href="/islands/miyako-itinerary-3-days/">a 3-day itinerary</a> and <a href="/where-to-stay/miyako/">where to stay</a>.</p>
 """.replace("{AFF}", AFF),
 "faq": [
     ("How do you get to Miyako Island?", "By plane: about 45 to 50 minutes from Naha, or direct from Tokyo, Osaka, Nagoya or Fukuoka."),
@@ -1044,6 +1054,7 @@ PAGES = [
   <h3>Book the key pieces</h3>
   <p><a href="https://klook.tpx.lu/iv1iawWK" {AFF}>Churaumi tickets on Klook</a> &middot; <a href="https://klook.tpx.lu/7laDG8K6" {AFF}>Kerama trips on Klook</a> &middot; <a href="https://klook.tpx.lu/0RicyoIW" {AFF}>Car rental on Klook</a></p>
 </div>
+<p class="see-also">Planning? Read <a href="/plan/is-okinawa-worth-visiting/">is Okinawa worth visiting?</a>, the <a href="/plan/packing-list/">packing list</a> and <a href="/plan/okinawa-without-a-car/">Okinawa without a car</a>.</p>
 """.replace("{AFF}", AFF),
 "faq": [
     ("Is 5 days enough for Okinawa?", "Yes for the main island and one boat trip. For Ishigaki or Miyako as well, plan a week or more."),
@@ -1100,6 +1111,7 @@ PAGES = [
 
 <h2 id="getting-there">Getting there</h2>
 <p>American Village is about 15 km north of Naha, roughly 30 minutes by car outside rush hour. Without a car, local buses run along Route 58 from Naha. If you'd like to stay, see <a href="/where-to-stay/#chatan">where to stay</a>.</p>
+<p class="see-also">See our full <a href="/central/american-village/">American Village guide</a>, and nearby <a href="/central/ginowan/">Ginowan</a>.</p>
 """.replace("{AFF}", AFF),
 "faq": [
     ("Is American Village worth visiting?", "Yes, especially in the late afternoon and evening for the sunset, the boardwalk and dinner."),
@@ -1292,6 +1304,7 @@ PAGES = [
   <p><a href="https://klook.tpx.lu/7laDG8K6" {AFF}>Kerama Islands trips on Klook</a> &middot; <a href="https://www.getyourguide.com/s/?q=Kerama%20Islands&partner_id=FSCTQJQ&utm_medium=online_publisher&cmp=okinawaislandguide" {AFF}>on GetYourGuide</a></p>
 </div>
 <p>See our <a href="/things-to-do/beaches/#safety">beach safety tips</a> before you swim.</p>
+<p class="see-also">Island guides: <a href="/islands/zamami/">Zamami</a> and <a href="/islands/tokashiki/">Tokashiki</a>. Combining several islands? See <a href="/islands/island-hopping/">island hopping</a>.</p>
 """.replace("{AFF}", AFF),
 "faq": [
     ("How do you get to the Kerama Islands?", "By express boat or ferry from Tomari Port in Naha: 40 minutes to Tokashiki and about an hour to Zamami on the fastest boats."),
@@ -1356,6 +1369,7 @@ PAGES = [
   <h3>Food tours and cooking classes</h3>
   <p><a href="https://www.getyourguide.com/s/?q=Okinawa%20food%20tour&partner_id=FSCTQJQ&utm_medium=online_publisher&cmp=okinawaislandguide" {AFF}>Food tours on GetYourGuide</a> &middot; <a href="https://www.viator.com/searchResults/all?text=Okinawa%20food&pid=P00334768&mcid=42383&medium=link&campaign=okinawaislandguide" {AFF}>on Viator</a></p>
 </div>
+<p class="see-also">More food: <a href="/things-to-do/okinawa-soba/">Okinawa soba shops</a>, <a href="/naha/makishi-market/">Makishi Market</a>, <a href="/naha/nightlife/">izakaya in Naha</a> and <a href="/things-to-do/awamori/">awamori</a>. Curious about the island's longevity story? See <a href="/things-to-do/okinawan-diet-and-longevity/">the Okinawan diet</a>.</p>
 """.replace("{AFF}", AFF),
 "faq": [
     ("What is Okinawa's most famous food?", "Okinawa soba and goya champuru are the dishes you'll find everywhere, followed by taco rice and rafute."),
@@ -1416,6 +1430,7 @@ PAGES = [
   <p><!-- TP sub-ID oig-yanbaru-klook --><a href="https://klook.tpx.lu/G11ArYvV" {AFF}>Yanbaru tours on Klook</a> &middot; <a href="https://www.getyourguide.com/s/?q=Yanbaru&partner_id=FSCTQJQ&utm_medium=online_publisher&cmp=okinawaislandguide" {AFF}>on GetYourGuide</a></p>
 </div>
 <p>Combine Yanbaru with <a href="/north/junglia/">Junglia</a>, the new theme park on its edge, or the <a href="/north/motobu/">Motobu Peninsula</a>.</p>
+<p class="see-also">Get active: <a href="/things-to-do/hiking-and-waterfalls/">hiking and Hiji Falls</a> and <a href="/things-to-do/kayaking-and-sup/">mangrove kayaking</a>.</p>
 """.replace("{AFF}", AFF),
 "faq": [
     ("Is Yanbaru a World Heritage Site?", "Yes. Since July 2021 it has been part of the UNESCO World Natural Heritage site 'Amami-Oshima Island, Tokunoshima Island, Northern part of Okinawa Island, and Iriomote Island'."),
@@ -1587,6 +1602,7 @@ PAGES = [
   <li>A small umbrella</li>
 </ul>
 <p>Prices rise again over New Year, so book flights and hotels early if you're travelling then.</p>
+<p class="see-also">Also see <a href="/plan/okinawa-in-autumn/">autumn</a>, <a href="/plan/okinawa-in-spring/">spring</a> and <a href="/things-to-do/golf/">golf</a>, which is best in the cooler months.</p>
 """.replace("{AFF}", AFF),
 "faq": [
     ("Is Okinawa warm in winter?", "Mild rather than warm: daytime highs of about 19 to 21&deg;C, often cloudy and windy."),
@@ -1652,6 +1668,7 @@ PAGES = [
   <p><!-- TP oig-snorkel/diving-* --><a href="https://klook.tpx.lu/qSckODoc" {AFF}>Snorkel tours on Klook</a> &middot; <a href="https://klook.tpx.lu/tBYD2i19" {AFF}>Diving on Klook</a> &middot; <a href="https://kkday.tpx.lu/qJJ6zPvL" {AFF}>Diving on KKday</a> &middot; <a href="https://www.getyourguide.com/s/?q=Okinawa%20Blue%20Cave&partner_id=FSCTQJQ&utm_medium=online_publisher&cmp=okinawaislandguide" {AFF}>Blue Cave on GetYourGuide</a> &middot; <a href="https://www.viator.com/searchResults/all?text=Okinawa%20snorkeling&pid=P00334768&mcid=42383&medium=link&campaign=okinawaislandguide" {AFF}>on Viator</a></p>
 </div>
 <p>Box jellyfish are a summer risk; see our <a href="/things-to-do/beaches/#safety">beach safety tips</a>.</p>
+<p class="see-also">Related: <a href="/central/blue-cave/">the Blue Cave</a>, <a href="/islands/zamami/">Zamami</a>, <a href="/plan/dangerous-sea-life/">staying safe in the water</a> and <a href="/things-to-do/kayaking-and-sup/">kayaking and SUP</a>.</p>
 """.replace("{AFF}", AFF),
 "faq": [
     ("Do I need a licence to dive in Okinawa?", "Not for an introductory dive with an instructor. You need a certificate to join regular fun dives."),
@@ -1711,6 +1728,7 @@ PAGES = [
   <h3>Day tours from Naha</h3>
   <p><!-- TP oig-daytrips-klook --><a href="https://klook.tpx.lu/F8BKF7M2" {AFF}>Day tours on Klook</a> &middot; <a href="https://kkday.tpx.lu/wySVf3US" {AFF}>Churaumi tours on KKday</a> &middot; <a href="https://www.getyourguide.com/s/?q=Okinawa%20day%20trip&partner_id=FSCTQJQ&utm_medium=online_publisher&cmp=okinawaislandguide" {AFF}>on GetYourGuide</a> &middot; <a href="https://www.viator.com/searchResults/all?text=Okinawa%20day%20trip&pid=P00334768&mcid=42383&medium=link&campaign=okinawaislandguide" {AFF}>on Viator</a></p>
 </div>
+<p class="see-also">Also from Naha: <a href="/islands/tokashiki/">Tokashiki</a> by fast boat, <a href="/south/senagajima/">Senagajima</a> and <a href="/south/ryukyu-glass-village/">Ryukyu Glass Village</a>.</p>
 """.replace("{AFF}", AFF),
 "faq": [
     ("What is the best day trip from Naha?", "A tour to Churaumi Aquarium and the north is the most popular; for beaches, the Kerama Islands by boat."),
@@ -1765,6 +1783,7 @@ PAGES = [
 
 <h2 id="combine">Combining islands</h2>
 <p>With a week or more, many people spend three or four nights on the main island (including a <a href="/islands/kerama/">Kerama</a> day trip) and the rest on Miyako or Ishigaki. Miyako and Ishigaki are about 30 minutes apart by air, so you can visit both on a longer trip.</p>
+<p class="see-also">Comparing destinations? See <a href="/plan/okinawa-vs-hawaii/">Okinawa vs Hawaii</a>, <a href="/plan/okinawa-vs-bali/">vs Bali</a> and <a href="/plan/okinawa-vs-mainland-japan/">vs mainland Japan</a>.</p>
 """.replace("{AFF}", AFF),
 "faq": [
     ("Is Ishigaki or Miyako better?", "Miyako for beaches and a relaxed drive-around holiday; Ishigaki for island-hopping, diving and jungle on Iriomote."),
@@ -1832,6 +1851,7 @@ PAGES = [
   <h3>Family tickets and tours</h3>
   <p><a href="https://klook.tpx.lu/iv1iawWK" {AFF}>Churaumi tickets on Klook</a> &middot; <a href="https://klook.tpx.lu/xDiNkqQW" {AFF}>Junglia on Klook</a> &middot; <a href="https://klook.tpx.lu/SUboHzz2" {AFF}>Okinawa World on Klook</a></p>
 </div>
+<p class="see-also">More ideas: <a href="/south/ryukyu-glass-village/">glass-making</a>, <a href="/things-to-do/kayaking-and-sup/">mangrove kayaking</a> and <a href="/islands/tokashiki/">an easy island day trip</a>. Before the beach, read <a href="/plan/dangerous-sea-life/">staying safe</a>.</p>
 """.replace("{AFF}", AFF),
 "faq": [
     ("Is Okinawa good for kids?", "Yes. Distances are short, beaches are calm in season, and there are big family attractions such as Churaumi Aquarium and Junglia."),
@@ -1882,6 +1902,7 @@ PAGES = [
 
 <h2 id="getting-there">Getting there</h2>
 <p>Okinawa World is in Tamagusuku, Nanjo, about 30 km south of Naha, and easiest by car. Buses stop at Gyokusendo-mae, and several sightseeing tours from Naha include it. Combine it with the <a href="/south/battle-of-okinawa-peace-memorials/">peace memorials</a> in Itoman for a full day in the south.</p>
+<p class="see-also">Also in the south: <a href="/south/itoman/">Itoman</a>, <a href="/south/ryukyu-glass-village/">Ryukyu Glass Village</a>, <a href="/south/sefa-utaki/">Sefa-utaki</a> and <a href="/south/senagajima/">Senagajima</a>.</p>
 """.replace("{AFF}", AFF),
 "faq": [
     ("How much is Okinawa World?", "&yen;2,000 for adults (15 and over) and &yen;1,000 for children aged 4 to 14."),
@@ -1944,6 +1965,7 @@ PAGES = [
   <li><strong>November&ndash;December:</strong> comfortable for sightseeing; beaches close for swimming.</li>
 </ul>
 <p>For typhoons, see <a href="/plan/typhoons/">what to do if a typhoon hits</a>, and for an overview, <a href="/plan/best-time-to-visit/">the best time to visit</a>.</p>
+<p class="see-also">Seasonal guides: <a href="/plan/okinawa-in-spring/">spring</a>, <a href="/plan/rainy-season/">rainy season</a>, <a href="/plan/okinawa-in-summer/">summer</a>, <a href="/plan/okinawa-in-autumn/">autumn</a>, <a href="/plan/okinawa-in-winter/">winter</a>. Then check the <a href="/plan/packing-list/">packing list</a>.</p>
 """.replace("{AFF}", AFF),
 "faq": [
     ("What is the hottest month in Okinawa?", "July and August, with average highs of about 31&deg;C."),
@@ -2051,6 +2073,7 @@ PAGES = [
 
 <h2 id="jr-pass">The Japan Rail Pass doesn't cover Okinawa</h2>
 <p>There are no JR train lines in Okinawa, so the Japan Rail Pass isn't valid for getting there or getting around. Fly to Naha (see <a href="/plan/getting-there/">getting there</a>) and use the monorail, buses or a car (see <a href="/plan/getting-around/">getting around</a>).</p>
+<p class="see-also">Arriving from abroad? See <a href="/plan/entry-requirements/">entry requirements</a> and <a href="/plan/okinawan-words/">useful Okinawan words</a>.</p>
 """.replace("{AFF}", AFF),
 "faq": [
     ("Do I need cash in Okinawa?", "Yes. Cards work in many places, but buses, markets, small restaurants and the smaller islands often take cash only."),
@@ -2114,6 +2137,7 @@ PAGES = [
   <li><strong>Free sights:</strong> Kokusai-dori, Tsuboya pottery street, the Cornerstone of Peace, Shuri Castle's free areas, the Kouri Bridge and most public beaches.</li>
   <li><strong>Compare car rental</strong> prices; see our <a href="/plan/car-rental/">car rental guide</a>.</li>
 </ul>
+<p class="see-also">Saving money: <a href="/plan/okinawa-without-a-car/">Okinawa without a car</a>, <a href="/plan/buses/">buses</a> and an <a href="/plan/okinawa-itinerary-3-days/">efficient 3-day plan</a>.</p>
 """.replace("{AFF}", AFF),
 "faq": [
     ("How much does a day in Okinawa cost?", "Budget travellers based in Naha spend roughly &yen;6,000 to &yen;10,000 a day; days with a car or tours cost more."),
@@ -2168,6 +2192,7 @@ PAGES = [
   <h3>Onna tours</h3>
   <p><a href="https://klook.tpx.lu/xg6zwA8D" {AFF}>Blue Cave snorkelling on Klook</a> &middot; <a href="https://www.getyourguide.com/s/?q=Onna%20Okinawa&partner_id=FSCTQJQ&utm_medium=online_publisher&cmp=okinawaislandguide" {AFF}>Onna tours on GetYourGuide</a></p>
 </div>
+<p class="see-also">More in Onna: <a href="/central/cape-manzamo/">Cape Manzamo</a> and <a href="/central/blue-cave/">the Blue Cave at Cape Maeda</a>. Golfers, see <a href="/things-to-do/golf/">golf in Okinawa</a>.</p>
 """.replace("{AFF}", AFF),
 "faq": [
     ("How much is Cape Manzamo?", "&yen;100 for adults; children of elementary-school age and younger are free."),
@@ -2407,6 +2432,7 @@ PAGES = [
 <h2 id="shuri">Shuri Castle festival</h2>
 <p>Over three days around the start of November, the Shuri Castle festival celebrates Ryukyu Kingdom culture, ending on 3 November with an ancient-style procession through the Shuri area.</p>
 <p>Exact dates change every year; check before you book. See <a href="/plan/okinawa-weather-by-month/">weather by month</a> to plan around the season.</p>
+<p class="see-also">Eisa's home town is <a href="/central/okinawa-city-koza/">Koza</a>. For a quieter evening, see <a href="/central/ginowan/">Ginowan</a>'s seaside park.</p>
 """.replace("{AFF}", AFF),
 "faq": [
     ("What is the biggest festival in Okinawa?", "The Naha Great Tug-of-War in October, which draws tens of thousands of people."),
@@ -2460,6 +2486,7 @@ PAGES = [
   <h3>Book a culture experience</h3>
   <p><!-- TP oig-culture-klook --><a href="https://klook.tpx.lu/44J7QPFl" {AFF}>Karate experiences on Klook</a> &middot; <a href="https://www.getyourguide.com/s/?q=Okinawa%20karate&partner_id=FSCTQJQ&utm_medium=online_publisher&cmp=okinawaislandguide" {AFF}>on GetYourGuide</a> &middot; <a href="https://www.viator.com/searchResults/all?text=Okinawa%20culture&pid=P00334768&mcid=42383&medium=link&campaign=okinawaislandguide" {AFF}>Culture experiences on Viator</a></p>
 </div>
+<p class="see-also">More culture: <a href="/things-to-do/karate/">karate</a>, <a href="/south/ryukyu-glass-village/">Ryukyu Glass Village</a> and <a href="/things-to-do/awamori/">awamori distilleries</a>.</p>
 """.replace("{AFF}", AFF),
 "faq": [
     ("Is Okinawa the birthplace of karate?", "Yes. Karate developed in Okinawa during the Ryukyu Kingdom era."),
@@ -3177,6 +3204,7 @@ PAGES = [
   <p><a href="https://aviasales.tpx.lu/EGnmnwOw" {AFF}>Compare flights on Aviasales</a> &middot; <a href="https://klook.tpx.lu/0RicyoIW" {AFF}>Car rental on Klook</a> &middot; <a href="https://klook.tpx.lu/ijGYzNZm" {AFF}>Ishigaki tours on Klook</a></p>
 </div>
 <p>Allow slack in typhoon season (June to October); see <a href="/plan/typhoons/">typhoons</a>.</p>
+<p class="see-also">Shorter trip? See the <a href="/plan/okinawa-itinerary-3-days/">3-day itinerary</a>. Romantic trip? See <a href="/plan/okinawa-honeymoon/">an Okinawa honeymoon</a>.</p>
 """.replace("{AFF}", AFF),
 "faq": [
     ("Is a week enough for Okinawa?", "Yes: four days on the main island and three on Miyako or Ishigaki works well."),
@@ -3231,6 +3259,7 @@ PAGES = [
   <h3>Flights to Okinawa</h3>
   <p><a href="https://aviasales.tpx.lu/EGnmnwOw" {AFF}>Search flights to Naha on Aviasales</a></p>
 </div>
+<p class="see-also">Wondering how Okinawa compares? See <a href="/plan/okinawa-vs-mainland-japan/">Okinawa vs mainland Japan</a>, <a href="/plan/okinawa-vs-hawaii/">vs Hawaii</a> and <a href="/plan/okinawa-vs-bali/">vs Bali</a>, plus <a href="/plan/okinawa-itinerary-3-days/">3-day</a> and <a href="/plan/okinawa-itinerary-7-days/">7-day itineraries</a>.</p>
 """.replace("{AFF}", AFF),
 "faq": [
     ("How do you get from Tokyo to Okinawa?", "By plane: about 2.5 hours from Haneda or Narita to Naha."),
@@ -3681,6 +3710,7 @@ PAGES = [
   <h3>Plan your hops</h3>
   <p><a href="https://aviasales.tpx.lu/EGnmnwOw" {AFF}>Compare flights on Aviasales</a> &middot; <a href="https://klook.tpx.lu/ijGYzNZm" {AFF}>Ishigaki island tours on Klook</a> &middot; <a href="https://klook.tpx.lu/7laDG8K6" {AFF}>Kerama trips on Klook</a></p>
 </div>
+<p class="see-also">Smaller islands near the main island: <a href="/islands/kume/">Kume</a>, <a href="/islands/ie/">Ie</a> and <a href="/islands/minna/">Minna</a>. Miyako's bridges reach <a href="/islands/kurima-and-ikema/">Kurima and Ikema</a>.</p>
 """.replace("{AFF}", AFF),
 "faq": [
     ("Is there a ferry from Naha to Ishigaki or Miyako?", "No regular passenger ferry runs; you fly, about an hour to Ishigaki and 50 minutes to Miyako."),
@@ -4661,6 +4691,7 @@ PAGES = [
 <h2 id="who">Who it suits</h2>
 <p>Beach lovers, divers, families, couples and anyone who's seen Tokyo and Kyoto and wants something different. If you only want temples and cities, the mainland may suit you better; see <a href="/plan/okinawa-vs-mainland-japan/">Okinawa vs mainland Japan</a>.</p>
 <p>Next: <a href="/plan/best-time-to-visit/">when to go</a> and <a href="/plan/okinawa-itinerary-5-days/">a 5-day itinerary</a>.</p>
+<p class="see-also">Compare: <a href="/plan/okinawa-vs-hawaii/">Okinawa vs Hawaii</a>, <a href="/plan/okinawa-vs-bali/">vs Bali</a>, <a href="/plan/okinawa-vs-mainland-japan/">vs mainland Japan</a>.</p>
 """.replace("{AFF}", AFF),
 "faq": [
     ("Is Okinawa worth visiting?", "Yes, for beaches, diving and Ryukyu culture; plan for a car and avoid peak typhoon weeks if you can."),
