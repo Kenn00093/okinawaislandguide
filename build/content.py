@@ -781,7 +781,7 @@ PAGES = [
 <div class="book">
   <h3>Travel medical insurance</h3>
   <p>SafetyWing covers medical costs for travellers and digital nomads, bought online by the week or month. Check its limits and exclusions against the list above.</p>
-  <p><!-- AFFILIATE: SafetyWing reuses PEL referenceID; add Okinawa tracking when possible --><a href="https://safetywing.com/nomad-insurance?referenceID=26645558&utm_source=26645558&utm_medium=Ambassador" {AFF}>SafetyWing Nomad Insurance</a></p>
+  <p><!-- SafetyWing: shared NGM referenceID + utm_campaign=okinawaislandguide --><a href="https://safetywing.com/nomad-insurance?referenceID=26645558&utm_source=26645558&utm_medium=Ambassador&utm_campaign=okinawaislandguide" {AFF}>SafetyWing Nomad Insurance</a></p>
 </div>
 """.replace("{AFF}", AFF),
 "faq": [
