@@ -468,4 +468,206 @@ PAGES = [
 ],
 "related": ["/plan/car-rental/", "/plan/best-time-to-visit/"],
 },
+
+# ------------------------------------------------------------------- BEACHES
+{
+"path": "/things-to-do/beaches/",
+"title": "Best Beaches in Okinawa 2026: Swimming Season, Nets and Where to Go | Okinawa Island Guide",
+"h1": "Okinawa's best beaches, and how to swim safely",
+"kicker": "Things to do",
+"description": "The best beaches on Okinawa's main island and nearby islands, when the swimming season runs, which beaches have jellyfish nets and lifeguards, and what entry and parking cost.",
+"lead": "Okinawa's managed beaches open for swimming from spring to October, with lifeguards and jellyfish nets during the season. On the main island, Emerald Beach (Motobu), Sunset Beach (Chatan) and Zampa Beach (Yomitan) are free and easy to reach. For the clearest water, take a boat from Naha to the Kerama Islands, where Furuzamami Beach is about an hour away.",
+"checked": "2026-11-28",
+"facts": [
+    ("Swimming season", "Spring to October (varies by beach)"),
+    ("Warmest sea", "About 30&deg;C in summer"),
+    ("Box jellyfish", "Most common June to October"),
+    ("Safest choice", "A managed beach, inside the nets"),
+],
+"body": """
+<h2 id="main-island">Main island beaches</h2>
+<p>These are managed beaches with set swimming areas and facilities in season. Hours shorten outside July and August.</p>
+<div class="table-wrap"><table>
+  <caption>Popular main island beaches</caption>
+  <thead><tr><th scope="col">Beach</th><th scope="col">Area</th><th scope="col">Season</th><th scope="col">Entry and parking</th><th scope="col">Good to know</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Emerald Beach</th><td>Motobu, inside Ocean Expo Park</td><td>April to October</td><td>Free</td><td>Next to Churaumi Aquarium; three sections for swimming, resting and views</td></tr>
+    <tr><th scope="row">Sunset Beach</th><td>Chatan, by American Village</td><td>Mid-April to November</td><td>Free</td><td>Small, sheltered man-made bay; sunsets and barbecue facilities</td></tr>
+    <tr><th scope="row">Zampa Beach</th><td>Yomitan, central west coast</td><td>April to October</td><td>Free (&yen;200 for showers)</td><td>About 200 m, set swimming area</td></tr>
+    <tr><th scope="row">Mibaru Beach</th><td>Southeast coast</td><td>Late April to September</td><td>Free entry; parking &yen;500; facilities &yen;500 Jul&ndash;Sep</td><td>Over 1 km long, quieter, simpler facilities</td></tr>
+    <tr><th scope="row">Manza Beach</th><td>Onna, at the ANA InterContinental resort</td><td>Resort season</td><td>Free; &yen;500 for facilities in main season</td><td>Soft sand, about 300 m; bus 120 from Naha</td></tr>
+    <tr><th scope="row">Okuma Beach</th><td>Kunigami, far north</td><td>All year (hours vary)</td><td>&yen;1,500</td><td>Over 1 km long, resort facilities and water sports</td></tr>
+  </tbody>
+</table></div>
+<p>Moon Beach in Onna is lovely but small and busy, and charges &yen;3,000 entry plus parking. Hotel beaches like this are often better value if you're staying there.</p>
+
+<h2 id="islands">Beaches on the outer islands</h2>
+<ul>
+  <li><strong>Furuzamami Beach, Zamami (Kerama Islands).</strong> White sand, clear shallows and coral close to shore. The express boat from Tomari Port in Naha takes 50 minutes to 1 hour 10 minutes; the regular ferry about 2 hours. It makes a full day trip or an easy overnight stay.</li>
+  <li><strong>Yonaha Maehama, Miyako Island.</strong> About 7 km of white sand and shallow water, often named Japan's best beach. Miyako is a short flight from Naha.</li>
+</ul>
+<p>Express boats to the Kerama Islands sell out on summer weekends, so book ahead. Weather can cancel sailings at short notice.</p>
+
+<h2 id="snorkelling">Snorkelling</h2>
+<p>Cape Maeda in Onna is the main island's best-known snorkelling and diving spot, with a sea cave (the &ldquo;Blue Cave&rdquo;) and plenty of fish. It's free to enter, with paid parking (&yen;100 an hour), and it gets busy. The sea there is open and can be rough, so most first-timers join a guided tour, which supplies gear and checks conditions. For quieter, rockier water try Odo Kaigan in the far south.</p>
+<div class="book">
+  <h3>Snorkelling and island tours</h3>
+  <p>Guided snorkel tours handle gear, transport and safety checks, and go only when the sea allows.</p>
+  <p><!-- TP sub-IDs oig-beaches-* --><a href="https://klook.tpx.lu/xg6zwA8D" {AFF}>Blue Cave snorkelling on Klook</a> &middot; <a href="https://klook.tpx.lu/7laDG8K6" {AFF}>Kerama Islands trips on Klook</a> &middot; <a href="https://www.getyourguide.com/s/?q=Okinawa%20snorkeling&partner_id=FSCTQJQ&utm_medium=online_publisher&cmp=okinawaislandguide" {AFF}>on GetYourGuide</a></p>
+</div>
+
+<h2 id="safety">Staying safe in the water</h2>
+<ul>
+  <li><strong>Swim inside the nets.</strong> Many managed beaches put up nets in season to keep out box jellyfish (<em>habu kurage</em>). The prefecture issues an advisory each summer, running to 30 September in 2026. Small jellyfish can still get through, so cover up with a rash guard.</li>
+  <li><strong>Carry vinegar.</strong> If you're stung, pour vinegar over the sting, remove any tentacles without touching them with bare hands, and get medical help. A box jellyfish sting can become life-threatening.</li>
+  <li><strong>Watch for currents</strong> at reef edges and channels, which can pull swimmers out to sea. Most natural beaches have no lifeguard.</li>
+  <li><strong>Don't touch</strong> unfamiliar sea creatures, including cone shells and sea snakes, and don't stand on coral.</li>
+</ul>
+""".replace("{AFF}", AFF),
+"faq": [
+    ("When can you swim in Okinawa?", "Managed beaches open from spring (usually April) to October. The sea stays above 20&deg;C all year, but lifeguards and nets are only in place during the season."),
+    ("Are Okinawa beaches free?", "Most public beaches are free, with small charges for parking, showers or lockers. Some resort-run beaches, such as Moon Beach and Okuma Beach, charge entry."),
+    ("Which Okinawa beach is best for families?", "Emerald Beach at Ocean Expo Park and Sunset Beach in Chatan are calm, free and well equipped, with set swimming areas in season."),
+    ("What is the best beach near Naha?", "For a quick swim, Naminoue Beach is in the city itself. For clearer water, take the express boat to the Kerama Islands for the day."),
+],
+"sources": [
+    ("japan-guide.com: Okinawa Honto beaches", "https://www.japan-guide.com/e/e7119.html"),
+    ("Visit Okinawa Japan: habu jellyfish advisory 2026 (official)", "https://visitokinawajapan.com/news-media/habu-jellyfish-outbreak-advisory/"),
+    ("Okinawa Prefecture: jellyfish safety (PDF)", "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/005/048/english.pdf"),
+    ("Visit Okinawa Japan: ferries between islands (official)", "https://visitokinawajapan.com/plan-your-trip/getting-around-okinawa/ferries-between-islands/"),
+    ("Rakuten Travel: best beaches in Okinawa", "https://travel.rakuten.com/contents/usa/en-us/guide/best-beaches-okinawa/"),
+],
+"related": ["/plan/best-time-to-visit/", "/north/churaumi-aquarium/", "/plan/car-rental/"],
+},
+
+# --------------------------------------------------------------- GETTING THERE
+{
+"path": "/plan/getting-there/",
+"title": "How to Get to Okinawa: Flights to Naha and Getting into the City | Okinawa Island Guide",
+"h1": "Getting to Okinawa",
+"kicker": "Plan your trip",
+"description": "How to fly to Okinawa: direct international routes to Naha, connections via Tokyo and Osaka, flight times, and getting from Naha Airport into the city by monorail, taxi or rental car.",
+"lead": "Almost everyone reaches Okinawa by flying into Naha Airport (OKA). There are direct flights from Taiwan, South Korea, Hong Kong, mainland China and Thailand, and frequent flights from most big Japanese cities, about 2.5 hours from Tokyo. From other regions you connect through one of these hubs. Naha Airport is only about 4.5 km from the city centre, so you can be on the monorail minutes after you land.",
+"checked": "2026-11-28",
+"facts": [
+    ("Main airport", "Naha (OKA)"),
+    ("From Tokyo", "About 2 h 30 min"),
+    ("From Osaka", "About 2 h 10 min"),
+    ("Airport to city", "Yui Rail, about 12 minutes"),
+],
+"body": """
+<h2 id="international">Direct international flights</h2>
+<p>Naha has around a dozen international routes. When we checked, direct flights ran from:</p>
+<ul>
+  <li><strong>Taiwan:</strong> Taipei, the busiest international route, plus Kaohsiung</li>
+  <li><strong>South Korea:</strong> Seoul (Incheon) and Busan</li>
+  <li><strong>Hong Kong</strong></li>
+  <li><strong>Mainland China:</strong> Shanghai and others</li>
+  <li><strong>Thailand:</strong> Bangkok</li>
+</ul>
+<p>Routes change with the seasons, so check before you book. From North America, Europe or Australia, the usual way is to fly to Tokyo, Osaka, Seoul, Taipei or Hong Kong and take a short connecting flight. Connecting in Japan is often simplest if you're also visiting the mainland.</p>
+
+<h2 id="domestic">Flights from mainland Japan</h2>
+<p>Naha has around two dozen domestic routes. Full-service airlines and low-cost carriers such as Peach and Jetstar Japan fly from Tokyo (Haneda and Narita), Osaka (Kansai and Itami), Nagoya, Fukuoka and many smaller cities. Book early for Golden Week, the summer holidays and New Year, when fares climb.</p>
+<p>Miyako and Ishigaki also have some direct flights from the mainland, so if you're only visiting those islands you may not need to go through Naha.</p>
+<div class="book">
+  <h3>Compare flights to Okinawa</h3>
+  <p><!-- TP sub-ID oig-gettingthere-aviasales --><a href="https://aviasales.tpx.lu/EGnmnwOw" {AFF}>Search flights to Naha on Aviasales</a></p>
+</div>
+
+<h2 id="ferry">By sea</h2>
+<p>A long-distance ferry runs between Kagoshima and Naha, calling at the Amami islands and Motobu on the way. It takes about 25 hours, so it's for travellers who want the journey itself rather than the fastest route.</p>
+
+<h2 id="airport">From Naha Airport into the city</h2>
+<div class="table-wrap"><table>
+  <caption>Naha Airport to central Naha</caption>
+  <thead><tr><th scope="col">Option</th><th scope="col">Time</th><th scope="col">Cost (adult)</th><th scope="col">Best for</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Yui Rail monorail to Kencho-mae</th><td>About 12 minutes</td><td>About &yen;290</td><td>Kokusai-dori and most central hotels</td></tr>
+    <tr><th scope="row">Taxi</th><td>About 15 minutes</td><td>From about &yen;1,400</td><td>Heavy bags, late arrivals, groups</td></tr>
+    <tr><th scope="row">Rental car</th><td>Shuttle to the rental office first</td><td>Varies</td><td>Heading straight to the north or the resort coast</td></tr>
+  </tbody>
+</table></div>
+<p>The Yui Rail starts at Naha Airport Station, connected to the terminal, and runs to Shuri and on to Urasoe. Trains come every 10 minutes or so. A 1-day pass costs &yen;1,000 and a 2-day pass &yen;1,800, valid for 24 or 48 hours from purchase. It can also get you discounts at some sights, including Shuri Castle.</p>
+<p>If you're renting a car, rental companies collect you from the airport by shuttle bus. See our <a href="/plan/car-rental/">car rental guide</a> for the wait times and the licence you'll need.</p>
+""".replace("{AFF}", AFF),
+"faq": [
+    ("Can you fly direct to Okinawa from the US, Canada or Europe?", "Not usually. Most travellers connect through Tokyo, Osaka, Seoul, Taipei or Hong Kong, then take a short flight to Naha."),
+    ("How long is the flight from Tokyo to Okinawa?", "About 2 hours 30 minutes to Naha."),
+    ("How do I get from Naha Airport to Kokusai-dori?", "Take the Yui Rail monorail to Kencho-mae Station (about 12 minutes), then walk about 5 minutes."),
+    ("Is there a train on Okinawa?", "Only the Yui Rail monorail, which runs through Naha to Urasoe. Elsewhere you'll need buses, tours or a car."),
+],
+"sources": [
+    ("Yui Rail: tickets and passes (official)", "https://yui-rail.co.jp/en/guide/"),
+    ("Aerocorner: Naha Airport routes", "https://aerocorner.com/airports/oka/"),
+    ("FlightConnections: flights from Okinawa", "https://www.flightconnections.com/flights-from-okinawa-oka"),
+    ("Activity Japan: Naha Airport to Naha city", "https://en.activityjapan.com/feature/naha_airport_access"),
+    ("Visit Okinawa Japan: ferries (official)", "https://visitokinawajapan.com/plan-your-trip/getting-around-okinawa/ferries-between-islands/"),
+],
+"related": ["/plan/car-rental/", "/plan/esim/", "/where-to-stay/"],
+},
+
+# --------------------------------------------------------------- WHERE TO STAY
+{
+"path": "/where-to-stay/",
+"title": "Where to Stay in Okinawa: Best Areas for Every Trip | Okinawa Island Guide",
+"h1": "Where to stay in Okinawa",
+"kicker": "Where to stay",
+"description": "The best areas to stay on Okinawa's main island compared: Naha, Chatan, Onna, Nago and Motobu. Which suits you with or without a car, and how to split a longer trip.",
+"lead": "Stay in Naha if you won't have a car: it has the airport, the monorail, the most restaurants and the most tour pick-ups. Chatan is a livelier seaside base 30 minutes north. If you're driving and want beaches, stay on the Onna resort coast, and for Churaumi Aquarium and the north, stay in Motobu or Nago. On a week-long trip, most people split their nights between Naha and one northern base.",
+"checked": "2026-11-28",
+"facts": [
+    ("No car", "Naha or Chatan"),
+    ("Beach resort", "Onna"),
+    ("Aquarium and north", "Motobu or Nago"),
+    ("One week", "Split Naha + a northern base"),
+],
+"body": """
+<h2 id="compare">The areas at a glance</h2>
+<div class="table-wrap"><table>
+  <caption>Main island areas to stay</caption>
+  <thead><tr><th scope="col">Area</th><th scope="col">Drive from Naha</th><th scope="col">Best for</th><th scope="col">Car needed?</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Naha</th><td>&ndash;</td><td>First and last nights, food, shopping, Shuri Castle, boats to the Kerama Islands</td><td>No</td></tr>
+    <tr><th scope="row">Chatan</th><td>About 30 min</td><td>Sunsets, American Village, beach walks, evenings without driving</td><td>Helpful, not essential</td></tr>
+    <tr><th scope="row">Onna</th><td>About 1 h by expressway</td><td>Resort hotels, beaches, snorkelling at Cape Maeda</td><td>Yes, or resort buses and taxis</td></tr>
+    <tr><th scope="row">Nago</th><td>Between Onna and Motobu</td><td>Junglia, Kouri Island, Yanbaru forest</td><td>Yes</td></tr>
+    <tr><th scope="row">Motobu</th><td>About 1 h 45 min</td><td>Churaumi Aquarium, Emerald Beach, Nakijin Castle, families</td><td>Yes</td></tr>
+  </tbody>
+</table></div>
+
+<h2 id="naha">Naha: the easy base</h2>
+<p>Naha is Okinawa's only real city. The Yui Rail links the airport, Kokusai-dori and Shuri, buses and tours leave from here, and Tomari Port has the boats to the Kerama Islands. Hotels near Kencho-mae, Asahibashi or Makishi stations are the most convenient. The trade-off is that the north is a long day trip.</p>
+
+<h2 id="chatan">Chatan: the seaside middle ground</h2>
+<p>Chatan has American Village, Sunset Beach, cafes and a sea wall that's busy at sunset. You can walk to dinner, and it's closer to central and northern sights than Naha. Without a car you'll rely on buses for anything beyond the area.</p>
+
+<h2 id="onna">Onna: the resort coast</h2>
+<p>Most of Okinawa's large beach resorts line the Onna coast, many with their own beaches, pools and water sports. It's the best choice for a relaxing beach stay, and handy for Cape Manzamo and Cape Maeda. Restaurants are spread out, so plan on a car, resort shuttles or taxis.</p>
+
+<h2 id="north">Nago and Motobu: the north</h2>
+<p>Staying up north saves you about four hours of driving on the day you visit Churaumi Aquarium. Motobu is closest to the aquarium and Emerald Beach; Nago is more central for Junglia, Kouri Island and the Yanbaru forest. Both are quiet in the evening.</p>
+
+<h2 id="split">Splitting your stay</h2>
+<ul>
+  <li><strong>3 to 4 nights:</strong> one base. Naha without a car, or Onna with one.</li>
+  <li><strong>5 to 7 nights:</strong> two bases, such as 3 nights in Naha and the rest in Onna or Motobu.</li>
+  <li><strong>Adding islands:</strong> spend a night or two on Zamami or Tokashiki, or fly to Ishigaki or Miyako.</li>
+</ul>
+<p>Hotel prices rise sharply in Golden Week, July and August, and New Year, so book those dates early.</p>
+<!-- AFFILIATE: hotel links (Rakuten Travel pending; Booking.com/Agoda locked on Travelpayouts until traffic) -->
+""".replace("{AFF}", AFF),
+"faq": [
+    ("Where should I stay in Okinawa without a car?", "Naha. It has the airport monorail, buses, tour pick-ups and the ferry port. Chatan also works if you mostly stay local."),
+    ("Is it better to stay in Naha or Onna?", "Naha for convenience and food, Onna for a beach resort holiday. With a week, do both."),
+    ("Where should I stay to visit Churaumi Aquarium?", "Motobu, which is closest, or Nago. From Naha it's about 2 hours each way by car."),
+],
+"sources": [
+    ("Explorer Tom: where to stay in Okinawa (Oct 2026)", "https://explorertom.com/en/where-to-stay-okinawa/"),
+    ("Avygeo: where to stay in Okinawa, driving times", "https://www.avygeo.com/en/guide/asia/japan/r-792-okinawa/where-to-stay"),
+    ("japan-guide.com: Okinawa Honto beaches", "https://www.japan-guide.com/e/e7119.html"),
+],
+"related": ["/plan/car-rental/", "/plan/getting-there/", "/things-to-do/beaches/"],
+},
+
 ]
