@@ -1051,4 +1051,123 @@ PAGES = [
 "related": ["/where-to-stay/", "/plan/car-rental/", "/plan/getting-around/"],
 },
 
+# ---------------------------------------------------------------------- CHATAN
+{
+"path": "/central/chatan/",
+"title": "Chatan and American Village: Okinawa Travel Guide | Okinawa Island Guide",
+"h1": "Chatan and American Village",
+"kicker": "Main island",
+"description": "A guide to Chatan on Okinawa's west coast: Mihama American Village and Depot Island, Sunset and Araha beaches, the sunset sea wall, parking and how to get there from Naha.",
+"lead": "Chatan is a seaside town about 30 minutes' drive north of Naha, best known for Mihama American Village, a shopping and dining area modelled on the American West Coast. It has a big Ferris wheel, two beaches in walking distance and some of the best sunset views on the island. It's an easy half-day trip from Naha and a good base if you want evenings out without driving.",
+"checked": "2026-11-28",
+"facts": [
+    ("From Naha", "About 30 min by car"),
+    ("Main sight", "Mihama American Village"),
+    ("Beaches", "Sunset Beach, Araha Beach"),
+    ("Best time", "Late afternoon to evening"),
+],
+"body": """
+<h2 id="american-village">Mihama American Village</h2>
+<p>American Village is a resort-style area of shops, restaurants, a cinema, hotels and a hot spring, with a Ferris wheel as its landmark. The busiest part is Depot Island, five connected buildings (Depot A to E) full of clothing stores, cafes and photo spots. Its seaside boardwalk is the place to be at sunset. Restaurants cover everything from Okinawan food to Indian, Thai and Italian.</p>
+<ul>
+  <li><strong>Parking:</strong> there are several car parks. If you're unsure, use the Chatan Town car park, which holds about 1,500 cars.</li>
+  <li><strong>Timing:</strong> come in the late afternoon, watch the sunset, then stay for dinner. Shops stay open after dark.</li>
+</ul>
+
+<h2 id="beaches">Beaches</h2>
+<div class="table-wrap"><table>
+  <caption>Chatan's beaches</caption>
+  <thead><tr><th scope="col">Beach</th><th scope="col">Good for</th><th scope="col">Notes</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Sunset Beach</th><td>Sunsets, a quick swim, barbecues</td><td>Free; swimming season mid-April to November; right next to American Village</td></tr>
+    <tr><th scope="row">Araha Beach</th><td>Families, water sports</td><td>Man-made but natural-looking, with palm trees, cafes and barbecue areas</td></tr>
+  </tbody>
+</table></div>
+<p>Both beaches have netted swimming areas in season. See our <a href="/things-to-do/beaches/">beaches guide</a> for jellyfish safety.</p>
+
+<h2 id="sea">On the water</h2>
+<p>Chatan Fisharena, next to American Village, is the base for sunset cruises, diving, kayaking and stand-up paddleboarding.</p>
+<div class="book">
+  <h3>Chatan activities</h3>
+  <p><a href="https://www.getyourguide.com/s/?q=Chatan&partner_id=FSCTQJQ&utm_medium=online_publisher&cmp=okinawaislandguide" {AFF}>Chatan tours on GetYourGuide</a> &middot; <a href="https://www.viator.com/searchResults/all?text=Chatan%20Okinawa&pid=P00334768&mcid=42383&medium=link&campaign=okinawaislandguide" {AFF}>on Viator</a></p>
+</div>
+
+<h2 id="getting-there">Getting there</h2>
+<p>American Village is about 15 km north of Naha, roughly 30 minutes by car outside rush hour. Without a car, local buses run along Route 58 from Naha. If you'd like to stay, see <a href="/where-to-stay/#chatan">where to stay</a>.</p>
+""".replace("{AFF}", AFF),
+"faq": [
+    ("Is American Village worth visiting?", "Yes, especially in the late afternoon and evening for the sunset, the boardwalk and dinner."),
+    ("Is there parking at American Village?", "Yes. There are several car parks; the Chatan Town car park holds about 1,500 cars."),
+    ("How far is Chatan from Naha?", "About 15 km, or roughly 30 minutes by car."),
+],
+"sources": [
+    ("ANA: Mihama American Village", "https://www.ana.co.jp/en/jp/japan-travel-planner/okinawa/0000010.html"),
+    ("GLT Japan: American Village guide", "https://www.gltjp.com/en/article/item/21095/"),
+    ("Veltra: American Village parking", "https://www.veltra.com/jp/yokka/article/american-village-en/"),
+    ("japan-guide.com: Okinawa Honto beaches", "https://www.japan-guide.com/e/e7119.html"),
+],
+"related": ["/where-to-stay/", "/things-to-do/beaches/", "/naha/"],
+},
+
+# ---------------------------------------------------------------------- MOTOBU
+{
+"path": "/north/motobu/",
+"title": "Motobu Peninsula Guide: Churaumi, Kouri Island and Nakijin Castle | Okinawa Island Guide",
+"h1": "The Motobu Peninsula",
+"kicker": "Main island",
+"description": "A guide to the Motobu Peninsula in northern Okinawa: Churaumi Aquarium and Emerald Beach, the Bise fukugi tree lanes, Nakijin Castle ruins, Kouri Island and ferries to Minna and Ie islands.",
+"lead": "The Motobu Peninsula, about 2 hours' drive north of Naha, packs many of northern Okinawa's highlights into a small area. Churaumi Aquarium and Emerald Beach are in Ocean Expo Park, the Bise fukugi tree lanes are a short walk away, the Nakijin Castle ruins are about 10 minutes by car, and the 1,960 m Kouri Bridge leads to Kouri Island. Stay a night or two to see it without rushing.",
+"checked": "2026-11-28",
+"facts": [
+    ("From Naha", "About 2 hours by car"),
+    ("Must-see", "Churaumi Aquarium"),
+    ("Kouri Bridge", "1,960 m, free to cross"),
+    ("Car needed?", "Yes, or a day tour"),
+],
+"body": """
+<h2 id="expo-park">Ocean Expo Park: Churaumi and Emerald Beach</h2>
+<p>Ocean Expo Park is free to enter and holds <a href="/north/churaumi-aquarium/">Churaumi Aquarium</a>, with its whale sharks and manta rays, and Emerald Beach, a free beach with netted swimming from April to October. Go to the aquarium early, then swim in the afternoon.</p>
+
+<h2 id="bise">Bise fukugi tree lanes</h2>
+<p>Next to Ocean Expo Park, the village of Bise has quiet sandy lanes lined with fukugi trees, some estimated to be around 300 years old. It's lovely on foot or by rented bicycle, and shady on a hot day.</p>
+
+<h2 id="nakijin">Nakijin Castle ruins</h2>
+<p>Nakijin Castle is one of Okinawa's UNESCO-listed castle sites. Its stone walls run for about 1.5 km and reach 8 m high, with views over the sea towards Kouri Island. In January and February it's one of the island's best-known spots for early cherry blossoms.</p>
+<ul>
+  <li><strong>Hours:</strong> 8:00 to 18:00 (to 19:00 May to August)</li>
+  <li><strong>Entry:</strong> a paid ticket; check the official site for the current price</li>
+  <li><strong>Getting there:</strong> about 10 minutes by car from the aquarium; the Yanbaru Express bus stops at the ruins</li>
+</ul>
+
+<h2 id="kouri">Kouri Island</h2>
+<p>The Kouri Bridge, 1,960 m long and free to cross, runs over shallow turquoise water to Kouri Island, about 20 minutes' drive from Nakijin. The island has beaches, cafes and viewpoints, and it's a short loop to drive.</p>
+
+<h2 id="islands">Ferries to Minna and Ie islands</h2>
+<ul>
+  <li><strong>Minna Island:</strong> about 15 minutes by fast boat from Toguchi Port, a small flat island known for its beach.</li>
+  <li><strong>Ie Island:</strong> about 30 minutes by ferry from Motobu Port.</li>
+</ul>
+<div class="book">
+  <h3>Northern Okinawa tours</h3>
+  <p><a href="https://klook.tpx.lu/iv1iawWK" {AFF}>Churaumi tickets on Klook</a> &middot; <a href="https://kkday.tpx.lu/wySVf3US" {AFF}>Churaumi day tours on KKday</a> &middot; <a href="https://www.getyourguide.com/s/?q=Motobu%20Okinawa&partner_id=FSCTQJQ&utm_medium=online_publisher&cmp=okinawaislandguide" {AFF}>on GetYourGuide</a></p>
+</div>
+
+<h2 id="getting-there">Getting there</h2>
+<p>Drive via the Okinawa Expressway to its end at Kyoda, then follow the coast; allow about 2 hours from Naha Airport. By bus, the Yanbaru Express runs from Naha Airport to the aquarium and Nakijin Castle. See <a href="/plan/getting-around/">getting around</a> for bus details and <a href="/where-to-stay/#north">where to stay</a> in the north.</p>
+""".replace("{AFF}", AFF),
+"faq": [
+    ("How long does it take to drive from Naha to Motobu?", "About 2 hours from Naha Airport, using the Okinawa Expressway."),
+    ("Is the Kouri Bridge free?", "Yes. The 1,960 m bridge to Kouri Island has no toll."),
+    ("What is near Churaumi Aquarium?", "Emerald Beach and the Bise fukugi lanes are walking distance; Nakijin Castle and Kouri Island are a short drive."),
+],
+"sources": [
+    ("Nakijin Village: tourist guidebook (PDF)", "https://www.nakijinson.jp/images/pamphlet/guide_book_en.pdf"),
+    ("GLT Japan: Nakijin Castle Ruins (supervised by the site)", "https://www.gltjp.com/en/directory/item/15471/"),
+    ("japan-guide.com: Nakijin Castle Ruins", "https://www.japan-guide.com/e/e7110.html"),
+    ("Jeepe: Churaumi and northern Okinawa course", "https://www.jeepe.jp/en/articles/churaumi-northern-okinawa-course-2137"),
+    ("Visit Okinawa Japan: ferries between islands (official)", "https://visitokinawajapan.com/plan-your-trip/getting-around-okinawa/ferries-between-islands/"),
+],
+"related": ["/north/churaumi-aquarium/", "/north/junglia/", "/plan/okinawa-itinerary-5-days/"],
+},
+
 ]
