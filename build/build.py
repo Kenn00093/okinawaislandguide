@@ -5,6 +5,7 @@ download. Run:  python3 build/build.py
 """
 
 import hashlib
+import tracking
 import os
 import html
 import json
@@ -384,6 +385,8 @@ HEADERS = """/*
 
 
 def write(rel, content):
+    if str(rel).endswith(".html"):
+        content = tracking.tag_html(content, "oig", str(rel))
     f = OUT / rel.lstrip("/")
     f.parent.mkdir(parents=True, exist_ok=True)
     f.write_text(content, encoding="utf-8")
@@ -413,6 +416,7 @@ def main():
     write("llms.txt", llms_txt())
     write("_headers", HEADERS)
     print(f"Built {len(paths)} pages into {OUT} (live={SITE_LIVE})")
+    tracking.finish()
 
 
 if __name__ == "__main__":

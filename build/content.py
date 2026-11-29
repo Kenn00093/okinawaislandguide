@@ -4315,7 +4315,7 @@ PAGES = [
     ("GLT Japan: Kokusaidori Yataimura (opened 2015)", "https://www.gltjp.com/en/directory/item/13966"),
     ("OCVB MICE: Sakaemachi night market bar hopping", "https://mice.okinawastory.jp/en/en-contents/contents-all/c-45436/"),
     ("JapanTravel: Sakaemachi after dark", "https://en.jal.japantravel.com/okinawa/sakaemachi-after-dark/69697"),
-    ("Viator: Sakaemachi bar hopping (market built 1955)", "https://avionero.partner.viator.com/Okinawa-tours/Wine-Beer-and-Spirits/d5614-tag21575"),
+    ("Viator: Sakaemachi bar hopping (market built 1955)", "https://www.viator.com/Okinawa-tours/Wine-Beer-and-Spirits/d5614-tag21575"),
 ],
 "related": ["/naha/", "/things-to-do/okinawan-food/", "/central/okinawa-city-koza/"],
 },
