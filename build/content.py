@@ -574,6 +574,7 @@ PAGES = [
 
 <h2 id="domestic">Flights from mainland Japan</h2>
 <p>Naha has around two dozen domestic routes. Full-service airlines and low-cost carriers such as Peach and Jetstar Japan fly from Tokyo (Haneda and Narita), Osaka (Kansai and Itami), Nagoya, Fukuoka and many smaller cities. Book early for Golden Week, the summer holidays and New Year, when fares climb.</p>
+<p>From Hokkaido, Peach runs a direct flight from New Chitose (Sapporo) to Naha, about three and a half to four hours. See <a href="https://hokkaidovisitorguide.com/plan/new-chitose-airport/" rel="noopener" target="_blank">New Chitose Airport</a> on our sister site, Hokkaido Visitor Guide.</p>
 <p>Miyako and Ishigaki also have some direct flights from the mainland, so if you're only visiting those islands you may not need to go through Naha.</p>
 <div class="book">
   <h3>Compare flights to Okinawa</h3>
@@ -608,7 +609,7 @@ PAGES = [
     ("How do I get from Naha Airport to Kokusai-dori?", "Take the Yui Rail monorail to Kencho-mae Station (about 12 minutes), then walk about 5 minutes."),
     ("Is there a train on Okinawa?", "Only the Yui Rail monorail, which runs through Naha to Urasoe. Elsewhere you'll need buses, tours or a car."),
 ],
-"sources": [
+"sources": [("FlightConnections: Sapporo to Okinawa flights", "https://www.flightconnections.com/flights-from-cts-to-oka"), 
     ("Yui Rail: tickets and passes (official)", "https://yui-rail.co.jp/en/guide/"),
     ("Aerocorner: Naha Airport routes", "https://aerocorner.com/airports/oka/"),
     ("FlightConnections: flights from Okinawa", "https://www.flightconnections.com/flights-from-okinawa-oka"),
@@ -1592,6 +1593,8 @@ PAGES = [
   <li><strong>Diving</strong> continues all year; most divers wear thicker wetsuits in winter.</li>
 </ul>
 
+<p>Want real snow as well? At the other end of Japan, Hokkaido has its ski season and the Sapporo Snow Festival at the same time, and Peach flies direct between Naha and New Chitose (Sapporo) in about three and a half to four hours. See our sister site's guides to <a href="https://hokkaidovisitorguide.com/ski/best-ski-resorts-hokkaido/" rel="noopener" target="_blank">Hokkaido's best ski resorts</a> and <a href="https://hokkaidovisitorguide.com/plan/hokkaido-winter-itinerary/" rel="noopener" target="_blank">a 7-day Hokkaido winter trip</a>.</p>
+
 <h2 id="beaches">Can you swim in winter?</h2>
 <p>The sea is around 22&deg;C, warmer than the air on some days, but most beaches don't have lifeguards or nets outside the season, which generally runs from spring to October. Hotel pools (some heated) and snorkel tours are the easier options.</p>
 
@@ -1609,7 +1612,7 @@ PAGES = [
     ("Can you go to the beach in Okinawa in December?", "You can walk on the beaches, but most aren't staffed for swimming outside the season. Most visitors swim in hotel pools instead."),
     ("Is winter a good time to visit Okinawa?", "Yes, for sightseeing, whale watching and cherry blossoms, with fewer crowds and lower prices than summer."),
 ],
-"sources": [
+"sources": [("FlightConnections: Sapporo to Okinawa flights", "https://www.flightconnections.com/flights-from-cts-to-oka"), 
     ("weather2travel: Naha monthly climate", "https://www.weather2travel.com/climate-guides/japan/naha.php"),
     ("Japan Meteorological Agency: climate of Okinawa", "https://www.data.jma.go.jp/gmd/cpd/longfcst/en/tourist/file/Okinawa.html"),
     ("Navitime: Zamami Whale Watching Association", "https://japantravel.navitime.com/en/area/jp/spot/02301-1300682/"),
@@ -3253,6 +3256,7 @@ PAGES = [
   <li>Book domestic flights early for Golden Week, summer and New Year.</li>
   <li>Low-cost airlines charge for checked bags; check the allowance before you buy.</li>
   <li>The <a href="/plan/money-and-payments/">Japan Rail Pass doesn't work in Okinawa</a>, which has no JR lines.</li>
+  <li>For snow and sun in one trip, add Hokkaido: Peach flies direct between Naha and Sapporo (New Chitose). See <a href="https://hokkaidovisitorguide.com/plan/getting-there/" rel="noopener" target="_blank">getting to Hokkaido</a> on our sister site, Hokkaido Visitor Guide.</li>
   <li>Okinawa is warmer than the mainland; pack for both climates in winter and spring.</li>
 </ul>
 <div class="book">
@@ -3265,7 +3269,7 @@ PAGES = [
     ("How do you get from Tokyo to Okinawa?", "By plane: about 2.5 hours from Haneda or Narita to Naha."),
     ("Does the Japan Rail Pass cover Okinawa?", "No. There are no JR lines in Okinawa, so you need a separate flight."),
 ],
-"sources": [
+"sources": [("FlightConnections: Sapporo to Okinawa flights", "https://www.flightconnections.com/flights-from-cts-to-oka"), 
     ("Kupi: flights from Okinawa (flight times)", "https://www.kupi.com/en/flights/from-okinawa"),
     ("JRPass.com: JR Pass and Okinawa", "https://www.jrpass.com/forum/using-the-japan-rail-pass/posts/how-to-get-to-okinawa?l=en"),
     ("Aerocorner: Naha Airport routes", "https://aerocorner.com/airports/oka/"),
@@ -4841,7 +4845,7 @@ PAGES = [
 </table></div>
 
 <h2 id="add">Should you add Okinawa?</h2>
-<p>Add it if you have 10 days or more in Japan and want beaches or diving. Fly from Tokyo (about 2.5 hours) or Osaka (about 2 hours). See <a href="/plan/japan-and-okinawa-itinerary/">adding Okinawa to a Japan trip</a> and <a href="/plan/okinawan-words/">Okinawan words</a>.</p>
+<p>Add it if you have 10 days or more in Japan and want beaches or diving. Fly from Tokyo (about 2.5 hours) or Osaka (about 2 hours). For the opposite climate, Hokkaido in the far north has deep snow in winter and cool summers: see <a href="https://hokkaidovisitorguide.com/" rel="noopener" target="_blank">Hokkaido Visitor Guide</a>. See <a href="/plan/japan-and-okinawa-itinerary/">adding Okinawa to a Japan trip</a> and <a href="/plan/okinawan-words/">Okinawan words</a>.</p>
 """.replace("{AFF}", AFF),
 "faq": [
     ("Is Okinawa different from the rest of Japan?", "Yes: it has a subtropical climate, its own Ryukyu history and culture, distinctive food and few trains."),
