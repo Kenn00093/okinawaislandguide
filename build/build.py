@@ -155,7 +155,7 @@ def layout(*, path, title, description, body, current="", schema=None, og_type="
   </div>
   <div class="wrap disclosure">
     <p>Some links on this site are affiliate links. If you book through them we may earn a commission, at no extra cost to you.</p>
-    <p>&copy; {date.today().year} {SITE_NAME}. Published by NGM Holdings Inc.</p>
+    <p>&copy; {date.today().year} {SITE_NAME}. Published by <a href="https://nortongm.com/" rel="noopener">NGM Holdings Inc</a>.</p>
   </div>
 </footer>
 </body>
@@ -329,7 +329,7 @@ def hub_page(path, h1, title, description, intro, segs):
 
 
 ABOUT = """
-<p>Okinawa Island Guide is a practical travel guide to Okinawa's main island and outer islands, published by NGM Holdings Inc.</p>
+<p>Okinawa Island Guide is a practical travel guide to Okinawa's main island and outer islands, published by <a href="https://nortongm.com/" rel="noopener">NGM Holdings Inc</a>.</p>
 <h2 id="standards">How we keep it accurate</h2>
 <ul>
   <li>Every price, opening time and booking rule comes from the official source where one exists, and each page lists its sources.</li>
