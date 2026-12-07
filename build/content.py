@@ -797,6 +797,11 @@ PAGES = [
   <p>SafetyWing covers medical costs for travellers and digital nomads, bought online by the week or month. Check its limits and exclusions against the list above.</p>
   <p><!-- SafetyWing: shared NGM referenceID + utm_campaign=okinawaislandguide --><a href="https://safetywing.com/nomad-insurance?referenceID=26645558&utm_source=26645558&utm_medium=Ambassador&utm_campaign=okinawaislandguide" {AFF}>SafetyWing Nomad Insurance</a></p>
 </div>
+<div class="book">
+  <h3>Flight disruption cover</h3>
+  <p>If you fly several times a year, an annual AirHelp membership pays set amounts for covered flight disruptions and lowers or removes AirHelp's fee on airline compensation claims; some plans add Fast Track and airport lounge access. Most plans don't include medical cover, so treat it as an extra, not a replacement for travel insurance.</p>
+  <p><a href="https://airhelp.tpx.lu/yQipetBm" {AFF}>AirHelp+ and TravelPass memberships</a></p>
+</div>
 """.replace("{AFF}", AFF),
 "faq": [
     ("Is travel insurance mandatory for Japan?", "No, but Japan's government strongly recommends it for all visitors, because foreign health insurance isn't accepted by Japanese hospitals."),
