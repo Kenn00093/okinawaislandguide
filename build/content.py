@@ -14,6 +14,7 @@ generated are marked <!-- AFFILIATE: ... --> and carry a plain official link mea
 """
 
 AFF = 'rel="sponsored nofollow noopener" target="_blank"'
+from booking import booking_link, booking_url  # noqa: E402
 
 PAGES = [
 # ------------------------------------------------------------------ SHURI CASTLE
@@ -668,9 +669,9 @@ PAGES = [
   <li><strong>Adding islands:</strong> spend a night or two on Zamami or Tokashiki, or fly to Ishigaki or Miyako.</li>
 </ul>
 <p>Hotel prices rise sharply in Golden Week, July and August, and New Year, so book those dates early.</p>
-<!-- AFFILIATE: hotel links (Rakuten Travel pending; Booking.com/Agoda locked on Travelpayouts until traffic) -->
+{BOOKING}
 <p class="see-also">Planning a special trip? See <a href="/plan/okinawa-honeymoon/">an Okinawa honeymoon</a> and <a href="/plan/okinawa-with-kids/">Okinawa with kids</a>. Arriving late or leaving early? See <a href="/plan/naha-layover/">a layover in Naha</a> and <a href="/plan/luggage-storage/">luggage storage</a>.</p>
-""".replace("{AFF}", AFF),
+""".replace("{AFF}", AFF).replace("{BOOKING}", '<p class="book">Compare hotels on Booking.com by area: ' + booking_link("Naha, Okinawa", "Naha") + ", " + booking_link("Chatan, Okinawa", "Chatan") + ", " + booking_link("Onna, Okinawa", "Onna") + ", " + booking_link("Nago, Okinawa", "Nago") + " and " + booking_link("Motobu, Okinawa", "Motobu") + ". Each listing shows recent guest reviews, parking and the cancellation terms before you book.</p>"),
 "faq": [
     ("Where should I stay in Okinawa without a car?", "Naha. It has the airport monorail, buses, tour pick-ups and the ferry port. Chatan also works if you mostly stay local."),
     ("Is it better to stay in Naha or Onna?", "Naha for convenience and food, Onna for a beach resort holiday. With a week, do both."),
@@ -941,7 +942,8 @@ PAGES = [
 <h2 id="when">When to go</h2>
 <p>The Yaeyama Islands are warm all year. Summer brings the calmest, clearest water but also typhoon risk; see <a href="/plan/best-time-to-visit/">the best time to visit</a> and leave a spare day in case flights or ferries are cancelled.</p>
 <p class="see-also">More on Ishigaki: <a href="/islands/kabira-bay/">Kabira Bay</a>, <a href="/islands/ishigaki-itinerary-3-days/">a 3-day itinerary</a>, <a href="/where-to-stay/ishigaki/">where to stay</a>, the <a href="/islands/small-yaeyama-islands/">smaller Yaeyama islands</a> and the <a href="/plan/okinawa-from-taiwan-korea-hong-kong/">ferry from Taiwan</a>.</p>
-""".replace("{AFF}", AFF),
+<p class="book">Staying over? Compare hotels on Ishigaki on <a href="{BK}" {AFF}>Booking.com</a>, with recent guest reviews and the cancellation terms shown before you book.</p>
+""".replace("{BK}", booking_url("Ishigaki, Okinawa")).replace("{AFF}", AFF),
 "faq": [
     ("Can you swim at Kabira Bay?", "No. Swimming and snorkelling from the beach aren't permitted. Take a glass-bottom boat to see the coral instead."),
     ("How long is the flight from Naha to Ishigaki?", "About an hour."),
@@ -1004,7 +1006,8 @@ PAGES = [
 <h2 id="food">Food</h2>
 <p>Try Miyako soba, local mangoes in early summer, and <em>yukishio</em>, a fine &ldquo;snow salt&rdquo; made on the island.</p>
 <p class="see-also">More on Miyako: <a href="/islands/yonaha-maehama/">Yonaha Maehama</a>, <a href="/islands/kurima-and-ikema/">Kurima and Ikema</a>, <a href="/islands/irabu-and-shimoji/">Irabu and Shimoji</a>, <a href="/islands/miyako-itinerary-3-days/">a 3-day itinerary</a> and <a href="/where-to-stay/miyako/">where to stay</a>.</p>
-""".replace("{AFF}", AFF),
+<p class="book">Staying over? Compare hotels on Miyako on <a href="{BK}" {AFF}>Booking.com</a>, with recent guest reviews and the cancellation terms shown before you book.</p>
+""".replace("{BK}", booking_url("Miyakojima, Okinawa")).replace("{AFF}", AFF),
 "faq": [
     ("How do you get to Miyako Island?", "By plane: about 45 to 50 minutes from Naha, or direct from Tokyo, Osaka, Nagoya or Fukuoka."),
     ("Do I need a car on Miyako?", "It's strongly recommended. The beaches, capes and bridge-linked islands are spread out and buses are limited."),
@@ -1123,7 +1126,8 @@ PAGES = [
 <h2 id="getting-there">Getting there</h2>
 <p>American Village is about 15 km north of Naha, roughly 30 minutes by car outside rush hour. Without a car, local buses run along Route 58 from Naha. If you'd like to stay, see <a href="/where-to-stay/#chatan">where to stay</a>.</p>
 <p class="see-also">See our full <a href="/central/american-village/">American Village guide</a>, and nearby <a href="/central/ginowan/">Ginowan</a>.</p>
-""".replace("{AFF}", AFF),
+<p class="book">Staying over? Compare hotels in Chatan on <a href="{BK}" {AFF}>Booking.com</a>, with recent guest reviews and the cancellation terms shown before you book.</p>
+""".replace("{BK}", booking_url("Chatan, Okinawa")).replace("{AFF}", AFF),
 "faq": [
     ("Is American Village worth visiting?", "Yes, especially in the late afternoon and evening for the sunset, the boardwalk and dinner."),
     ("Is there parking at American Village?", "Yes. There are several car parks; the Chatan Town car park holds about 1,500 cars."),
@@ -1183,7 +1187,8 @@ PAGES = [
 
 <h2 id="getting-there">Getting there</h2>
 <p>Drive via the Okinawa Expressway to its end at Kyoda, then follow the coast; allow about 2 hours from Naha Airport. By bus, the Yanbaru Express runs from Naha Airport to the aquarium and Nakijin Castle. See <a href="/plan/getting-around/">getting around</a> for bus details and <a href="/where-to-stay/#north">where to stay</a> in the north.</p>
-""".replace("{AFF}", AFF),
+<p class="book">Staying over? Compare hotels in Motobu on <a href="{BK}" {AFF}>Booking.com</a>, with recent guest reviews and the cancellation terms shown before you book.</p>
+""".replace("{BK}", booking_url("Motobu, Okinawa")).replace("{AFF}", AFF),
 "faq": [
     ("How long does it take to drive from Naha to Motobu?", "About 2 hours from Naha Airport, using the Okinawa Expressway."),
     ("Is the Kouri Bridge free?", "Yes. The 1,960 m bridge to Kouri Island has no toll."),
@@ -2206,7 +2211,8 @@ PAGES = [
   <p><a href="https://klook.tpx.lu/xg6zwA8D" {AFF}>Blue Cave snorkelling on Klook</a> &middot; <a href="https://www.getyourguide.com/s/?q=Onna%20Okinawa&partner_id=FSCTQJQ&utm_medium=online_publisher&cmp=okinawaislandguide" {AFF}>Onna tours on GetYourGuide</a></p>
 </div>
 <p class="see-also">More in Onna: <a href="/central/cape-manzamo/">Cape Manzamo</a> and <a href="/central/blue-cave/">the Blue Cave at Cape Maeda</a>. Golfers, see <a href="/things-to-do/golf/">golf in Okinawa</a>.</p>
-""".replace("{AFF}", AFF),
+<p class="book">Staying over? Compare resorts in Onna on <a href="{BK}" {AFF}>Booking.com</a>, with recent guest reviews and the cancellation terms shown before you book.</p>
+""".replace("{BK}", booking_url("Onna, Okinawa")).replace("{AFF}", AFF),
 "faq": [
     ("How much is Cape Manzamo?", "&yen;100 for adults; children of elementary-school age and younger are free."),
     ("How far is Onna from Naha?", "About an hour by car from Naha Airport, along the west coast."),
@@ -2252,7 +2258,8 @@ PAGES = [
   <p>Island-hopping tours from Ishigaki combine Iriomote, Yubu and Taketomi in one day.</p>
   <p><!-- TP oig-iriomote-klook --><a href="https://klook.tpx.lu/dc4ns1eX" {AFF}>Iriomote tours on Klook</a> &middot; <a href="https://www.getyourguide.com/s/?q=Iriomote&partner_id=FSCTQJQ&utm_medium=online_publisher&cmp=okinawaislandguide" {AFF}>on GetYourGuide</a></p>
 </div>
-""".replace("{AFF}", AFF),
+<p class="book">Staying over? Compare places to stay on Iriomote on <a href="{BK}" {AFF}>Booking.com</a>, with recent guest reviews and the cancellation terms shown before you book.</p>
+""".replace("{BK}", booking_url("Iriomote, Okinawa")).replace("{AFF}", AFF),
 "faq": [
     ("How do you get to Iriomote?", "By fast ferry from Ishigaki Port: about 40 minutes to Ohara or 50 minutes to Uehara."),
     ("Can you visit Iriomote as a day trip?", "Yes, many island-hopping tours from Ishigaki include Iriomote, Yubu and Taketomi in a day."),
@@ -2301,7 +2308,8 @@ PAGES = [
   <h3>Taketomi and island-hopping tours</h3>
   <p><a href="https://klook.tpx.lu/ijGYzNZm" {AFF}>Ishigaki and Taketomi tours on Klook</a> &middot; <a href="https://www.getyourguide.com/s/?q=Taketomi&partner_id=FSCTQJQ&utm_medium=online_publisher&cmp=okinawaislandguide" {AFF}>on GetYourGuide</a></p>
 </div>
-""".replace("{AFF}", AFF),
+<p class="book">Staying over? Compare places to stay on Taketomi on <a href="{BK}" {AFF}>Booking.com</a>, with recent guest reviews and the cancellation terms shown before you book.</p>
+""".replace("{BK}", booking_url("Taketomi, Okinawa")).replace("{AFF}", AFF),
 "faq": [
     ("How long is the ferry to Taketomi?", "About 15 minutes by fast ferry from Ishigaki Port."),
     ("How long do you need on Taketomi?", "Half a day is enough to see the village and a beach; a full day lets you relax."),
@@ -2347,7 +2355,8 @@ PAGES = [
   <h3>Getting to Kume</h3>
   <p><a href="https://aviasales.tpx.lu/EGnmnwOw" {AFF}>Compare flights to Okinawa on Aviasales</a></p>
 </div>
-""".replace("{AFF}", AFF),
+<p class="book">Staying over? Compare hotels on Kume Island on <a href="{BK}" {AFF}>Booking.com</a>, with recent guest reviews and the cancellation terms shown before you book.</p>
+""".replace("{BK}", booking_url("Kumejima, Okinawa")).replace("{AFF}", AFF),
 "faq": [
     ("How do you get to Kume Island?", "By a 30 to 35-minute flight from Naha or a ferry of about 3 to 3.5 hours from Tomari Port."),
     ("How do you get to Hatenohama?", "By boat tour from Kume Island, about 15 to 20 minutes each way."),
@@ -2711,7 +2720,8 @@ PAGES = [
 
 <h2 id="getting-there">Getting there</h2>
 <p>Kouri is in Nakijin village, on the north side of the Motobu Peninsula, roughly 2 hours by car from Naha Airport and about 20 minutes from Nakijin Castle. Many northern day tours from Naha stop here. See the <a href="/north/motobu/">Motobu Peninsula guide</a> and <a href="/plan/day-trips-from-naha/">day trips from Naha</a>.</p>
-""".replace("{AFF}", AFF),
+<p class="book">Staying over? Compare places to stay near Kouri Island on <a href="{BK}" {AFF}>Booking.com</a>, with recent guest reviews and the cancellation terms shown before you book.</p>
+""".replace("{BK}", booking_url("Kouri Island, Okinawa")).replace("{AFF}", AFF),
 "faq": [
     ("Is the Kouri Bridge free?", "Yes, the 1,960 m bridge has no toll."),
     ("Where is the Heart Rock on Kouri Island?", "At Tinu Beach on the island's north shore."),
@@ -2758,7 +2768,8 @@ PAGES = [
 
 <h2 id="getting-there">Getting there</h2>
 <p>Drive up the Okinawa Expressway to its northern end at Kyoda, then on to Nago. By bus, express routes such as 111 and the Yanbaru Express run from Naha Airport to Nago Bus Terminal. See <a href="/plan/getting-around/">getting around</a>.</p>
-""".replace("{AFF}", AFF),
+<p class="book">Staying over? Compare hotels in Nago on <a href="{BK}" {AFF}>Booking.com</a>, with recent guest reviews and the cancellation terms shown before you book.</p>
+""".replace("{BK}", booking_url("Nago, Okinawa")).replace("{AFF}", AFF),
 "faq": [
     ("How much is Nago Pineapple Park?", "Adult tickets are &yen;1,500, with discounts for booking online."),
     ("Is Nago a good base in Okinawa?", "Yes, for the north: Kouri Island, Churaumi Aquarium, Junglia and Yanbaru are all within reach."),
@@ -2836,7 +2847,8 @@ PAGES = [
   <li><strong>Okashigoten Yomitan main store:</strong> watch beni imo tarts being made. See <a href="/things-to-do/shopping-and-souvenirs/">souvenirs</a>.</li>
 </ul>
 <p>Yomitan sits between <a href="/central/chatan/">Chatan</a> and <a href="/central/onna/">Onna</a>, so it fits easily into a west-coast day. See also <a href="/things-to-do/ryukyu-castles/">Ryukyu castles</a> and <a href="/things-to-do/ryukyu-culture-experiences/">culture experiences</a>.</p>
-""".replace("{AFF}", AFF),
+<p class="book">Staying over? Compare hotels in Yomitan on <a href="{BK}" {AFF}>Booking.com</a>, with recent guest reviews and the cancellation terms shown before you book.</p>
+""".replace("{BK}", booking_url("Yomitan, Okinawa")).replace("{AFF}", AFF),
 "faq": [
     ("Is Zakimi Castle free?", "Yes, the castle ruins have no entry fee."),
     ("How far is Yomitan from Naha?", "About an hour by car, around 25 km north."),
@@ -5129,7 +5141,8 @@ PAGES = [
   <h3>Zamami tours</h3>
   <p><a href="https://klook.tpx.lu/c9LDwmhA" {AFF}>Zamami trips on Klook</a> &middot; <a href="https://klook.tpx.lu/7laDG8K6" {AFF}>Kerama snorkelling on Klook</a> &middot; <a href="https://www.getyourguide.com/s/?q=Zamami&partner_id=FSCTQJQ&utm_medium=online_publisher&cmp=okinawaislandguide" {AFF}>on GetYourGuide</a></p>
 </div>
-""".replace("{AFF}", AFF),
+<p class="book">Staying over? Compare places to stay on Zamami on <a href="{BK}" {AFF}>Booking.com</a>, with recent guest reviews and the cancellation terms shown before you book.</p>
+""".replace("{BK}", booking_url("Zamami, Okinawa")).replace("{AFF}", AFF),
 "faq": [
     ("How long is the ferry to Zamami?", "About 50 to 70 minutes on the Queen Zamami, or 90 to 120 minutes on the Ferry Zamami."),
     ("Can you see turtles on Zamami?", "Often, at Ama Beach, though sightings aren't guaranteed."),
@@ -5173,7 +5186,8 @@ PAGES = [
   <h3>Tokashiki trips</h3>
   <p><a href="https://klook.tpx.lu/Z4TcHJKc" {AFF}>Tokashiki trips on Klook</a> &middot; <a href="https://klook.tpx.lu/7laDG8K6" {AFF}>Kerama snorkelling on Klook</a> &middot; <a href="https://www.getyourguide.com/s/?q=Tokashiki&partner_id=FSCTQJQ&utm_medium=online_publisher&cmp=okinawaislandguide" {AFF}>on GetYourGuide</a></p>
 </div>
-""".replace("{AFF}", AFF),
+<p class="book">Staying over? Compare places to stay on Tokashiki on <a href="{BK}" {AFF}>Booking.com</a>, with recent guest reviews and the cancellation terms shown before you book.</p>
+""".replace("{BK}", booking_url("Tokashiki, Okinawa")).replace("{AFF}", AFF),
 "faq": [
     ("How long is the boat to Tokashiki?", "About 35 minutes on the Marine Liner or 70 minutes on the ferry from Tomari Port."),
     ("Is Tokashiki good for a day trip?", "Yes, it's the quickest Kerama island to reach from Naha."),
@@ -5573,7 +5587,8 @@ PAGES = [
   <li>From 1 February 2027, Okinawa adds a 2% accommodation tax (capped at &yen;2,000 per person per night).</li>
 </ul>
 <p>See <a href="/where-to-stay/">where to stay in Okinawa</a> for beach areas.</p>
-""".replace("{AFF}", AFF),
+{BOOKING}
+""".replace("{AFF}", AFF).replace("{BOOKING}", '<p class="book">Compare hotels in Naha on ' + booking_link("Naha, Okinawa", "Booking.com") + ", with recent guest reviews and the cancellation terms shown before you book.</p>"),
 "faq": [
     ("Where is the best area to stay in Naha?", "Near Kokusai-dori, between Kencho-mae and Makishi stations."),
     ("Is Naha a good base for Okinawa?", "Yes, especially without a car or for a short trip."),
@@ -5610,7 +5625,8 @@ PAGES = [
 <!-- hotel links to add once traffic history is established -->
 <p>Getting around outside town: rent a car, or a scooter or e-bike if you're confident on two wheels (<a href="https://klook.tpx.lu/kc9gJn5C" rel="sponsored nofollow noopener" target="_blank">scooter rentals on Klook</a>).</p>
 <p>Staying a night on <a href="/islands/taketomi/">Taketomi</a> or <a href="/islands/iriomote/">Iriomote</a> is also worth it. See our <a href="/islands/ishigaki-itinerary-3-days/">3-day itinerary</a>.</p>
-""".replace("{AFF}", AFF),
+{BOOKING}
+""".replace("{AFF}", AFF).replace("{BOOKING}", '<p class="book">Compare hotels on Ishigaki on ' + booking_link("Ishigaki, Okinawa", "Booking.com") + ", with recent guest reviews and the cancellation terms shown before you book.</p>"),
 "faq": [
     ("Where should I stay on Ishigaki for island-hopping?", "In Ishigaki town, near the remote islands ferry terminal."),
     ("Do I need a car on Ishigaki?", "Not if you stay in town and focus on ferries; yes for the north and beaches."),
@@ -5647,7 +5663,8 @@ PAGES = [
 </ul>
 <!-- hotel links to add once traffic history is established -->
 <p>See our <a href="/islands/miyako-itinerary-3-days/">3-day Miyako itinerary</a> and <a href="/where-to-stay/">where to stay in Okinawa</a>.</p>
-""".replace("{AFF}", AFF),
+{BOOKING}
+""".replace("{AFF}", AFF).replace("{BOOKING}", '<p class="book">Compare hotels on Miyako on ' + booking_link("Miyakojima, Okinawa", "Booking.com") + ", with recent guest reviews and the cancellation terms shown before you book.</p>"),
 "faq": [
     ("Where should I stay on Miyako?", "Hirara for value and restaurants; near Yonaha Maehama or Shigira for beaches; Irabu for quiet luxury."),
     ("Do you need a car on Miyako?", "Practically yes; the sights are spread out and buses are limited."),
